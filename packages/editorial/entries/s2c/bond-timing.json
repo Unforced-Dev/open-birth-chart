@@ -1,0 +1,93 @@
+[
+  {
+    "id": "bond.timing.both-active",
+    "kind": "bond-timing",
+    "tradition": "natal-own",
+    "status": "reviewed",
+    "headline": "Both charts in active timing",
+    "tension": "Both your charts are busy at the same time here. Western astrology may show a slow planet at one of your birth points, and Vedic astrology a change of period. You might both be short on sleep or patience. When two people are stretched at once, each can look to the other for help and get a tired smile.",
+    "question": null,
+    "byContext": {
+      "romantic": "Which part of this month's workload belongs to each person's own schedule?",
+      "friend": "What low-effort check-in works well while both of you are busy?",
+      "family": "Which topic is easier to cover once both sides state their current load?",
+      "cofounder": "How do you keep personal bandwidth visible during busy product sprints?"
+    },
+    "fact": "Both charts carry an active timing chapter on {asOf}: your {chapterA} and {otherName}'s {chapterB}.",
+    "evidenceSlots": [
+      "asOf",
+      "chapterA",
+      "otherName",
+      "chapterB"
+    ],
+    "uncertaintyNote": "When either birth time is unknown, timing chapters tied to the Moon or angles can shift or fall out of view.",
+    "sources": [
+      "Original wording written for natal describing shared timing states; no external text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "bond.timing.one-active",
+    "kind": "bond-timing",
+    "tradition": "natal-own",
+    "status": "reviewed",
+    "headline": "One chart in active timing",
+    "tension": "One of you has a busy chart right now, and the other has a quiet one. Western astrology reads that mostly from the slow planets, which can press harder on one person than another. The busy one may cancel plans or forget to call. The calmer one can take it personally, or take on more of the work than they planned.",
+    "question": null,
+    "byContext": {
+      "romantic": "What practical support helps the partner carrying the busier stretch?",
+      "friend": "When one of you is in a busy stretch, what kind of company helps most?",
+      "family": "How can the calmer side offer steady support without taking over?",
+      "cofounder": "Which tasks can shift cleanly while one founder handles extra load?"
+    },
+    "fact": "On {asOf}, {activeName} is in an active chapter ({activeChapter}) while {quietName}'s chart is in a quiet stretch.",
+    "evidenceSlots": [
+      "asOf",
+      "activeName",
+      "activeChapter",
+      "quietName"
+    ],
+    "uncertaintyNote": "When either birth time is unknown, timing chapters tied to the Moon or angles can shift or fall out of view.",
+    "sources": [
+      "Original wording written for natal describing shared timing states; no external text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "bond.timing.both-quiet",
+    "kind": "bond-timing",
+    "tradition": "natal-own",
+    "status": "reviewed",
+    "headline": "Both charts in Quiet Sky",
+    "tension": "Neither of your charts has a major chapter open on this date. In Western astrology, that means no slow planet is pressing hard on your birth points, so daily life may set the pace. The two of you may find time for the garage, or a long lunch. A calm spell can feel flat, and small gripes may get more airtime.",
+    "question": null,
+    "byContext": {
+      "romantic": "What steady routine or shared plan fits a calmer stretch like this?",
+      "friend": "What simple outing works well when neither of you is rushing?",
+      "family": "Which practical family topic is easiest to settle while schedules are calm?",
+      "cofounder": "Which foundational tasks can you finish while outside pressure is low?"
+    },
+    "fact": "Neither your chart nor {otherName}'s carries an active major timing chapter on {asOf}.",
+    "evidenceSlots": [
+      "otherName",
+      "asOf"
+    ],
+    "uncertaintyNote": "When either birth time is unknown, timing chapters tied to the Moon or angles can shift or fall out of view.",
+    "sources": [
+      "Original wording written for natal describing shared timing states; no external text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  }
+]

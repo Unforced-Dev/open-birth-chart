@@ -1,0 +1,278 @@
+[
+  {
+    "id": "vedic.lagna.mesha",
+    "kind": "natal",
+    "tradition": "vedic",
+    "status": "reviewed",
+    "headline": "Mesha Lagna",
+    "tension": "Decisions may leave your mouth before your coat is off. Mesha was rising at your birth, which in Vedic astrology makes Mars your chart ruler (lagnesha). You may be good in a hurry, and tell people exactly what you think of their new haircut. Scrapes, burns, and quick apologies can come with the pace.",
+    "question": null,
+    "fact": "Your sidereal Lagna (rising sign) is Mesha (Aries) at {degree} ({ayanamsa} ayanamsa).",
+    "evidenceSlots": [
+      "degree",
+      "ayanamsa"
+    ],
+    "uncertaintyNote": "The Lagna cycles through all twelve rashis each day; it is omitted without a birth time and can shift near a sign boundary.",
+    "sources": [
+      "Original wording written for natal. Draws on classical Jyotish Lagna practice; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "vedic.lagna.vrishabha",
+    "kind": "natal",
+    "tradition": "vedic",
+    "status": "reviewed",
+    "headline": "Vrishabha Lagna",
+    "tension": "You may be slow to start and very hard to stop. Vedic astrology links that with Vrishabha rising and Venus as chart ruler (lagnesha). A pleasant voice, good food, and your own chair can matter. When somebody moves your things or changes the plan at noon, you may dig in over something small.",
+    "question": null,
+    "fact": "Your sidereal Lagna (rising sign) is Vrishabha (Taurus) at {degree} ({ayanamsa} ayanamsa).",
+    "evidenceSlots": [
+      "degree",
+      "ayanamsa"
+    ],
+    "uncertaintyNote": "The Lagna cycles through all twelve rashis each day; it is omitted without a birth time and can shift near a sign boundary.",
+    "sources": [
+      "Original wording written for natal. Draws on classical Jyotish Lagna practice; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "vedic.lagna.mithuna",
+    "kind": "natal",
+    "tradition": "vedic",
+    "status": "reviewed",
+    "headline": "Mithuna Lagna",
+    "tension": "Two conversations at once may be no trouble to you. With Mithuna rising, Vedic astrology makes Mercury the chart ruler (lagnesha) and expects a quick, youthful, talkative manner. You can learn enough of almost anything to get by. Nerves may show in your hands, and a long form can defeat you on page two.",
+    "question": null,
+    "fact": "Your sidereal Lagna (rising sign) is Mithuna (Gemini) at {degree} ({ayanamsa} ayanamsa).",
+    "evidenceSlots": [
+      "degree",
+      "ayanamsa"
+    ],
+    "uncertaintyNote": "The Lagna cycles through all twelve rashis each day; it is omitted without a birth time and can shift near a sign boundary.",
+    "sources": [
+      "Original wording written for natal. Draws on classical Jyotish Lagna practice; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "vedic.lagna.karka",
+    "kind": "natal",
+    "tradition": "vedic",
+    "status": "reviewed",
+    "headline": "Karka Lagna",
+    "tension": "People's moods may reach you at the front door. Karka rising gives your chart to the Moon as its ruler (lagnesha), and Vedic astrology reads that as tender, watchful, and fond of home. You may remember birthdays without a calendar. Your own face can change with the hour, and a sharp tone might send you into your shell.",
+    "question": null,
+    "fact": "Your sidereal Lagna (rising sign) is Karka (Cancer) at {degree} ({ayanamsa} ayanamsa).",
+    "evidenceSlots": [
+      "degree",
+      "ayanamsa"
+    ],
+    "uncertaintyNote": "The Lagna cycles through all twelve rashis each day; it is omitted without a birth time and can shift near a sign boundary.",
+    "sources": [
+      "Original wording written for natal. Draws on classical Jyotish Lagna practice; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "vedic.lagna.simha",
+    "kind": "natal",
+    "tradition": "vedic",
+    "status": "reviewed",
+    "headline": "Simha Lagna",
+    "tension": "Standing at the back may not come naturally to you. In Vedic astrology, Simha rising has the Sun for its ruler (lagnesha) and carries pride, warmth, and a straight spine. You can take charge when a group is lost, but needing a hand may embarrass you, so you might carry the sofa alone.",
+    "question": null,
+    "fact": "Your sidereal Lagna (rising sign) is Simha (Leo) at {degree} ({ayanamsa} ayanamsa).",
+    "evidenceSlots": [
+      "degree",
+      "ayanamsa"
+    ],
+    "uncertaintyNote": "The Lagna cycles through all twelve rashis each day; it is omitted without a birth time and can shift near a sign boundary.",
+    "sources": [
+      "Original wording written for natal. Draws on classical Jyotish Lagna practice; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "vedic.lagna.kanya",
+    "kind": "natal",
+    "tradition": "vedic",
+    "status": "reviewed",
+    "headline": "Kanya Lagna",
+    "tension": "You may read the instructions, and then correct them. Vedic astrology gives Kanya rising to Mercury as its lord (lagnesha), with a careful eye and a modest way of speaking. Small comforts like a clean desk can settle you. Your stomach may be the first to know when you have taken on too much.",
+    "question": null,
+    "fact": "Your sidereal Lagna (rising sign) is Kanya (Virgo) at {degree} ({ayanamsa} ayanamsa).",
+    "evidenceSlots": [
+      "degree",
+      "ayanamsa"
+    ],
+    "uncertaintyNote": "The Lagna cycles through all twelve rashis each day; it is omitted without a birth time and can shift near a sign boundary.",
+    "sources": [
+      "Original wording written for natal. Draws on classical Jyotish Lagna practice; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "vedic.lagna.tula",
+    "kind": "natal",
+    "tradition": "vedic",
+    "status": "reviewed",
+    "headline": "Tula Lagna",
+    "tension": "Even a short menu may take you a while, because each dish has a point. Tula is the scales, and Vedic astrology gives it Venus as chart ruler (lagnesha). You can be charming company and a fair judge of other people's quarrels, while in your own you may say it's fine when it isn't.",
+    "question": null,
+    "fact": "Your sidereal Lagna (rising sign) is Tula (Libra) at {degree} ({ayanamsa} ayanamsa).",
+    "evidenceSlots": [
+      "degree",
+      "ayanamsa"
+    ],
+    "uncertaintyNote": "The Lagna cycles through all twelve rashis each day; it is omitted without a birth time and can shift near a sign boundary.",
+    "sources": [
+      "Original wording written for natal. Draws on classical Jyotish Lagna practice; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "vedic.lagna.vrishchika",
+    "kind": "natal",
+    "tradition": "vedic",
+    "status": "reviewed",
+    "headline": "Vrishchika Lagna",
+    "tension": "You may answer a personal question with another question. With Vrishchika rising, Mars is your chart ruler (lagnesha) in Vedic astrology, working below the surface. You can keep your head when things go wrong. When you are hurt, the door may close without a sound, and others can be slow to notice.",
+    "question": null,
+    "fact": "Your sidereal Lagna (rising sign) is Vrishchika (Scorpio) at {degree} ({ayanamsa} ayanamsa).",
+    "evidenceSlots": [
+      "degree",
+      "ayanamsa"
+    ],
+    "uncertaintyNote": "The Lagna cycles through all twelve rashis each day; it is omitted without a birth time and can shift near a sign boundary.",
+    "sources": [
+      "Original wording written for natal. Draws on classical Jyotish Lagna practice; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "vedic.lagna.dhanu",
+    "kind": "natal",
+    "tradition": "vedic",
+    "status": "reviewed",
+    "headline": "Dhanu Lagna",
+    "tension": "There may be a principle behind even the way you park. Vedic astrology makes Jupiter the ruler (lagnesha) of a Dhanu chart, and gives it high ideals, good cheer, and a love of teaching. Friends can leave a talk with you feeling braver. You may promise more than the week can hold, and mean every word of it.",
+    "question": null,
+    "fact": "Your sidereal Lagna (rising sign) is Dhanu (Sagittarius) at {degree} ({ayanamsa} ayanamsa).",
+    "evidenceSlots": [
+      "degree",
+      "ayanamsa"
+    ],
+    "uncertaintyNote": "The Lagna cycles through all twelve rashis each day; it is omitted without a birth time and can shift near a sign boundary.",
+    "sources": [
+      "Original wording written for natal. Draws on classical Jyotish Lagna practice; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "vedic.lagna.makara",
+    "kind": "natal",
+    "tradition": "vedic",
+    "status": "reviewed",
+    "headline": "Makara Lagna",
+    "tension": "Old shoes, resoled twice, may be more your style than new ones. Vedic astrology places a Makara chart under Saturn, its ruler (lagnesha), and links it with patience, thrift, and practical sense. You may have felt older than your classmates. Life can get lighter with age, though being told to relax may still sound like an insult.",
+    "question": null,
+    "fact": "Your sidereal Lagna (rising sign) is Makara (Capricorn) at {degree} ({ayanamsa} ayanamsa).",
+    "evidenceSlots": [
+      "degree",
+      "ayanamsa"
+    ],
+    "uncertaintyNote": "The Lagna cycles through all twelve rashis each day; it is omitted without a birth time and can shift near a sign boundary.",
+    "sources": [
+      "Original wording written for natal. Draws on classical Jyotish Lagna practice; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "vedic.lagna.kumbha",
+    "kind": "natal",
+    "tradition": "vedic",
+    "status": "reviewed",
+    "headline": "Kumbha Lagna",
+    "tension": "You may know half the street and still eat lunch alone by choice. Kumbha rising has Saturn as chart ruler (lagnesha), and Vedic astrology sees a thinker who works for the group. You may question a rule that everyone else just follows. People can find you distant when your mind is only somewhere else.",
+    "question": null,
+    "fact": "Your sidereal Lagna (rising sign) is Kumbha (Aquarius) at {degree} ({ayanamsa} ayanamsa).",
+    "evidenceSlots": [
+      "degree",
+      "ayanamsa"
+    ],
+    "uncertaintyNote": "The Lagna cycles through all twelve rashis each day; it is omitted without a birth time and can shift near a sign boundary.",
+    "sources": [
+      "Original wording written for natal. Draws on classical Jyotish Lagna practice; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "vedic.lagna.meena",
+    "kind": "natal",
+    "tradition": "vedic",
+    "status": "reviewed",
+    "headline": "Meena Lagna",
+    "tension": "Half of you may be listening and half somewhere out at sea. Vedic astrology gives Meena rising to Jupiter as lord (lagnesha) and reads it as kind, imaginative, and drawn to prayer or quiet. You can soften a hard room. Keys, dates, and your own needs may slip your mind in the same afternoon.",
+    "question": null,
+    "fact": "Your sidereal Lagna (rising sign) is Meena (Pisces) at {degree} ({ayanamsa} ayanamsa).",
+    "evidenceSlots": [
+      "degree",
+      "ayanamsa"
+    ],
+    "uncertaintyNote": "The Lagna cycles through all twelve rashis each day; it is omitted without a birth time and can shift near a sign boundary.",
+    "sources": [
+      "Original wording written for natal. Draws on classical Jyotish Lagna practice; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  }
+]

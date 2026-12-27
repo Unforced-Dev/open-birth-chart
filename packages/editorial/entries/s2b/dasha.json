@@ -1,0 +1,227 @@
+[
+  {
+    "id": "dasha.ketu",
+    "kind": "dasha",
+    "tradition": "vedic",
+    "status": "reviewed",
+    "headline": "Ketu Mahadasha",
+    "tension": "Ketu, the Moon's south node, leads this seven-year period in Vedic astrology. It is linked with letting go, quiet study, and time alone. You may lose interest in a title you worked hard for, or a crowd you once wanted to join. Friends can take it as coldness when you only want less noise.",
+    "question": null,
+    "fact": "You are in a {lord} Mahadasha ({years} years), running {startDate} to {endDate}.",
+    "evidenceSlots": [
+      "lord",
+      "years",
+      "startDate",
+      "endDate"
+    ],
+    "uncertaintyNote": "Vimshottari periods depend on the birth Moon's exact degree; without a birth time, period dates can shift by years and the active lord may change or be omitted.",
+    "sources": [
+      "Original wording written for natal. Draws on classical Jyotish Vimshottari Dasha practice; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "dasha.venus",
+    "kind": "dasha",
+    "tradition": "vedic",
+    "status": "reviewed",
+    "headline": "Venus Mahadasha",
+    "tension": "Twenty years is the longest period in this Vedic astrology cycle, and it belongs to Venus. The themes are love, art, comfort, and good company. You may put more care into your home, your clothes, or the people you live with. Nice things can cost money, and keeping the peace may cost you a few honest talks.",
+    "question": null,
+    "fact": "You are in a {lord} Mahadasha ({years} years), running {startDate} to {endDate}.",
+    "evidenceSlots": [
+      "lord",
+      "years",
+      "startDate",
+      "endDate"
+    ],
+    "uncertaintyNote": "Vimshottari periods depend on the birth Moon's exact degree; without a birth time, period dates can shift by years and the active lord may change or be omitted.",
+    "sources": [
+      "Original wording written for natal. Draws on classical Jyotish Vimshottari Dasha practice; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "dasha.sun",
+    "kind": "dasha",
+    "tradition": "vedic",
+    "status": "reviewed",
+    "headline": "Sun Mahadasha",
+    "tension": "The Sun's period lasts six years, the shortest of the nine in Vedic astrology. It is linked with rank, confidence, and being seen to lead. People may ask you to sign your name to things or speak for a group. Praise can be pleasant, and being the one who gets the blame may wear you down.",
+    "question": null,
+    "fact": "You are in a {lord} Mahadasha ({years} years), running {startDate} to {endDate}.",
+    "evidenceSlots": [
+      "lord",
+      "years",
+      "startDate",
+      "endDate"
+    ],
+    "uncertaintyNote": "Vimshottari periods depend on the birth Moon's exact degree; without a birth time, period dates can shift by years and the active lord may change or be omitted.",
+    "sources": [
+      "Original wording written for natal. Draws on classical Jyotish Vimshottari Dasha practice; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "dasha.moon",
+    "kind": "dasha",
+    "tradition": "vedic",
+    "status": "reviewed",
+    "headline": "Moon Mahadasha",
+    "tension": "Home, food, sleep, and family may take up more of your thoughts during these ten years. Vedic astrology gives this period to the Moon, which stands for feeling and care. You may be the one others call when they are upset. Your own mood can rise and fall quickly, and a bad night may color the whole day.",
+    "question": null,
+    "fact": "You are in a {lord} Mahadasha ({years} years), running {startDate} to {endDate}.",
+    "evidenceSlots": [
+      "lord",
+      "years",
+      "startDate",
+      "endDate"
+    ],
+    "uncertaintyNote": "Vimshottari periods depend on the birth Moon's exact degree; without a birth time, period dates can shift by years and the active lord may change or be omitted.",
+    "sources": [
+      "Original wording written for natal. Draws on classical Jyotish Vimshottari Dasha practice; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "dasha.mars",
+    "kind": "dasha",
+    "tradition": "vedic",
+    "status": "reviewed",
+    "headline": "Mars Mahadasha",
+    "tension": "Sitting still may not suit you for a while. Vedic astrology gives Mars seven years and links them with effort, courage, land, and brothers and sisters. A job that needs a push may get one, like a house repair or a hard exam. Quick words can start a fight you did not plan to have.",
+    "question": null,
+    "fact": "You are in a {lord} Mahadasha ({years} years), running {startDate} to {endDate}.",
+    "evidenceSlots": [
+      "lord",
+      "years",
+      "startDate",
+      "endDate"
+    ],
+    "uncertaintyNote": "Vimshottari periods depend on the birth Moon's exact degree; without a birth time, period dates can shift by years and the active lord may change or be omitted.",
+    "sources": [
+      "Original wording written for natal. Draws on classical Jyotish Vimshottari Dasha practice; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "dasha.rahu",
+    "kind": "dasha",
+    "tradition": "vedic",
+    "status": "reviewed",
+    "headline": "Rahu Mahadasha",
+    "tension": "Wanting more can be the story of a Rahu period. Rahu is the Moon's north node, and Vedic astrology gives it eighteen years of ambition and unfamiliar ground. You may work in a new field, live far away, or chase a goal your family finds odd. Getting it can feel good for a week before the next one appears.",
+    "question": null,
+    "fact": "You are in a {lord} Mahadasha ({years} years), running {startDate} to {endDate}.",
+    "evidenceSlots": [
+      "lord",
+      "years",
+      "startDate",
+      "endDate"
+    ],
+    "uncertaintyNote": "Vimshottari periods depend on the birth Moon's exact degree; without a birth time, period dates can shift by years and the active lord may change or be omitted.",
+    "sources": [
+      "Original wording written for natal. Draws on classical Jyotish Vimshottari Dasha practice; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "dasha.jupiter",
+    "kind": "dasha",
+    "tradition": "vedic",
+    "status": "reviewed",
+    "headline": "Jupiter Mahadasha",
+    "tension": "A teacher, a course, or a child may matter a great deal in these sixteen years. Vedic astrology calls Jupiter the guru and links its period with learning, faith, law, and good advice. You may end up teaching something yourself. When people ask what you think, it can be tempting to say more than you know.",
+    "question": null,
+    "fact": "You are in a {lord} Mahadasha ({years} years), running {startDate} to {endDate}.",
+    "evidenceSlots": [
+      "lord",
+      "years",
+      "startDate",
+      "endDate"
+    ],
+    "uncertaintyNote": "Vimshottari periods depend on the birth Moon's exact degree; without a birth time, period dates can shift by years and the active lord may change or be omitted.",
+    "sources": [
+      "Original wording written for natal. Draws on classical Jyotish Vimshottari Dasha practice; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "dasha.saturn",
+    "kind": "dasha",
+    "tradition": "vedic",
+    "status": "reviewed",
+    "headline": "Saturn Mahadasha",
+    "tension": "Vedic astrology gives Saturn nineteen years and links them with steady work, patience, and duty. You may look after a parent, learn a trade slowly, or carry a job nobody else wants. Rewards can come late, and some weeks may be plain tiring. You might also find you need less than you thought.",
+    "question": null,
+    "fact": "You are in a {lord} Mahadasha ({years} years), running {startDate} to {endDate}.",
+    "evidenceSlots": [
+      "lord",
+      "years",
+      "startDate",
+      "endDate"
+    ],
+    "uncertaintyNote": "Vimshottari periods depend on the birth Moon's exact degree; without a birth time, period dates can shift by years and the active lord may change or be omitted.",
+    "sources": [
+      "Original wording written for natal. Draws on classical Jyotish Vimshottari Dasha practice; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "dasha.mercury",
+    "kind": "dasha",
+    "tradition": "vedic",
+    "status": "reviewed",
+    "headline": "Mercury Mahadasha",
+    "tension": "Talk, trade, and study lead the way in a Mercury period, which runs seventeen years in Vedic astrology. You may write more, pick up a new skill, or start selling something. Friends may come to you for the right word or a quick answer. A busy head may have trouble stopping at night.",
+    "question": null,
+    "fact": "You are in a {lord} Mahadasha ({years} years), running {startDate} to {endDate}.",
+    "evidenceSlots": [
+      "lord",
+      "years",
+      "startDate",
+      "endDate"
+    ],
+    "uncertaintyNote": "Vimshottari periods depend on the birth Moon's exact degree; without a birth time, period dates can shift by years and the active lord may change or be omitted.",
+    "sources": [
+      "Original wording written for natal. Draws on classical Jyotish Vimshottari Dasha practice; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  }
+]

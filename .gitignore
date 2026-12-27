@@ -1,0 +1,12 @@
+node_modules/
+dist/
+app/dist/
+packages/editorial/dist/
+.wrangler/
+.dev.vars
+.env
+*.log
+PROGRESS*.md
+BRIEF*.md
+test-results/
+playwright-report/

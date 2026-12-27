@@ -1,0 +1,278 @@
+[
+  {
+    "id": "natal.tropical.ascendant.aries",
+    "kind": "natal",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "Aries Ascendant",
+    "tension": "Aries was coming up in the east when you were born, and Western astrology reads that as how you arrive. You may walk in quickly and speak first. Mars rules your chart, and that can bring drive and a short fuse. Waiting in line may be the hardest part of your day.",
+    "question": null,
+    "fact": "Your Ascendant (Rising sign) is {sign} at {degree} (Tropical).",
+    "evidenceSlots": [
+      "sign",
+      "degree"
+    ],
+    "uncertaintyNote": "The Ascendant cycles through all twelve signs every day; it is omitted without a birth time, and spans multiple signs when birth time is only approximate.",
+    "sources": [
+      "Original wording written for natal. Draws on standard Western tropical astrology; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "natal.tropical.ascendant.taurus",
+    "kind": "natal",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "Taurus Ascendant",
+    "tension": "People may find you calm before they know anything else about you. Western astrology links that to a Taurus Ascendant, with Venus ruling the chart. You may take your time, dress for comfort, and dislike being rushed. Others can read your pace as a no when you are still thinking it over.",
+    "question": null,
+    "fact": "Your Ascendant (Rising sign) is {sign} at {degree} (Tropical).",
+    "evidenceSlots": [
+      "sign",
+      "degree"
+    ],
+    "uncertaintyNote": "The Ascendant cycles through all twelve signs every day; it is omitted without a birth time, and spans multiple signs when birth time is only approximate.",
+    "sources": [
+      "Original wording written for natal. Draws on standard Western tropical astrology; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "natal.tropical.ascendant.gemini",
+    "kind": "natal",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "Gemini Ascendant",
+    "tension": "Questions are often how you say hello. With Gemini rising, Western astrology has Mercury ruling your chart and expects a quick, curious manner. You may chat easily with the next person in line. By evening you may have met nine people and be worn out by your own talking.",
+    "question": null,
+    "fact": "Your Ascendant (Rising sign) is {sign} at {degree} (Tropical).",
+    "evidenceSlots": [
+      "sign",
+      "degree"
+    ],
+    "uncertaintyNote": "The Ascendant cycles through all twelve signs every day; it is omitted without a birth time, and spans multiple signs when birth time is only approximate.",
+    "sources": [
+      "Original wording written for natal. Draws on standard Western tropical astrology; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "natal.tropical.ascendant.cancer",
+    "kind": "natal",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "Cancer Ascendant",
+    "tension": "Cancer rising can make for a careful hello. In Western astrology the Moon rules your chart, so your face may show your mood before you mention it. You might check how everyone is doing first and answer for yourself last. People often feel looked after, and may not guess when you feel shy.",
+    "question": null,
+    "fact": "Your Ascendant (Rising sign) is {sign} at {degree} (Tropical).",
+    "evidenceSlots": [
+      "sign",
+      "degree"
+    ],
+    "uncertaintyNote": "The Ascendant cycles through all twelve signs every day; it is omitted without a birth time, and spans multiple signs when birth time is only approximate.",
+    "sources": [
+      "Original wording written for natal. Draws on standard Western tropical astrology; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "natal.tropical.ascendant.leo",
+    "kind": "natal",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "Leo Ascendant",
+    "tension": "Heads may turn when you walk in, even on days you would rather they didn't. Western astrology gives a Leo Ascendant the Sun as its ruler and links it with warmth and presence. You may stand tall and talk with your hands. Others can take you for confident when you are nervous.",
+    "question": null,
+    "fact": "Your Ascendant (Rising sign) is {sign} at {degree} (Tropical).",
+    "evidenceSlots": [
+      "sign",
+      "degree"
+    ],
+    "uncertaintyNote": "The Ascendant cycles through all twelve signs every day; it is omitted without a birth time, and spans multiple signs when birth time is only approximate.",
+    "sources": [
+      "Original wording written for natal. Draws on standard Western tropical astrology; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "natal.tropical.ascendant.virgo",
+    "kind": "natal",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "Virgo Ascendant",
+    "tension": "A new place may get a quiet inspection from you. In Western astrology, Virgo rising puts Mercury in charge of your chart and comes across as neat, modest, and alert. You often notice what needs doing and start on it. People may think you are judging them when you are only looking for somewhere to put the coats.",
+    "question": null,
+    "fact": "Your Ascendant (Rising sign) is {sign} at {degree} (Tropical).",
+    "evidenceSlots": [
+      "sign",
+      "degree"
+    ],
+    "uncertaintyNote": "The Ascendant cycles through all twelve signs every day; it is omitted without a birth time, and spans multiple signs when birth time is only approximate.",
+    "sources": [
+      "Original wording written for natal. Draws on standard Western tropical astrology; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "natal.tropical.ascendant.libra",
+    "kind": "natal",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "Libra Ascendant",
+    "tension": "Good manners may be the first thing people notice about you. With Libra rising, Venus rules your chart in Western astrology. You can put a stranger at ease, often by agreeing with them a little. Do that all day and you may lose track of what you thought yourself.",
+    "question": null,
+    "fact": "Your Ascendant (Rising sign) is {sign} at {degree} (Tropical).",
+    "evidenceSlots": [
+      "sign",
+      "degree"
+    ],
+    "uncertaintyNote": "The Ascendant cycles through all twelve signs every day; it is omitted without a birth time, and spans multiple signs when birth time is only approximate.",
+    "sources": [
+      "Original wording written for natal. Draws on standard Western tropical astrology; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "natal.tropical.ascendant.scorpio",
+    "kind": "natal",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "Scorpio Ascendant",
+    "tension": "In Western astrology Scorpio was rising when you were born, so people often meet your reserve first. You may notice a lot and say little until you trust the company. Mars, the sign's older ruler, is said to put drive under the calm. Others can read your quiet as intensity, even on an ordinary day.",
+    "question": null,
+    "fact": "Your Ascendant (Rising sign) is {sign} at {degree} (Tropical).",
+    "evidenceSlots": [
+      "sign",
+      "degree"
+    ],
+    "uncertaintyNote": "The Ascendant cycles through all twelve signs every day; it is omitted without a birth time, and spans multiple signs when birth time is only approximate.",
+    "sources": [
+      "Original wording written for natal. Draws on standard Western tropical astrology; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "natal.tropical.ascendant.sagittarius",
+    "kind": "natal",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "Sagittarius Ascendant",
+    "tension": "You may come across as cheerful, frank, and halfway out the door. Western astrology links that with Sagittarius rising, which makes Jupiter your chart ruler. A talk with you can get to big subjects fast. A blunt remark may hurt someone, and you might be the last to notice.",
+    "question": null,
+    "fact": "Your Ascendant (Rising sign) is {sign} at {degree} (Tropical).",
+    "evidenceSlots": [
+      "sign",
+      "degree"
+    ],
+    "uncertaintyNote": "The Ascendant cycles through all twelve signs every day; it is omitted without a birth time, and spans multiple signs when birth time is only approximate.",
+    "sources": [
+      "Original wording written for natal. Draws on standard Western tropical astrology; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "natal.tropical.ascendant.capricorn",
+    "kind": "natal",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "Capricorn Ascendant",
+    "tension": "Strangers may ask you for directions, or assume you are in charge. Western astrology connects a Capricorn Ascendant with Saturn, and with a serious, capable manner. Your jokes can be so dry that people miss them. Putting the work down can be hard, even in good company.",
+    "question": null,
+    "fact": "Your Ascendant (Rising sign) is {sign} at {degree} (Tropical).",
+    "evidenceSlots": [
+      "sign",
+      "degree"
+    ],
+    "uncertaintyNote": "The Ascendant cycles through all twelve signs every day; it is omitted without a birth time, and spans multiple signs when birth time is only approximate.",
+    "sources": [
+      "Original wording written for natal. Draws on standard Western tropical astrology; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "natal.tropical.ascendant.aquarius",
+    "kind": "natal",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "Aquarius Ascendant",
+    "tension": "Friendly, and a little hard to place, is how you may seem at first. In Western astrology, Aquarius rising makes Saturn your chart ruler, by the older system. You might talk to everyone at a party in the same even way. That can come across as fair, and it can also leave a close friend unsure where they stand.",
+    "question": null,
+    "fact": "Your Ascendant (Rising sign) is {sign} at {degree} (Tropical).",
+    "evidenceSlots": [
+      "sign",
+      "degree"
+    ],
+    "uncertaintyNote": "The Ascendant cycles through all twelve signs every day; it is omitted without a birth time, and spans multiple signs when birth time is only approximate.",
+    "sources": [
+      "Original wording written for natal. Draws on standard Western tropical astrology; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "natal.tropical.ascendant.pisces",
+    "kind": "natal",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "Pisces Ascendant",
+    "tension": "With Pisces rising, Western astrology says you tend to come across as gentle. Jupiter, the sign's older ruler, rules your chart. People may tell you their troubles within minutes of meeting you. You can slip into their way of talking, and agree to more than you planned.",
+    "question": null,
+    "fact": "Your Ascendant (Rising sign) is {sign} at {degree} (Tropical).",
+    "evidenceSlots": [
+      "sign",
+      "degree"
+    ],
+    "uncertaintyNote": "The Ascendant cycles through all twelve signs every day; it is omitted without a birth time, and spans multiple signs when birth time is only approximate.",
+    "sources": [
+      "Original wording written for natal. Draws on standard Western tropical astrology; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  }
+]

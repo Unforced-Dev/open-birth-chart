@@ -1,0 +1,29 @@
+{
+  "id": "transit.saturn.hard.sun",
+  "kind": "transit",
+  "tradition": "western",
+  "status": "reviewed",
+  "headline": "Saturn square or opposite natal Sun",
+  "tension": "A boss, a deadline, or your own tiredness may ask if this is still worth the effort. In Western astrology, Saturn at a hard angle to your Sun goes with that question. You may feel older than you are for a while. Some plans may drop off the list, and the ones that stay can matter more to you.",
+  "question": null,
+  "fact": "{transitBody} is {angle}° from your birth {natalPoint} ({orbDeg}° from exact, {direction}).",
+  "evidenceSlots": [
+    "transitBody",
+    "angle",
+    "natalPoint",
+    "orbDeg",
+    "direction",
+    "startDate",
+    "endDate",
+    "peakDates"
+  ],
+  "uncertaintyNote": "Without a birth time, your birth Sun can sit up to half a degree either way, which can move these dates by days, or by weeks when Saturn is slow.",
+  "sources": [
+    "Original wording written for natal. Draws on standard Western astrological transit practice; no source text copied."
+  ],
+  "license": "CC-BY-4.0",
+  "author": "Claude, for Unforced Development",
+  "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+  "version": 2,
+  "updatedAt": "2026-12-21"
+}

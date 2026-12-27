@@ -1,0 +1,1410 @@
+/* ==========================================================================
+   Shared Styles for `/timing` Visual Timeline & `/bond` Composite
+   Imported directly by timing.js and bond.js (zero edits to app.css/main.js).
+   Token-driven for both light and [data-theme="dark"]; ZERO inline styles.
+   ========================================================================== */
+
+/* ---------- Timing Header Polish ---------- */
+
+.timing-header-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+}
+
+.timing-header-actions .btn {
+  white-space: nowrap;
+}
+
+/* ---------- Visual SVG Timeline Ruler (`/timing`) ---------- */
+
+.tl-host {
+  width: 100%;
+  min-width: 0;
+}
+
+.tl-ruler-wrap {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  min-width: 0;
+}
+
+.tl-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+
+.tl-preset-group,
+.tl-zoom-controls {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.tl-preset-btn.is-active {
+  background: var(--ochre-strong);
+  border-color: var(--ochre-strong);
+  color: #ffffff;
+}
+
+.tl-zoom-btn {
+  min-width: 34px;
+  font-weight: 600;
+}
+
+.tl-window-label {
+  margin-left: auto;
+  white-space: nowrap;
+}
+
+.tl-svg-host {
+  width: 100%;
+  border: 1px solid var(--rule);
+  border-radius: var(--r);
+  background: var(--sunken);
+  overflow: hidden;
+  cursor: ew-resize;
+  touch-action: pan-y;
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+.tl-svg-host.is-panning {
+  cursor: grabbing;
+}
+
+.tl-svg {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+/* Calendar ruler header & alternating bands */
+.tl-ruler-cell.tl-tone-even {
+  fill: var(--plate);
+}
+
+.tl-ruler-cell.tl-tone-odd {
+  fill: color-mix(in srgb, var(--plate) 82%, var(--sunken));
+}
+
+.tl-band.tl-band-even {
+  fill: transparent;
+}
+
+.tl-band.tl-band-odd {
+  fill: color-mix(in srgb, var(--ink) 3%, transparent);
+}
+
+.tl-gridline {
+  stroke: var(--rule-soft);
+  stroke-width: 1;
+}
+
+.tl-ruler-divider,
+.tl-track-divider {
+  stroke: var(--rule);
+  stroke-width: 1;
+}
+
+.tl-ruler-label {
+  font-family: var(--font-ui);
+  font-size: 11px;
+  font-weight: 600;
+  fill: var(--ink-2);
+  font-variant-numeric: tabular-nums;
+}
+
+/* Track 1: Vimshottari Era */
+.tl-era-bar {
+  cursor: pointer;
+}
+
+.tl-era-maha-rect {
+  fill: var(--sidereal-bg);
+  stroke: var(--sidereal-rule);
+  stroke-width: 1;
+  transition: filter var(--motion), stroke var(--motion);
+}
+
+.tl-era-antara-rect {
+  fill: color-mix(in srgb, var(--sidereal-ink) 18%, var(--sidereal-bg));
+  stroke: var(--sidereal-ink);
+  stroke-width: 1;
+  stroke-opacity: 0.45;
+  transition: filter var(--motion), stroke var(--motion);
+}
+
+.tl-era-label,
+.tl-era-sub-label {
+  font-family: var(--font-ui);
+  font-size: 10.5px;
+  font-weight: 600;
+  fill: var(--sidereal-ink);
+}
+
+.tl-era-bar:hover .tl-era-maha-rect,
+.tl-era-bar:focus-visible .tl-era-maha-rect,
+.tl-era-bar.is-pinned .tl-era-maha-rect,
+.tl-era-bar:hover .tl-era-antara-rect,
+.tl-era-bar:focus-visible .tl-era-antara-rect,
+.tl-era-bar.is-pinned .tl-era-antara-rect {
+  stroke: var(--ochre-strong);
+  stroke-width: 1.75;
+}
+
+/* Tracks 2..N: Qualifying Chapter Bars */
+.tl-ch-group {
+  cursor: pointer;
+  outline: none;
+}
+
+.tl-ch-bar {
+  fill: color-mix(in srgb, var(--ink-3) 26%, var(--plate));
+  stroke: color-mix(in srgb, var(--ink-3) 55%, transparent);
+  stroke-width: 1;
+  transition: opacity var(--motion), stroke var(--motion), stroke-width var(--motion);
+}
+
+.tl-phase-peak .tl-ch-bar,
+.tl-phase-approaching .tl-ch-bar,
+.tl-phase-integrating .tl-ch-bar {
+  fill: color-mix(in srgb, var(--transit) 24%, var(--plate));
+  stroke: var(--transit);
+}
+
+.tl-ch-group.is-lead .tl-ch-bar {
+  fill: var(--transit);
+  stroke: var(--transit);
+}
+
+.tl-phase-past .tl-ch-bar {
+  fill: color-mix(in srgb, var(--ink-3) 14%, var(--plate));
+  stroke: var(--rule-strong);
+}
+
+.tl-ch-group:hover .tl-ch-bar,
+.tl-ch-group:focus-visible .tl-ch-bar,
+.tl-ch-group.is-pinned .tl-ch-bar {
+  stroke: var(--ochre-strong);
+  stroke-width: 2;
+}
+
+.tl-clip-cap {
+  stroke: var(--ink-2);
+  stroke-width: 1.5;
+  stroke-dasharray: 3 2;
+}
+
+.tl-peak-diamond {
+  fill: var(--ochre-strong);
+  stroke: var(--plate);
+  stroke-width: 1;
+}
+
+.tl-ch-group.is-lead .tl-peak-diamond {
+  fill: #ffffff;
+  stroke: var(--transit);
+}
+
+.tl-ch-label {
+  font-family: var(--font-ui);
+  font-size: 11px;
+  font-weight: 600;
+  fill: var(--ink);
+}
+
+.tl-ch-group.is-lead .tl-ch-label {
+  fill: #ffffff;
+}
+
+[data-theme="dark"] .tl-ch-group.is-lead .tl-ch-label {
+  fill: var(--transit-contrast);
+}
+
+.tl-ch-label-outside {
+  font-family: var(--font-ui);
+  font-size: 11px;
+  font-weight: 500;
+  fill: var(--ink-2);
+}
+
+.tl-empty-label {
+  font-family: var(--font-ui);
+  font-size: 12px;
+  fill: var(--ink-3);
+}
+
+/* Today & SelectedDate Cursor Hairlines */
+.tl-today-line {
+  stroke: var(--transit);
+  stroke-width: 1.25;
+  stroke-dasharray: 3 3;
+  opacity: 0.8;
+}
+
+.tl-today-dot {
+  fill: var(--transit);
+}
+
+.tl-cursor-line {
+  stroke: var(--ochre-strong);
+  stroke-width: 2;
+}
+
+.tl-cursor-head {
+  fill: var(--ochre-strong);
+}
+
+.tl-footer-note {
+  line-height: 1.4;
+}
+
+/* ---------- Clickable Timing Cards, Chapter Rows & Weather Pills ---------- */
+
+.tl-clickable-card {
+  cursor: pointer;
+  position: relative;
+  padding-right: 32px;
+  transition: border-color var(--motion), background var(--motion), box-shadow var(--motion);
+}
+
+.tl-clickable-card::after {
+  content: '›';
+  position: absolute;
+  top: 50%;
+  right: 14px;
+  transform: translateY(-50%);
+  color: var(--ink-3);
+  font-size: 18px;
+  line-height: 1;
+}
+
+.tl-clickable-card:hover,
+.tl-clickable-card:focus-visible,
+.tl-clickable-card.row-lit {
+  border-color: var(--ochre);
+  background: var(--ochre-wash);
+  outline: none;
+}
+
+.tl-chapter-trigger {
+  cursor: pointer;
+  transition: background var(--motion), border-color var(--motion);
+}
+
+@media (hover: hover) {
+  .tl-chapter-trigger:hover {
+    background: var(--sunken);
+  }
+}
+
+.tl-chapter-trigger:focus-visible,
+.tl-chapter-trigger.row-lit {
+  background: var(--ochre-wash);
+  outline: 2px solid var(--ochre);
+  outline-offset: -2px;
+}
+
+.tl-chevron {
+  color: var(--ink-3);
+  font-size: 16px;
+  line-height: 1;
+  margin-left: 2px;
+}
+
+.weather-pill-btn {
+  cursor: pointer;
+  font-family: var(--font-ui);
+  color: var(--ink);
+  transition: border-color var(--motion), background var(--motion);
+}
+
+.weather-pill-btn:hover,
+.weather-pill-btn:focus-visible {
+  border-color: var(--transit);
+  background: var(--transit-soft);
+}
+
+/* ---------- Lazy Mini Transit Bodygraph Inside HD Sky Disclosure ---------- */
+
+.tl-transit-panel {
+  padding-top: var(--s2);
+  border-top: 1px solid var(--rule-soft);
+}
+
+.tl-transit-legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  align-items: center;
+}
+
+.tl-legend-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.tl-swatch {
+  display: inline-block;
+  width: 14px;
+  height: 10px;
+  border-radius: 3px;
+  border: 1px solid var(--rule-strong);
+}
+
+.tl-swatch-natal {
+  background: var(--personality);
+}
+
+.tl-swatch-transit {
+  background: var(--transit);
+  border-color: var(--transit);
+}
+
+.tl-swatch-both {
+  background: repeating-linear-gradient(
+    45deg,
+    var(--personality) 0 4px,
+    var(--transit) 4px 8px
+  );
+}
+
+.tl-transit-graph-host {
+  width: 100%;
+  max-width: 340px;
+  margin: 0 auto;
+  padding: 10px 12px;
+  border-radius: var(--r);
+  background: var(--plate);
+  border: 1px solid var(--rule-soft);
+}
+
+[data-theme="dark"] .tl-transit-graph-host {
+  background: var(--sunken);
+}
+
+/* ---------- Bond Hero Composite Connection Bodygraph (`/bond`) ---------- */
+
+.bond-composite-hero {
+  align-items: stretch;
+}
+
+.composite-legend {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+  padding: 2px 0;
+}
+
+.conn-legend-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 12px;
+  min-height: 36px;
+  border-radius: 999px;
+  border: 1px solid var(--control-border);
+  background: var(--sunken);
+  color: var(--ink);
+  font-family: var(--font-ui);
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: border-color var(--motion), background var(--motion);
+}
+
+.conn-legend-btn:hover,
+.conn-legend-btn:focus-visible {
+  border-color: var(--ochre);
+  background: var(--ochre-wash);
+}
+
+.conn-swatch,
+.who-dot {
+  display: inline-block;
+  flex-shrink: 0;
+  border-radius: 3px;
+  border: 1px solid color-mix(in srgb, var(--ink) 20%, transparent);
+}
+
+.conn-swatch {
+  width: 12px;
+  height: 12px;
+}
+
+.who-dot {
+  width: 10px;
+  height: 10px;
+}
+
+.conn-swatch.who-a,
+.who-dot.who-a {
+  background: var(--who-a);
+}
+
+.conn-swatch.who-b,
+.who-dot.who-b {
+  background: var(--who-b);
+}
+
+.conn-swatch.who-both {
+  background: linear-gradient(45deg, var(--who-a) 0 50%, var(--who-b) 50% 100%);
+}
+
+.conn-swatch.who-bridged {
+  background: var(--who-bridged);
+}
+
+.bond-composite-graph {
+  width: 100%;
+  max-width: 420px;
+  margin: 0 auto;
+  padding: 10px 12px;
+  border-radius: var(--r);
+  background: var(--sunken);
+  border: 1px solid var(--rule-soft);
+}
+
+.bond-composite-graph .bodygraph-svg {
+  width: 100%;
+  max-height: 580px;
+}
+
+.bond-composite-unc-note {
+  text-align: center;
+}
+
+.bond-individuals-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--s4);
+}
+
+.bond-individual-card {
+  display: flex;
+  flex-direction: column;
+  gap: var(--s2);
+  align-items: center;
+  padding: var(--s3);
+  border: 1px solid var(--rule-soft);
+  border-radius: var(--r);
+  background: var(--sunken);
+}
+
+.bond-ind-head {
+  align-self: stretch;
+  justify-content: center;
+}
+
+.bond-mini-graph {
+  width: 100%;
+  max-width: 240px;
+}
+
+/* ---------- Interactive Bond Cards, Rows & Chips ---------- */
+
+.bond-clickable-heading {
+  cursor: pointer;
+  display: inline-block;
+  transition: color var(--motion);
+}
+
+.bond-clickable-heading:hover,
+.bond-clickable-heading:focus-visible {
+  color: var(--ochre-text);
+  outline: none;
+}
+
+[data-view="bond"] .facts-table thead th:first-child {
+  padding-left: 12px;
+}
+
+.bond-clickable-row {
+  cursor: pointer;
+  transition: background var(--motion);
+}
+
+.bond-clickable-row td:first-child {
+  padding-left: 12px;
+}
+
+@media (hover: hover) {
+  .bond-clickable-row:hover td {
+    background: var(--sunken);
+  }
+}
+
+.bond-clickable-row:focus-visible td,
+.bond-clickable-row.row-lit td {
+  background: var(--ochre-wash);
+}
+
+.bond-clickable-row.row-lit {
+  box-shadow: inset 3px 0 0 var(--ochre);
+}
+
+.bond-clickable-row.row-lit td:first-child {
+  padding-left: 12px;
+}
+
+.bond-clickable-card {
+  cursor: pointer;
+  transition: border-color var(--motion), box-shadow var(--motion);
+}
+
+.bond-clickable-card:hover,
+.bond-clickable-card:focus-visible {
+  border-color: var(--ochre);
+  outline: none;
+}
+
+.bond-chip-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.bond-nowrap {
+  white-space: nowrap;
+}
+
+[data-view="bond"] .card h2.serif {
+  text-wrap: balance;
+}
+
+/* ---------- Detail Panel Extras (Timing & Bond) ---------- */
+
+.dp-action-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.bond-dp-who {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.dyn-card.dyn-electromagnetic {
+  border-left: 3px solid var(--ochre);
+}
+
+.dyn-card.dyn-companionship {
+  border-left: 3px solid var(--circuit-integration);
+}
+
+.dyn-card.dyn-compromise {
+  border-left: 3px solid var(--circuit-collective);
+}
+
+.dyn-card.dyn-dominance {
+  border-left: 3px solid var(--ink-3);
+}
+
+.dp-badge.who-a {
+  background: color-mix(in srgb, var(--who-a) 18%, var(--plate));
+  border-color: var(--who-a);
+  color: var(--ink);
+}
+
+.dp-badge.who-b {
+  background: color-mix(in srgb, var(--who-b) 18%, var(--plate));
+  border-color: var(--who-b);
+  color: var(--ink);
+}
+
+.dp-badge.who-both {
+  background: color-mix(in srgb, var(--who-a) 14%, color-mix(in srgb, var(--who-b) 14%, var(--plate)));
+  border-color: var(--who-a);
+  color: var(--ink);
+}
+
+.dp-badge.who-bridged {
+  background: color-mix(in srgb, var(--who-bridged) 22%, var(--plate));
+  border-color: var(--who-bridged);
+  color: var(--ink);
+}
+
+/* ---------- Responsive Mobile Polish ---------- */
+
+@media (max-width: 640px) {
+  .tl-window-label {
+    margin-left: 0;
+    width: 100%;
+  }
+
+  .tl-preset-btn,
+  .tl-zoom-btn,
+  .conn-legend-btn,
+  .weather-pill-btn {
+    min-height: 44px;
+  }
+  .weather-pill-btn {
+    padding: 8px 14px;
+  }
+
+  .bond-individuals-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .tl-era-maha-rect,
+  .tl-era-antara-rect,
+  .tl-ch-bar,
+  .tl-clickable-card,
+  .tl-chapter-trigger,
+  .weather-pill-btn,
+  .conn-legend-btn,
+  .bond-clickable-heading,
+  .bond-clickable-row,
+  .bond-clickable-card {
+    transition: none;
+  }
+}
+
+/* ---------- Compare (/bond) layout polish ---------- */
+
+/* In a stacked view the stack gap already spaces the header; don't add its margin on top */
+.stack-5 > .page-header {
+  margin-bottom: 0;
+}
+
+.bond-empty {
+  width: 100%;
+  max-width: 620px;
+  margin: var(--s5) auto 0;
+  padding: var(--s6);
+  text-align: center;
+  align-items: center;
+}
+
+.bond-empty .row-wrap {
+  justify-content: center;
+  margin-top: var(--s2);
+}
+
+/* Hero: bodygraph on the left, its key and actions on the right (stacks on narrow screens) */
+.bond-composite-hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--s5);
+  align-items: start;
+}
+
+.bond-hero-figure .bond-composite-graph {
+  max-width: 440px;
+}
+
+.bond-hero-info .composite-legend {
+  justify-content: flex-start;
+}
+
+/* Narrow screens: title, text and key first, then the figure */
+@media (max-width: 899px) {
+  .bond-hero-info {
+    order: -1;
+  }
+}
+
+.bond-hero-info .bond-composite-unc-note {
+  text-align: left;
+  margin: 0;
+}
+
+@media (min-width: 900px) {
+  .bond-composite-hero {
+    grid-template-columns: minmax(340px, 440px) minmax(0, 1fr);
+    gap: var(--s6);
+  }
+  .bond-hero-figure .bond-composite-graph {
+    margin: 0;
+  }
+  .bond-hero-info {
+    padding-top: var(--s2);
+  }
+}
+
+@media (min-width: 1024px) and (max-width: 1280px) {
+  body.dp-side-open .bond-composite-hero {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  body.dp-side-open .bond-hero-figure .bond-composite-graph {
+    margin: 0 auto;
+  }
+}
+
+/* One card header system: eyebrow + serif title left, one badge top-right */
+.bond-card-head {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: start;
+  gap: var(--s3);
+}
+
+.bond-card-head > .badge {
+  margin-top: 2px;
+  white-space: nowrap;
+}
+
+.bond-card {
+  height: 100%;
+}
+
+.bond-card > .interpretation-disclosure:last-child {
+  margin-top: auto;
+}
+
+.bond-hd-table th:first-child,
+.bond-hd-table td:first-child {
+  width: 40%;
+}
+
+.bond-syn-table th:last-child,
+.bond-syn-table td:last-child {
+  width: 1%;
+  white-space: nowrap;
+  text-align: right;
+  padding-right: 12px;
+}
+
+.bond-gk-list {
+  grid-template-columns: 148px minmax(0, 1fr);
+  row-gap: var(--s3);
+  align-items: center;
+}
+
+.bond-gk-list dt {
+  align-self: start;
+  padding-top: 8px;
+}
+
+.bond-gk-list .bond-chip-row {
+  margin: 0;
+}
+
+.bond-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--s2);
+}
+
+.bond-toolbar > .btn-primary {
+  margin-right: var(--s2);
+}
+
+@media (max-width: 640px) {
+  .bond-empty {
+    padding: var(--s5) var(--s4);
+    margin-top: var(--s3);
+  }
+  .bond-gk-list {
+    grid-template-columns: minmax(0, 1fr);
+    row-gap: var(--s1);
+  }
+  .bond-gk-list dt {
+    padding-top: var(--s2);
+  }
+}
+
+/* ---------- Timing system clarity ---------- */
+
+.timing-scope {
+  margin-top: 6px;
+  font-size: 14.5px;
+  font-weight: 500;
+  color: var(--ink);
+  max-width: 70ch;
+}
+
+.sys-badge {
+  font-weight: 600;
+  white-space: nowrap;
+  border-width: 1px;
+  border-style: solid;
+}
+
+.sys-badge-western {
+  background: var(--ochre-wash);
+  border-color: color-mix(in srgb, var(--ochre) 45%, transparent);
+  color: var(--ochre-text);
+}
+
+.sys-badge-vedic {
+  background: var(--sidereal-bg);
+  border-color: var(--sidereal-rule);
+  color: var(--sidereal-ink);
+}
+
+.sys-badge-hd {
+  background: var(--transit-soft);
+  border-color: color-mix(in srgb, var(--transit) 40%, transparent);
+  color: var(--transit-text);
+}
+
+.timing-section-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--s2) var(--s3);
+}
+
+.timing-section-title {
+  font-family: var(--font-read);
+  font-size: 19px;
+  font-weight: 600;
+}
+
+.hd-sky-summary {
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.hd-sky-summary > span:first-child {
+  color: var(--ink);
+  font-weight: 600;
+}
+
+@media (max-width: 640px) {
+  .sys-badge {
+    white-space: normal;
+  }
+}
+
+/* ---------- Timing lenses ---------- */
+
+.timing-view > .page-header {
+  margin-bottom: 0;
+}
+
+.lens-switcher {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+  padding: 4px;
+  background: var(--sunken);
+  border: 1px solid var(--rule);
+  border-radius: 999px;
+  width: fit-content;
+  max-width: 100%;
+}
+
+.lens-tab {
+  min-height: 36px;
+  padding: 6px 14px;
+  border: 1px solid transparent;
+  border-radius: 999px;
+  background: transparent;
+  color: var(--ink-2);
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.lens-tab:hover {
+  color: var(--ink);
+  border-color: var(--rule-strong);
+}
+
+/* Selected: ink fill, paper text (reads in greyscale by luminance, not hue) */
+.lens-tab.is-active,
+.lens-tab[aria-selected="true"] {
+  background: var(--ink);
+  color: var(--paper);
+  border-color: var(--ink);
+  font-weight: 600;
+}
+
+.lens-tab:focus-visible {
+  outline: 2px solid var(--ochre-ring);
+  outline-offset: 2px;
+}
+
+@media (max-width: 640px) {
+  /* Phone: an even 3-column grid (All · Astrology · Human Design / Gene Keys · Vedic), no lone stretched pill */
+  .lens-switcher {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    border-radius: var(--r);
+    width: 100%;
+  }
+  .lens-tab {
+    min-width: 0;
+    min-height: 44px;
+    padding: 6px 10px;
+    font-size: 13.5px;
+  }
+  /* Phone touch targets: every tappable row, key and ring at least 44px tall */
+  button.tg-row-main,
+  button.tg-chip,
+  button.tg-date-btn,
+  .tg-link-btn,
+  .tg-key-btn {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+  }
+}
+
+.sys-badge-gk {
+  background: var(--sunken);
+  border-color: var(--rule-strong);
+  color: var(--ink);
+}
+
+/* Vedic lens ruler: today's period gets a heavier outline */
+.tl-era-bar.is-current .tl-era-maha-rect,
+.tl-era-bar.is-current .tl-era-antara-rect {
+  stroke: var(--sidereal-ink);
+  stroke-opacity: 1;
+  stroke-width: 2;
+}
+
+.tl-host[hidden] {
+  display: none;
+}
+
+/* Shared lens pieces */
+.tg-sub {
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--ink);
+}
+
+.tg-sky-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--s2) var(--s3);
+}
+
+.tg-two-col {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr));
+  gap: var(--s4);
+  align-items: start;
+}
+
+.tg-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+.tg-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 4px var(--s2);
+  padding: 7px 0;
+  border-top: 1px solid var(--rule-soft);
+  min-width: 0;
+}
+
+.tg-row:first-child {
+  border-top: none;
+}
+
+.tg-row.is-current {
+  font-weight: 600;
+}
+
+.tg-row-main {
+  flex: 1 1 200px;
+  min-width: 0;
+  overflow-wrap: anywhere;
+  text-align: left;
+  background: none;
+  border: none;
+  padding: 0;
+  color: var(--ink);
+  font: inherit;
+}
+
+button.tg-row-main {
+  cursor: pointer;
+}
+
+button.tg-row-main:hover,
+button.tg-row-main:focus-visible {
+  text-decoration: underline;
+}
+
+.tg-date-btn {
+  flex: 0 0 auto;
+  min-width: 64px;
+  padding: 2px 8px;
+  border: 1px solid var(--control-border);
+  border-radius: 999px;
+  background: var(--plate);
+  color: var(--ink);
+  font-size: 13px;
+  cursor: pointer;
+}
+
+span.tg-date-btn,
+button.tg-date-btn[aria-disabled="true"] {
+  cursor: default;
+}
+
+/* Past the last viewable day: dashed, not dimmed, so it still reads in greyscale. */
+button.tg-date-btn[aria-disabled="true"] {
+  border-style: dashed;
+  color: var(--ink-2);
+}
+
+.tg-row.is-current .tg-date-btn {
+  background: var(--ink);
+  color: var(--paper);
+  border-color: var(--ink);
+}
+
+.tg-link-btn,
+.tg-key-btn {
+  background: none;
+  border: none;
+  padding: 0;
+  font: inherit;
+  color: var(--ochre-text);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+  cursor: pointer;
+}
+
+.tg-key-btn {
+  font-weight: 600;
+}
+
+.tg-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.tg-chip {
+  padding: 4px 12px;
+  border-radius: 999px;
+  border: 1.5px solid var(--transit);
+  background: var(--transit-soft);
+  color: var(--transit-text);
+  font-size: 13.5px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.tg-more > summary {
+  cursor: pointer;
+  font-size: 13.5px;
+  color: var(--ink-2);
+  padding: 4px 0;
+}
+
+.tg-credit {
+  margin: 0;
+  color: var(--ink-3);
+}
+
+.tg-credit a {
+  color: var(--ink-2);
+}
+
+/* All lens: sky bar */
+.tg-sky-bar {
+  display: flex;
+  flex-direction: column;
+  gap: var(--s3);
+}
+
+.tg-sky-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr));
+  gap: var(--s3);
+}
+
+.tg-sky-key {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  min-width: 0;
+  padding: var(--s2) var(--s3);
+  border-left: 3px solid var(--rule-strong);
+  background: var(--sunken);
+  border-radius: var(--r-sm);
+}
+
+.tg-sky-label {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--ink);
+}
+
+/* Human Design lens */
+.tg-hd-hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr);
+  gap: var(--s5);
+  align-items: start;
+}
+
+.tg-hd-figure {
+  display: flex;
+  flex-direction: column;
+  gap: var(--s2);
+  min-width: 0;
+}
+
+.tg-hd-graph {
+  max-width: 460px;
+  width: 100%;
+  margin: 0 auto;
+}
+
+.tg-hd-side {
+  min-width: 0;
+}
+
+.tg-gates-table {
+  width: 100%;
+}
+
+.tg-gates-table .num {
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+
+.tg-ch-personal {
+  border-left: 3px solid var(--transit);
+  padding-left: var(--s2);
+}
+
+@media (max-width: 860px) {
+  .tg-hd-hero {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+/* Gene Keys lens */
+.tg-pulse {
+  display: flex;
+  flex-direction: column;
+  gap: var(--s3);
+}
+
+.tg-pulse-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr));
+  gap: var(--s3);
+}
+
+.tg-pulse-tile {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: var(--s3) var(--s4);
+  border: 1px solid var(--rule);
+  border-radius: var(--r);
+  background: var(--sunken);
+  min-width: 0;
+}
+
+.tg-pulse-tile[data-pulse-body="sun"] {
+  border-left: 4px solid var(--ink);
+}
+
+.tg-pulse-tile[data-pulse-body="earth"] {
+  border-left: 4px dashed var(--ink-2);
+}
+
+.tg-pulse-key .tg-key-btn {
+  font-family: var(--font-read);
+  font-size: 26px;
+  line-height: 1.1;
+  color: var(--ink);
+}
+
+.tg-res-tag {
+  flex: 0 0 auto;
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  padding: 1px 7px;
+  border-radius: 4px;
+  border: 1px solid var(--rule-strong);
+  color: var(--ink);
+}
+
+.tg-res-key .tg-res-tag {
+  background: var(--ink);
+  color: var(--paper);
+  border-color: var(--ink);
+}
+
+.tg-era-title {
+  font-size: 18px;
+}
+
+.tg-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.tg-pulse-tile > .tg-link-btn {
+  align-self: flex-start;
+  text-align: left;
+}
+
+.tg-pulse .badge {
+  white-space: normal;
+}
+
+[data-role="timing-uncertainty"][hidden] {
+  display: none;
+}
+
+@media (max-width: 640px) {
+  .tl-preset-btn,
+  .tl-zoom-btn,
+  .tg-link-btn,
+  .tg-key-btn,
+  .tg-date-btn,
+  .tg-chip,
+  .tg-row-main,
+  .lens-tab {
+    min-width: 44px;
+    min-height: 44px;
+  }
+  .tg-link-btn,
+  .tg-key-btn,
+  .tg-date-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+  }
+  [data-view="timing"] input[type="range"],
+  [data-view="timing"] input[type="date"],
+  [data-view="timing"] .time-travel-slider {
+    min-height: 44px;
+  }
+}
+
+/* Now: the returning home on /timing */
+.now-sky-line {
+  margin-top: var(--s2);
+  color: var(--ink-2);
+  font-size: 15px;
+}
+.now-sky-line .kicker {
+  margin-right: var(--s2);
+}
+.now-home {
+  display: flex;
+  flex-direction: column;
+  gap: var(--s4);
+}
+.now-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--s4);
+}
+@media (min-width: 900px) {
+  .now-grid {
+    grid-template-columns: minmax(0, 3fr) minmax(0, 2fr);
+  }
+}
+.now-block {
+  display: flex;
+  flex-direction: column;
+  gap: var(--s2);
+  min-width: 0;
+}
+.now-quiet .timing-section-title {
+  color: var(--ochre-text);
+}
+.now-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: var(--s2);
+}
+.now-item {
+  display: grid;
+  grid-template-columns: 7.5rem minmax(0, 1fr);
+  align-items: baseline;
+  column-gap: var(--s2);
+  min-width: 0;
+}
+.now-item .badge {
+  justify-self: start;
+}
+.now-item-text {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.now-item-link {
+  background: none;
+  border: 0;
+  padding: 0;
+  font: inherit;
+  color: var(--ink);
+  text-align: left;
+  text-decoration: underline;
+  text-decoration-color: var(--rule-strong);
+  text-underline-offset: 3px;
+  cursor: pointer;
+}
+.now-item-link:hover {
+  text-decoration-color: var(--ochre);
+}
+.now-change-word {
+  font-weight: 600;
+}
+.now-return {
+  display: flex;
+  flex-direction: column;
+  gap: var(--s2);
+  border-top: 1px solid var(--rule-soft);
+  padding-top: var(--s3);
+}
+.now-calendar {
+  display: flex;
+  flex-direction: column;
+  gap: var(--s2);
+}
+.now-privacy summary {
+  cursor: pointer;
+}
+.now-privacy p {
+  margin-top: var(--s1);
+  max-width: 68ch;
+}
+.now-digest {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--s2);
+}
+@media (max-width: 640px), (pointer: coarse) {
+  .now-item-link,
+  .now-privacy summary {
+    min-height: 44px;
+    display: inline-flex;
+    align-items: center;
+  }
+}

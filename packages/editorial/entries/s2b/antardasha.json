@@ -1,0 +1,227 @@
+[
+  {
+    "id": "antardasha.ketu",
+    "kind": "antardasha",
+    "tradition": "vedic",
+    "status": "reviewed",
+    "headline": "Ketu Antardasha",
+    "tension": "Loose ends may bother you more than usual. In Vedic astrology, a Ketu sub-period is a quiet stretch inside the longer one, linked with finishing and clearing out. A subscription may get cancelled, a group chat left, a weekend kept free. All that quiet may feel a little lonely too.",
+    "question": null,
+    "fact": "You are in a {subLord} Antardasha inside your {mahadashaLord} Mahadasha, running {startDate} to {endDate}.",
+    "evidenceSlots": [
+      "subLord",
+      "mahadashaLord",
+      "startDate",
+      "endDate"
+    ],
+    "uncertaintyNote": "Sub-period boundaries depend on the birth Moon's exact degree; without a birth time, dates can shift by years and the active sub-period may change or be omitted.",
+    "sources": [
+      "Original wording written for natal. Draws on classical Jyotish Vimshottari Antardasha practice; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "antardasha.venus",
+    "kind": "antardasha",
+    "tradition": "vedic",
+    "status": "reviewed",
+    "headline": "Venus Antardasha",
+    "tension": "Pretty things and good company may pull at you more. Vedic astrology links a Venus sub-period with affection, art, and comfort. You may want to fix up a room, see friends, or dress up for no reason. Plans with other people can fill the calendar, and the dull jobs may wait.",
+    "question": null,
+    "fact": "You are in a {subLord} Antardasha inside your {mahadashaLord} Mahadasha, running {startDate} to {endDate}.",
+    "evidenceSlots": [
+      "subLord",
+      "mahadashaLord",
+      "startDate",
+      "endDate"
+    ],
+    "uncertaintyNote": "Sub-period boundaries depend on the birth Moon's exact degree; without a birth time, dates can shift by years and the active sub-period may change or be omitted.",
+    "sources": [
+      "Original wording written for natal. Draws on classical Jyotish Vimshottari Antardasha practice; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "antardasha.sun",
+    "kind": "antardasha",
+    "tradition": "vedic",
+    "status": "reviewed",
+    "headline": "Sun Antardasha",
+    "tension": "The Sun has the shortest sub-period of the nine, a year at most. Vedic astrology links it with duty, authority, and being noticed. You may have to make a decision and put your name on it. A boss or a father figure can be on your mind, and a small slight may sting more than you expect.",
+    "question": null,
+    "fact": "You are in a {subLord} Antardasha inside your {mahadashaLord} Mahadasha, running {startDate} to {endDate}.",
+    "evidenceSlots": [
+      "subLord",
+      "mahadashaLord",
+      "startDate",
+      "endDate"
+    ],
+    "uncertaintyNote": "Sub-period boundaries depend on the birth Moon's exact degree; without a birth time, dates can shift by years and the active sub-period may change or be omitted.",
+    "sources": [
+      "Original wording written for natal. Draws on classical Jyotish Vimshottari Antardasha practice; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "antardasha.moon",
+    "kind": "antardasha",
+    "tradition": "vedic",
+    "status": "reviewed",
+    "headline": "Moon Antardasha",
+    "tension": "You may want to be home more. Vedic astrology links a Moon sub-period with family, meals, rest, and the people you feel safe with. A kind word at breakfast, or a sharp one, can stay with you until evening. Looking after everyone can be warm work and still leave you tired.",
+    "question": null,
+    "fact": "You are in a {subLord} Antardasha inside your {mahadashaLord} Mahadasha, running {startDate} to {endDate}.",
+    "evidenceSlots": [
+      "subLord",
+      "mahadashaLord",
+      "startDate",
+      "endDate"
+    ],
+    "uncertaintyNote": "Sub-period boundaries depend on the birth Moon's exact degree; without a birth time, dates can shift by years and the active sub-period may change or be omitted.",
+    "sources": [
+      "Original wording written for natal. Draws on classical Jyotish Vimshottari Antardasha practice; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "antardasha.mars",
+    "kind": "antardasha",
+    "tradition": "vedic",
+    "status": "reviewed",
+    "headline": "Mars Antardasha",
+    "tension": "Waiting can be harder than working. A Mars sub-period, in Vedic astrology, adds speed and nerve to the longer period around it. You may clear a job that sat for months, or send the blunt email. A rushed job may need doing twice, and the reply to that email can take up your evening.",
+    "question": null,
+    "fact": "You are in a {subLord} Antardasha inside your {mahadashaLord} Mahadasha, running {startDate} to {endDate}.",
+    "evidenceSlots": [
+      "subLord",
+      "mahadashaLord",
+      "startDate",
+      "endDate"
+    ],
+    "uncertaintyNote": "Sub-period boundaries depend on the birth Moon's exact degree; without a birth time, dates can shift by years and the active sub-period may change or be omitted.",
+    "sources": [
+      "Original wording written for natal. Draws on classical Jyotish Vimshottari Antardasha practice; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "antardasha.rahu",
+    "kind": "antardasha",
+    "tradition": "vedic",
+    "status": "reviewed",
+    "headline": "Rahu Antardasha",
+    "tension": "New people, odd offers, and sudden plans may turn up. Vedic astrology reads a Rahu sub-period as a restless part of the longer one, keen on whatever is unfamiliar. A yes may be out of your mouth before you have read the small print. Telling a good chance from a shiny one can be hard.",
+    "question": null,
+    "fact": "You are in a {subLord} Antardasha inside your {mahadashaLord} Mahadasha, running {startDate} to {endDate}.",
+    "evidenceSlots": [
+      "subLord",
+      "mahadashaLord",
+      "startDate",
+      "endDate"
+    ],
+    "uncertaintyNote": "Sub-period boundaries depend on the birth Moon's exact degree; without a birth time, dates can shift by years and the active sub-period may change or be omitted.",
+    "sources": [
+      "Original wording written for natal. Draws on classical Jyotish Vimshottari Antardasha practice; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "antardasha.jupiter",
+    "kind": "antardasha",
+    "tradition": "vedic",
+    "status": "reviewed",
+    "headline": "Jupiter Antardasha",
+    "tension": "Good advice may be easier to find, or easier to hear. In Vedic astrology, Jupiter's sub-period adds study, teachers, and a wider view to the longer period it sits in. Signing up for a class, or helping someone younger, may appeal. Hope can run ahead of the budget, and your week may get too full.",
+    "question": null,
+    "fact": "You are in a {subLord} Antardasha inside your {mahadashaLord} Mahadasha, running {startDate} to {endDate}.",
+    "evidenceSlots": [
+      "subLord",
+      "mahadashaLord",
+      "startDate",
+      "endDate"
+    ],
+    "uncertaintyNote": "Sub-period boundaries depend on the birth Moon's exact degree; without a birth time, dates can shift by years and the active sub-period may change or be omitted.",
+    "sources": [
+      "Original wording written for natal. Draws on classical Jyotish Vimshottari Antardasha practice; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "antardasha.saturn",
+    "kind": "antardasha",
+    "tradition": "vedic",
+    "status": "reviewed",
+    "headline": "Saturn Antardasha",
+    "tension": "Some months may be mostly upkeep. Vedic astrology connects Saturn's sub-period with repairs, limits, and steady work inside the longer period. You may fix the roof, pay down a debt, or hear a no you half expected. The work can be so quiet that only you notice it.",
+    "question": null,
+    "fact": "You are in a {subLord} Antardasha inside your {mahadashaLord} Mahadasha, running {startDate} to {endDate}.",
+    "evidenceSlots": [
+      "subLord",
+      "mahadashaLord",
+      "startDate",
+      "endDate"
+    ],
+    "uncertaintyNote": "Sub-period boundaries depend on the birth Moon's exact degree; without a birth time, dates can shift by years and the active sub-period may change or be omitted.",
+    "sources": [
+      "Original wording written for natal. Draws on classical Jyotish Vimshottari Antardasha practice; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "antardasha.mercury",
+    "kind": "antardasha",
+    "tradition": "vedic",
+    "status": "reviewed",
+    "headline": "Mercury Antardasha",
+    "tension": "Your inbox may get busier. In Vedic astrology, a Mercury sub-period turns attention to talking, writing, study, and deals. You may finally read the contract, learn the software, or sort out a muddle with a few clear words. A day of small things can leave the one big thing undone.",
+    "question": null,
+    "fact": "You are in a {subLord} Antardasha inside your {mahadashaLord} Mahadasha, running {startDate} to {endDate}.",
+    "evidenceSlots": [
+      "subLord",
+      "mahadashaLord",
+      "startDate",
+      "endDate"
+    ],
+    "uncertaintyNote": "Sub-period boundaries depend on the birth Moon's exact degree; without a birth time, dates can shift by years and the active sub-period may change or be omitted.",
+    "sources": [
+      "Original wording written for natal. Draws on classical Jyotish Vimshottari Antardasha practice; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  }
+]

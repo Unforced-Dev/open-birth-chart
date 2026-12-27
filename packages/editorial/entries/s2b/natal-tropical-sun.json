@@ -1,0 +1,278 @@
+[
+  {
+    "id": "natal.tropical.sun.aries",
+    "kind": "natal",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "Sun in Aries",
+    "tension": "Mars rules Aries, a fire sign, and Western astrology reads your Sun there as quick to start. You may be the one who says yes, grabs a coat, and works out the plan on the way. Waiting for a group to agree can wear you down. Starting is often easier for you than the middle, when the work gets dull.",
+    "question": null,
+    "fact": "Your birth Sun is in {sign} at {degree} (Tropical).",
+    "evidenceSlots": [
+      "sign",
+      "degree"
+    ],
+    "uncertaintyNote": "The Sun moves about one degree a day; without a birth time, a birth near a sign boundary can place it in an adjacent sign.",
+    "sources": [
+      "Original wording written for natal. Draws on standard Western tropical astrology; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "natal.tropical.sun.taurus",
+    "kind": "natal",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "Sun in Taurus",
+    "tension": "Steady is the usual word in Western astrology for a Sun in Taurus, an earth sign ruled by Venus. Good food, a well-made chair, and a week with no surprises can matter a lot to you. Once you settle on something you tend to stay. That can look loyal to one person and stubborn to the next.",
+    "question": null,
+    "fact": "Your birth Sun is in {sign} at {degree} (Tropical).",
+    "evidenceSlots": [
+      "sign",
+      "degree"
+    ],
+    "uncertaintyNote": "The Sun moves about one degree a day; without a birth time, a birth near a sign boundary can place it in an adjacent sign.",
+    "sources": [
+      "Original wording written for natal. Draws on standard Western tropical astrology; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "natal.tropical.sun.gemini",
+    "kind": "natal",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "Sun in Gemini",
+    "tension": "In Western astrology your Sun is in Gemini, a quick air sign ruled by Mercury. You may find out what you think by saying it out loud. Two books and two projects at once can feel normal to you. The range that keeps you interested can also make it hard to stay with one thing.",
+    "question": null,
+    "fact": "Your birth Sun is in {sign} at {degree} (Tropical).",
+    "evidenceSlots": [
+      "sign",
+      "degree"
+    ],
+    "uncertaintyNote": "The Sun moves about one degree a day; without a birth time, a birth near a sign boundary can place it in an adjacent sign.",
+    "sources": [
+      "Original wording written for natal. Draws on standard Western tropical astrology; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "natal.tropical.sun.cancer",
+    "kind": "natal",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "Sun in Cancer",
+    "tension": "Your Sun is in Cancer, a water sign ruled by the Moon, which Western astrology ties to home, family, and memory. What someone ordered years ago can stay in your mind, and so can the thing they said that hurt. Looking after people can come easily. Saying that you need looking after tends to take longer.",
+    "question": null,
+    "fact": "Your birth Sun is in {sign} at {degree} (Tropical).",
+    "evidenceSlots": [
+      "sign",
+      "degree"
+    ],
+    "uncertaintyNote": "The Sun moves about one degree a day; without a birth time, a birth near a sign boundary can place it in an adjacent sign.",
+    "sources": [
+      "Original wording written for natal. Draws on standard Western tropical astrology; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "natal.tropical.sun.leo",
+    "kind": "natal",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "Sun in Leo",
+    "tension": "Western astrology gives the fire sign Leo to the Sun itself, so this is a Sun in its own sign. You may warm up a room and enjoy being noticed for it. Good work that gets no reply can sting more than you let on. You often praise people in full, and you may hope for the same back.",
+    "question": null,
+    "fact": "Your birth Sun is in {sign} at {degree} (Tropical).",
+    "evidenceSlots": [
+      "sign",
+      "degree"
+    ],
+    "uncertaintyNote": "The Sun moves about one degree a day; without a birth time, a birth near a sign boundary can place it in an adjacent sign.",
+    "sources": [
+      "Original wording written for natal. Draws on standard Western tropical astrology; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "natal.tropical.sun.virgo",
+    "kind": "natal",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "Sun in Virgo",
+    "tension": "The typo on the menu may be the first thing you see. Virgo is an earth sign ruled by Mercury, and Western astrology links your Sun there with detail and useful work. Fixing things can be how you show you care. The same eye often turns on your own work, long after it was good enough.",
+    "question": null,
+    "fact": "Your birth Sun is in {sign} at {degree} (Tropical).",
+    "evidenceSlots": [
+      "sign",
+      "degree"
+    ],
+    "uncertaintyNote": "The Sun moves about one degree a day; without a birth time, a birth near a sign boundary can place it in an adjacent sign.",
+    "sources": [
+      "Original wording written for natal. Draws on standard Western tropical astrology; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "natal.tropical.sun.libra",
+    "kind": "natal",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "Sun in Libra",
+    "tension": "Venus rules Libra, an air sign, and Western astrology reads your Sun there through other people. You may see both sides of a dispute before either side does. That can make you good company and a slow chooser. To keep the peace, you may mention what you wanted only after the plans are made.",
+    "question": null,
+    "fact": "Your birth Sun is in {sign} at {degree} (Tropical).",
+    "evidenceSlots": [
+      "sign",
+      "degree"
+    ],
+    "uncertaintyNote": "The Sun moves about one degree a day; without a birth time, a birth near a sign boundary can place it in an adjacent sign.",
+    "sources": [
+      "Original wording written for natal. Draws on standard Western tropical astrology; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "natal.tropical.sun.scorpio",
+    "kind": "natal",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "Sun in Scorpio",
+    "tension": "When something interests you, half an answer may not do. Western astrology places your Sun in Scorpio, a water sign whose older ruler is Mars, and links it with focus and privacy. You may hold back your trust for a long time, then give nearly all of it. A small slight can stay with you for years.",
+    "question": null,
+    "fact": "Your birth Sun is in {sign} at {degree} (Tropical).",
+    "evidenceSlots": [
+      "sign",
+      "degree"
+    ],
+    "uncertaintyNote": "The Sun moves about one degree a day; without a birth time, a birth near a sign boundary can place it in an adjacent sign.",
+    "sources": [
+      "Original wording written for natal. Draws on standard Western tropical astrology; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "natal.tropical.sun.sagittarius",
+    "kind": "natal",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "Sun in Sagittarius",
+    "tension": "Sagittarius is Jupiter's fire sign, and in Western astrology a Sun there goes with travel, study, and big questions. A trip or a long argument about ideas can lift your week. You may say the honest thing before checking how it sounds. Small print tends to bore you, and it can catch up with you later.",
+    "question": null,
+    "fact": "Your birth Sun is in {sign} at {degree} (Tropical).",
+    "evidenceSlots": [
+      "sign",
+      "degree"
+    ],
+    "uncertaintyNote": "The Sun moves about one degree a day; without a birth time, a birth near a sign boundary can place it in an adjacent sign.",
+    "sources": [
+      "Original wording written for natal. Draws on standard Western tropical astrology; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "natal.tropical.sun.capricorn",
+    "kind": "natal",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "Sun in Capricorn",
+    "tension": "You may have been called grown-up while you were still a child. In Western astrology your Sun is in Capricorn, an earth sign under Saturn, known for duty and long plans. A slow climb can suit you if you can see the top. Rest may feel like something you have to earn, even on a Sunday.",
+    "question": null,
+    "fact": "Your birth Sun is in {sign} at {degree} (Tropical).",
+    "evidenceSlots": [
+      "sign",
+      "degree"
+    ],
+    "uncertaintyNote": "The Sun moves about one degree a day; without a birth time, a birth near a sign boundary can place it in an adjacent sign.",
+    "sources": [
+      "Original wording written for natal. Draws on standard Western tropical astrology; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "natal.tropical.sun.aquarius",
+    "kind": "natal",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "Sun in Aquarius",
+    "tension": "Saturn is the older ruler of Aquarius, an air sign that Western astrology links with ideas, groups, and an independent streak. You may care a lot about fairness for everyone and still be hard to reach by phone. Being told that a thing has to be done one way can make you try another, even when the first one works.",
+    "question": null,
+    "fact": "Your birth Sun is in {sign} at {degree} (Tropical).",
+    "evidenceSlots": [
+      "sign",
+      "degree"
+    ],
+    "uncertaintyNote": "The Sun moves about one degree a day; without a birth time, a birth near a sign boundary can place it in an adjacent sign.",
+    "sources": [
+      "Original wording written for natal. Draws on standard Western tropical astrology; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "natal.tropical.sun.pisces",
+    "kind": "natal",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "Sun in Pisces",
+    "tension": "Pisces is the last sign of the zodiac, a water sign that older Western astrology gives to Jupiter. With your Sun here, you may drift off in a meeting and come back with an idea. Other people's troubles can move you quickly. Saying no, or naming an exact time, may be harder.",
+    "question": null,
+    "fact": "Your birth Sun is in {sign} at {degree} (Tropical).",
+    "evidenceSlots": [
+      "sign",
+      "degree"
+    ],
+    "uncertaintyNote": "The Sun moves about one degree a day; without a birth time, a birth near a sign boundary can place it in an adjacent sign.",
+    "sources": [
+      "Original wording written for natal. Draws on standard Western tropical astrology; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  }
+]

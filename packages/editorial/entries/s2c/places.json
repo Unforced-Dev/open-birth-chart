@@ -1,0 +1,366 @@
+[
+  {
+    "id": "places.sun",
+    "kind": "places",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "Sun Line",
+    "tension": "Near your Sun line, you may feel more visible than you do elsewhere. Astrocartography marks where the Sun was rising, setting, or at its highest or lowest as you were born, and ties those places to confidence and recognition. A stranger may remember your name. Being noticed can be tiring on a day you just want to buy milk.",
+    "question": null,
+    "fact": "Your birth {planetName} sits on the {angleName} ({angleAbbr}) line within {distanceKm} km of {placeName}.",
+    "evidenceSlots": [
+      "planetName",
+      "angleName",
+      "angleAbbr",
+      "distanceKm",
+      "placeName"
+    ],
+    "uncertaintyNote": "Places lines shift roughly one degree of longitude for every four minutes of birth time, so unknown birth times omit this plate.",
+    "sources": [
+      "Original wording written for natal. Draws on standard Western astrocartography practice; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "places.moon",
+    "kind": "places",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "Moon Line",
+    "tension": "A town near your Moon line may feel like somewhere you have lived before. Astrocartography connects it with home, food, family, and moods. You may sleep well there, or cry more easily. Old memories can come in with the groceries, and leaving may be harder than you planned.",
+    "question": null,
+    "fact": "Your birth {planetName} sits on the {angleName} ({angleAbbr}) line within {distanceKm} km of {placeName}.",
+    "evidenceSlots": [
+      "planetName",
+      "angleName",
+      "angleAbbr",
+      "distanceKm",
+      "placeName"
+    ],
+    "uncertaintyNote": "Places lines shift roughly one degree of longitude for every four minutes of birth time, so unknown birth times omit this plate.",
+    "sources": [
+      "Original wording written for natal. Draws on standard Western astrocartography practice; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "places.mercury",
+    "kind": "places",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "Mercury Line",
+    "tension": "Your phone may be busier along your Mercury line. In astrocartography, these are places for talk, study, trade, and short trips. A new language may come to you quickly, or word of three jobs in one afternoon. So much coming and going can leave your head buzzing at bedtime.",
+    "question": null,
+    "fact": "Your birth {planetName} sits on the {angleName} ({angleAbbr}) line within {distanceKm} km of {placeName}.",
+    "evidenceSlots": [
+      "planetName",
+      "angleName",
+      "angleAbbr",
+      "distanceKm",
+      "placeName"
+    ],
+    "uncertaintyNote": "Places lines shift roughly one degree of longitude for every four minutes of birth time, so unknown birth times omit this plate.",
+    "sources": [
+      "Original wording written for natal. Draws on standard Western astrocartography practice; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "places.venus",
+    "kind": "places",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "Venus Line",
+    "tension": "On a Venus line, the light in the café may be half the reason you stay. Astrocartography links these places with pleasure, friendship, art, and love. Friends may come more easily, and you may dress better to meet them. Money can slip away on nice things, and a hard task may wait while you have one more coffee.",
+    "question": null,
+    "fact": "Your birth {planetName} sits on the {angleName} ({angleAbbr}) line within {distanceKm} km of {placeName}.",
+    "evidenceSlots": [
+      "planetName",
+      "angleName",
+      "angleAbbr",
+      "distanceKm",
+      "placeName"
+    ],
+    "uncertaintyNote": "Places lines shift roughly one degree of longitude for every four minutes of birth time, so unknown birth times omit this plate.",
+    "sources": [
+      "Original wording written for natal. Draws on standard Western astrocartography practice; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "places.mars",
+    "kind": "places",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "Mars Line",
+    "tension": "Life may speed up for you on a Mars line. Astrocartography gives these places drive, courage, and a shorter temper. Starting a business, joining a gym, or having it out with a landlord may all seem like good ideas. Some people feel stronger there, and others find that every errand can turn into a small battle.",
+    "question": null,
+    "fact": "Your birth {planetName} sits on the {angleName} ({angleAbbr}) line within {distanceKm} km of {placeName}.",
+    "evidenceSlots": [
+      "planetName",
+      "angleName",
+      "angleAbbr",
+      "distanceKm",
+      "placeName"
+    ],
+    "uncertaintyNote": "Places lines shift roughly one degree of longitude for every four minutes of birth time, so unknown birth times omit this plate.",
+    "sources": [
+      "Original wording written for natal. Draws on standard Western astrocartography practice; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "places.jupiter",
+    "kind": "places",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "Jupiter Line",
+    "tension": "More may seem possible to you where Jupiter's line runs. Astrocartography ties it to luck, learning, and a wider circle, so a course or a long trip can suit it. Doors may open because you felt cheerful enough to knock. You can also say yes to too much, eat too well, and come home with a lighter wallet.",
+    "question": null,
+    "fact": "Your birth {planetName} sits on the {angleName} ({angleAbbr}) line within {distanceKm} km of {placeName}.",
+    "evidenceSlots": [
+      "planetName",
+      "angleName",
+      "angleAbbr",
+      "distanceKm",
+      "placeName"
+    ],
+    "uncertaintyNote": "Places lines shift roughly one degree of longitude for every four minutes of birth time, so unknown birth times omit this plate.",
+    "sources": [
+      "Original wording written for natal. Draws on standard Western astrocartography practice; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "places.saturn",
+    "kind": "places",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "Saturn Line",
+    "tension": "A Saturn line is seldom anyone's idea of a vacation. Astrocartography links it with work, duty, and time alone. You may get more done there in a year than in three elsewhere, and earn some respect. The winters can feel long, and friends may take time to find, though the ones you make often last.",
+    "question": null,
+    "fact": "Your birth {planetName} sits on the {angleName} ({angleAbbr}) line within {distanceKm} km of {placeName}.",
+    "evidenceSlots": [
+      "planetName",
+      "angleName",
+      "angleAbbr",
+      "distanceKm",
+      "placeName"
+    ],
+    "uncertaintyNote": "Places lines shift roughly one degree of longitude for every four minutes of birth time, so unknown birth times omit this plate.",
+    "sources": [
+      "Original wording written for natal. Draws on standard Western astrocartography practice; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "places.uranus",
+    "kind": "places",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "Uranus Line",
+    "tension": "Plans may not survive long on your Uranus line. Astrocartography reads these as places of surprise, freedom, and odd good company. You may change your field, your hours, or your mind about something you were sure of. It can be exciting for a month and hard on the nerves for a year.",
+    "question": null,
+    "fact": "Your birth {planetName} sits on the {angleName} ({angleAbbr}) line within {distanceKm} km of {placeName}.",
+    "evidenceSlots": [
+      "planetName",
+      "angleName",
+      "angleAbbr",
+      "distanceKm",
+      "placeName"
+    ],
+    "uncertaintyNote": "Places lines shift roughly one degree of longitude for every four minutes of birth time, so unknown birth times omit this plate.",
+    "sources": [
+      "Original wording written for natal. Draws on standard Western astrocartography practice; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "places.neptune",
+    "kind": "places",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "Neptune Line",
+    "tension": "Fog, sea air, and a loose sense of time may go with your Neptune line. Astrocartography connects these places with art, faith, dreams, and confusion. You might write songs there, or feel unusually gentle toward strangers. Practical matters can blur, and it may take you a while to see a place, or a person, as they are.",
+    "question": null,
+    "fact": "Your birth {planetName} sits on the {angleName} ({angleAbbr}) line within {distanceKm} km of {placeName}.",
+    "evidenceSlots": [
+      "planetName",
+      "angleName",
+      "angleAbbr",
+      "distanceKm",
+      "placeName"
+    ],
+    "uncertaintyNote": "Places lines shift roughly one degree of longitude for every four minutes of birth time, so unknown birth times omit this plate.",
+    "sources": [
+      "Original wording written for natal. Draws on standard Western astrocartography practice; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "places.pluto",
+    "kind": "places",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "Pluto Line",
+    "tension": "Astrocartography treats a Pluto line as a place that can get under your skin. Power, endings, and strong feelings are its usual subjects. You may dig into work there, or into something in yourself you had left alone. A short talk with a neighbor can turn heavy, and stay with you longer than it would elsewhere.",
+    "question": null,
+    "fact": "Your birth {planetName} sits on the {angleName} ({angleAbbr}) line within {distanceKm} km of {placeName}.",
+    "evidenceSlots": [
+      "planetName",
+      "angleName",
+      "angleAbbr",
+      "distanceKm",
+      "placeName"
+    ],
+    "uncertaintyNote": "Places lines shift roughly one degree of longitude for every four minutes of birth time, so unknown birth times omit this plate.",
+    "sources": [
+      "Original wording written for natal. Draws on standard Western astrocartography practice; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "places.angle.mc",
+    "kind": "places",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "Midheaven (MC) Line",
+    "tension": "What you do for work may count for more along a Midheaven line. A planet was at its highest there when you were born, and astrocartography reads the place for career and reputation. People may ask what you do before they ask anything else. It can be good for getting ahead, and thin on evenings at home.",
+    "question": null,
+    "fact": "Your birth {planetName} sits on the {angleName} ({angleAbbr}) line near {placeName}, {distanceKm} km from exact.",
+    "evidenceSlots": [
+      "planetName",
+      "angleName",
+      "angleAbbr",
+      "placeName",
+      "distanceKm"
+    ],
+    "uncertaintyNote": "Every places line moves about one degree of longitude for each four minutes of birth time, so a fifteen-minute error can shift it by hundreds of kilometers; unknown birth times omit this plate.",
+    "sources": [
+      "Original wording written for natal. Draws on standard Western astrocartography practice; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "places.angle.ic",
+    "kind": "places",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "Imum Coeli (IC) Line",
+    "tension": "On an IC line, a planet was at its lowest point, below the horizon, when you were born. Astrocartography reads the line for home, family, and private life. You may feel settled there, or find yourself thinking about your parents. Home can take up more of your attention, which can be restful or a little lonely.",
+    "question": null,
+    "fact": "Your birth {planetName} sits on the {angleName} ({angleAbbr}) line near {placeName}, {distanceKm} km from exact.",
+    "evidenceSlots": [
+      "planetName",
+      "angleName",
+      "angleAbbr",
+      "placeName",
+      "distanceKm"
+    ],
+    "uncertaintyNote": "Every places line moves about one degree of longitude for each four minutes of birth time, so a fifteen-minute error can shift it by hundreds of kilometers; unknown birth times omit this plate.",
+    "sources": [
+      "Original wording written for natal. Draws on standard Western astrocartography practice; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "places.angle.asc",
+    "kind": "places",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "Ascendant (ASC) Line",
+    "tension": "A planet was coming up in the east along this line as you were born. Astrocartography ties the Ascendant line to your body, your manner, and how strangers take you. You may walk differently there, or be treated as someone a bit new. It can be freeing, and odd when a friend from home comes to visit.",
+    "question": null,
+    "fact": "Your birth {planetName} sits on the {angleName} ({angleAbbr}) line near {placeName}, {distanceKm} km from exact.",
+    "evidenceSlots": [
+      "planetName",
+      "angleName",
+      "angleAbbr",
+      "placeName",
+      "distanceKm"
+    ],
+    "uncertaintyNote": "Every places line moves about one degree of longitude for each four minutes of birth time, so a fifteen-minute error can shift it by hundreds of kilometers; unknown birth times omit this plate.",
+    "sources": [
+      "Original wording written for natal. Draws on standard Western astrocartography practice; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "places.angle.dsc",
+    "kind": "places",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "Descendant (DSC) Line",
+    "tension": "Other people may be the main event along a Descendant line. A planet was setting there at your birth, and astrocartography reads the place for partners, close friends, clients, and rivals. You may meet someone who matters to you. With so many people to consider, it can be harder to know what you want.",
+    "question": null,
+    "fact": "Your birth {planetName} sits on the {angleName} ({angleAbbr}) line near {placeName}, {distanceKm} km from exact.",
+    "evidenceSlots": [
+      "planetName",
+      "angleName",
+      "angleAbbr",
+      "placeName",
+      "distanceKm"
+    ],
+    "uncertaintyNote": "Every places line moves about one degree of longitude for each four minutes of birth time, so a fifteen-minute error can shift it by hundreds of kilometers; unknown birth times omit this plate.",
+    "sources": [
+      "Original wording written for natal. Draws on standard Western astrocartography practice; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  }
+]

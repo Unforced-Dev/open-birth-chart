@@ -1,0 +1,554 @@
+[
+  {
+    "id": "tropical.mc.aries",
+    "kind": "natal",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "Aries Midheaven",
+    "tension": "At work, starting things may often fall to you. Western astrology gives an Aries Midheaven to Mars and expects a career with some push in it. Working for yourself, or being early in a new field, can suit you. The paperwork that follows may sit in a tray until someone else gets tired of looking at it.",
+    "question": null,
+    "fact": "Your Midheaven (MC) is {sign} at {degree} (Tropical).",
+    "evidenceSlots": [
+      "sign",
+      "degree"
+    ],
+    "uncertaintyNote": "The Midheaven moves through all twelve signs each day; it is omitted without a birth time and can shift when birth time is approximate.",
+    "sources": [
+      "Original wording written for natal. Draws on standard Western tropical astrology; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "tropical.mc.taurus",
+    "kind": "natal",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "Taurus Midheaven",
+    "tension": "A steady paycheck and something solid to show for the week may mean a lot to you. With Taurus at the top of your chart, Western astrology puts Venus over your working life and thinks of food, craft, money, and land. People can come to rely on you. You may stay in a job two years after you stopped liking it.",
+    "question": null,
+    "fact": "Your Midheaven (MC) is {sign} at {degree} (Tropical).",
+    "evidenceSlots": [
+      "sign",
+      "degree"
+    ],
+    "uncertaintyNote": "The Midheaven moves through all twelve signs each day; it is omitted without a birth time and can shift when birth time is approximate.",
+    "sources": [
+      "Original wording written for natal. Draws on standard Western tropical astrology; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "tropical.mc.gemini",
+    "kind": "natal",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "Gemini Midheaven",
+    "tension": "One job title may not cover it. Gemini at the Midheaven gives Mercury your public side, and Western astrology links that with writing, teaching, selling, and two careers at once. You can be the person who knows whom to call. At parties, explaining what you do for a living may take a while.",
+    "question": null,
+    "fact": "Your Midheaven (MC) is {sign} at {degree} (Tropical).",
+    "evidenceSlots": [
+      "sign",
+      "degree"
+    ],
+    "uncertaintyNote": "The Midheaven moves through all twelve signs each day; it is omitted without a birth time and can shift when birth time is approximate.",
+    "sources": [
+      "Original wording written for natal. Draws on standard Western tropical astrology; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "tropical.mc.cancer",
+    "kind": "natal",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "Cancer Midheaven",
+    "tension": "Colleagues may bring you their troubles along with their invoices. In Western astrology, a Cancer Midheaven puts the Moon over your career and points to care, food, housing, and family businesses. You can make a workplace feel like somewhere to belong. Criticism there may follow you home and sit down to dinner.",
+    "question": null,
+    "fact": "Your Midheaven (MC) is {sign} at {degree} (Tropical).",
+    "evidenceSlots": [
+      "sign",
+      "degree"
+    ],
+    "uncertaintyNote": "The Midheaven moves through all twelve signs each day; it is omitted without a birth time and can shift when birth time is approximate.",
+    "sources": [
+      "Original wording written for natal. Draws on standard Western tropical astrology; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "tropical.mc.leo",
+    "kind": "natal",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "Leo Midheaven",
+    "tension": "Your name may matter to you, spelled right and on the door. The Sun rules a Leo Midheaven, and Western astrology reads that as work that gets seen: the stage, the classroom, the front of the shop. You can warm up a whole team, and a project that goes out without your name may bother you for months.",
+    "question": null,
+    "fact": "Your Midheaven (MC) is {sign} at {degree} (Tropical).",
+    "evidenceSlots": [
+      "sign",
+      "degree"
+    ],
+    "uncertaintyNote": "The Midheaven moves through all twelve signs each day; it is omitted without a birth time and can shift when birth time is approximate.",
+    "sources": [
+      "Original wording written for natal. Draws on standard Western tropical astrology; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "tropical.mc.virgo",
+    "kind": "natal",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "Virgo Midheaven",
+    "tension": "The error on page nine may be yours to find. Western astrology gives a Virgo Midheaven to Mercury and thinks of health, editing, repair, and skilled help. You can become the one people trust to get it right. Good work of this kind is easy to miss, so you may hear about the one slip and not the hundred saves.",
+    "question": null,
+    "fact": "Your Midheaven (MC) is {sign} at {degree} (Tropical).",
+    "evidenceSlots": [
+      "sign",
+      "degree"
+    ],
+    "uncertaintyNote": "The Midheaven moves through all twelve signs each day; it is omitted without a birth time and can shift when birth time is approximate.",
+    "sources": [
+      "Original wording written for natal. Draws on standard Western tropical astrology; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "tropical.mc.libra",
+    "kind": "natal",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "Libra Midheaven",
+    "tension": "Two people who can't agree may both be glad when you join the meeting. In Western astrology Venus rules a Libra Midheaven, and the career tends toward law, design, advice, or working in pairs. Your manners can open doors, but choosing a side in public may cost you a night's sleep.",
+    "question": null,
+    "fact": "Your Midheaven (MC) is {sign} at {degree} (Tropical).",
+    "evidenceSlots": [
+      "sign",
+      "degree"
+    ],
+    "uncertaintyNote": "The Midheaven moves through all twelve signs each day; it is omitted without a birth time and can shift when birth time is approximate.",
+    "sources": [
+      "Original wording written for natal. Draws on standard Western tropical astrology; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "tropical.mc.scorpio",
+    "kind": "natal",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "Scorpio Midheaven",
+    "tension": "Locked files, hard cases, and other people's money may end up on your desk. Western astrology gives a Scorpio Midheaven to Mars, by the older system, and links it with research, surgery, finance, and emergencies. You can keep a confidence for years. A boss might wonder what else you aren't telling them.",
+    "question": null,
+    "fact": "Your Midheaven (MC) is {sign} at {degree} (Tropical).",
+    "evidenceSlots": [
+      "sign",
+      "degree"
+    ],
+    "uncertaintyNote": "The Midheaven moves through all twelve signs each day; it is omitted without a birth time and can shift when birth time is approximate.",
+    "sources": [
+      "Original wording written for natal. Draws on standard Western tropical astrology; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "tropical.mc.sagittarius",
+    "kind": "natal",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "Sagittarius Midheaven",
+    "tension": "An office with no window may not hold you for long. Jupiter rules a Sagittarius Midheaven, and Western astrology ties that to teaching, publishing, law, and travel. You can make a dry subject sound like a trip abroad. The big picture often comes easily, while last month's expense report may still be in your bag.",
+    "question": null,
+    "fact": "Your Midheaven (MC) is {sign} at {degree} (Tropical).",
+    "evidenceSlots": [
+      "sign",
+      "degree"
+    ],
+    "uncertaintyNote": "The Midheaven moves through all twelve signs each day; it is omitted without a birth time and can shift when birth time is approximate.",
+    "sources": [
+      "Original wording written for natal. Draws on standard Western tropical astrology; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "tropical.mc.capricorn",
+    "kind": "natal",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "Capricorn Midheaven",
+    "tension": "Promotion may come to you slowly, one rung after another. Western astrology puts Saturn in charge of a Capricorn Midheaven and links it with management, public office, and jobs that take years to learn. You may be given responsibility young. With each rung there may be more to sign and fewer people to joke with.",
+    "question": null,
+    "fact": "Your Midheaven (MC) is {sign} at {degree} (Tropical).",
+    "evidenceSlots": [
+      "sign",
+      "degree"
+    ],
+    "uncertaintyNote": "The Midheaven moves through all twelve signs each day; it is omitted without a birth time and can shift when birth time is approximate.",
+    "sources": [
+      "Original wording written for natal. Draws on standard Western tropical astrology; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "tropical.mc.aquarius",
+    "kind": "natal",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "Aquarius Midheaven",
+    "tension": "Your career may be hard to explain to your grandparents. In Western astrology, an Aquarius Midheaven belongs to Saturn by the older system and leans toward science, technology, and causes shared by a group. You can often see how a whole place could run better. Hearing that this is just how it's done may wear on you.",
+    "question": null,
+    "fact": "Your Midheaven (MC) is {sign} at {degree} (Tropical).",
+    "evidenceSlots": [
+      "sign",
+      "degree"
+    ],
+    "uncertaintyNote": "The Midheaven moves through all twelve signs each day; it is omitted without a birth time and can shift when birth time is approximate.",
+    "sources": [
+      "Original wording written for natal. Draws on standard Western tropical astrology; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "tropical.mc.pisces",
+    "kind": "natal",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "Pisces Midheaven",
+    "tension": "Work that helps someone, or moves them, may be what keeps you going. Jupiter is the older ruler of a Pisces Midheaven, and Western astrology connects it with art, music, healing, and charity. Other people may see in you whatever they need. Setting a fee, or a finishing time, can be harder than the job itself.",
+    "question": null,
+    "fact": "Your Midheaven (MC) is {sign} at {degree} (Tropical).",
+    "evidenceSlots": [
+      "sign",
+      "degree"
+    ],
+    "uncertaintyNote": "The Midheaven moves through all twelve signs each day; it is omitted without a birth time and can shift when birth time is approximate.",
+    "sources": [
+      "Original wording written for natal. Draws on standard Western tropical astrology; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "tropical.house.1",
+    "kind": "natal",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "House 1",
+    "tension": "Before you say a word, your first house may have spoken. Western astrology places the body, your manner, and first impressions here, along with the rising sign. It can describe how you enter a party or face a Monday, which may not match how you feel inside, so people can be surprised by you later.",
+    "question": null,
+    "fact": "Your 1st house cusp is in {sign} ({houseSystem}).",
+    "evidenceSlots": [
+      "sign",
+      "houseSystem"
+    ],
+    "uncertaintyNote": "House placements depend on birth time and place; they are omitted when birth time is unknown.",
+    "sources": [
+      "Original wording written for natal. Draws on traditional Western house meanings; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "tropical.house.2",
+    "kind": "natal",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "House 2",
+    "tension": "Your wallet, your pantry, and what you can do for a living all go in the second house. Western astrology reads it for money, belongings, and what you value. The sign on it may describe how you shop and save. A bad month can feel like a comment on your worth, even when it is only a bad month.",
+    "question": null,
+    "fact": "Your 2nd house cusp is in {sign} ({houseSystem}).",
+    "evidenceSlots": [
+      "sign",
+      "houseSystem"
+    ],
+    "uncertaintyNote": "House placements depend on birth time and place; they are omitted when birth time is unknown.",
+    "sources": [
+      "Original wording written for natal. Draws on traditional Western house meanings; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "tropical.house.3",
+    "kind": "natal",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "House 3",
+    "tension": "Group chats, short drives, and the neighbor over the fence belong to the third house. In Western astrology it also covers brothers and sisters, early school, and how you pick things up. One day of errands may touch all of it. So much coming and going can leave you little room for one long thought.",
+    "question": null,
+    "fact": "Your 3rd house cusp is in {sign} ({houseSystem}).",
+    "evidenceSlots": [
+      "sign",
+      "houseSystem"
+    ],
+    "uncertaintyNote": "House placements depend on birth time and place; they are omitted when birth time is unknown.",
+    "sources": [
+      "Original wording written for natal. Draws on traditional Western house meanings; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "tropical.house.4",
+    "kind": "natal",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "House 4",
+    "tension": "Where you kick off your shoes is fourth house ground. Western astrology gives it home, parents, family history, and the end of the day. Its sign may show what makes a place feel like yours. Old arguments can live here too, and a visit to your parents may turn you fourteen again by supper.",
+    "question": null,
+    "fact": "Your 4th house cusp is in {sign} ({houseSystem}).",
+    "evidenceSlots": [
+      "sign",
+      "houseSystem"
+    ],
+    "uncertaintyNote": "House placements depend on birth time and place; they are omitted when birth time is unknown.",
+    "sources": [
+      "Original wording written for natal. Draws on traditional Western house meanings; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "tropical.house.5",
+    "kind": "natal",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "House 5",
+    "tension": "Play has a house of its own. Western astrology puts the fifth in charge of fun, romance, children, and anything you make for the joy of it. Its sign may show how you flirt or what you would do with a free Saturday. Caring what others think can spoil it, and a hobby may slowly turn into a job.",
+    "question": null,
+    "fact": "Your 5th house cusp is in {sign} ({houseSystem}).",
+    "evidenceSlots": [
+      "sign",
+      "houseSystem"
+    ],
+    "uncertaintyNote": "House placements depend on birth time and place; they are omitted when birth time is unknown.",
+    "sources": [
+      "Original wording written for natal. Draws on traditional Western house meanings; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "tropical.house.6",
+    "kind": "natal",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "House 6",
+    "tension": "The sixth house runs on lists: the dentist, the laundry, the dog's pills. In Western astrology it holds daily work, health, pets, and being useful to others. You may feel better when these small things are in order. They tend to multiply, and a whole year can go by in keeping up with them.",
+    "question": null,
+    "fact": "Your 6th house cusp is in {sign} ({houseSystem}).",
+    "evidenceSlots": [
+      "sign",
+      "houseSystem"
+    ],
+    "uncertaintyNote": "House placements depend on birth time and place; they are omitted when birth time is unknown.",
+    "sources": [
+      "Original wording written for natal. Draws on traditional Western house meanings; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "tropical.house.7",
+    "kind": "natal",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "House 7",
+    "tension": "Across the table from you sits the seventh house. Western astrology gives it marriage, business partners, and open rivals, the people you meet face to face. Its sign may describe who you are drawn to, and sometimes who drives you crazy. A trait you dislike in a partner can turn out to be one of your own.",
+    "question": null,
+    "fact": "Your 7th house cusp is in {sign} ({houseSystem}).",
+    "evidenceSlots": [
+      "sign",
+      "houseSystem"
+    ],
+    "uncertaintyNote": "House placements depend on birth time and place; they are omitted when birth time is unknown.",
+    "sources": [
+      "Original wording written for natal. Draws on traditional Western house meanings; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "tropical.house.8",
+    "kind": "natal",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "House 8",
+    "tension": "Joint accounts, loans, and a late aunt's furniture all go to the eighth house. Western astrology reads it for what you share, owe, and inherit, and for death and deep trust. You may find these talks hard to start, and leaving them for later can be costly, in money or in how close two people feel.",
+    "question": null,
+    "fact": "Your 8th house cusp is in {sign} ({houseSystem}).",
+    "evidenceSlots": [
+      "sign",
+      "houseSystem"
+    ],
+    "uncertaintyNote": "House placements depend on birth time and place; they are omitted when birth time is unknown.",
+    "sources": [
+      "Original wording written for natal. Draws on traditional Western house meanings; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "tropical.house.9",
+    "kind": "natal",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "House 9",
+    "tension": "Airports, lecture halls, and temples share one part of your chart. Western astrology calls it the ninth house and gives it long journeys, higher study, law, and belief. Its sign may show what you do with a big question. It can be easier to plan a month in Peru than to ask your own brother what he believes.",
+    "question": null,
+    "fact": "Your 9th house cusp is in {sign} ({houseSystem}).",
+    "evidenceSlots": [
+      "sign",
+      "houseSystem"
+    ],
+    "uncertaintyNote": "House placements depend on birth time and place; they are omitted when birth time is unknown.",
+    "sources": [
+      "Original wording written for natal. Draws on traditional Western house meanings; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "tropical.house.10",
+    "kind": "natal",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "House 10",
+    "tension": "What strangers know you for is a tenth house matter. In Western astrology this is the high part of the chart, and it covers career, reputation, and dealings with whoever is in charge. You may notice it on the day of a review or a promotion. A good name can take years to build, and a few of your weekends too.",
+    "question": null,
+    "fact": "Your 10th house cusp is in {sign} ({houseSystem}).",
+    "evidenceSlots": [
+      "sign",
+      "houseSystem"
+    ],
+    "uncertaintyNote": "House placements depend on birth time and place; they are omitted when birth time is unknown.",
+    "sources": [
+      "Original wording written for natal. Draws on traditional Western house meanings; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "tropical.house.11",
+    "kind": "natal",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "House 11",
+    "tension": "Friends who turn into a band, a team, or a book club are what the eleventh house is about. Western astrology gives it groups, allies, and hopes for the future. Its sign may show the part you play in a crowd, though having many people to see can still leave you short of one to call at midnight.",
+    "question": null,
+    "fact": "Your 11th house cusp is in {sign} ({houseSystem}).",
+    "evidenceSlots": [
+      "sign",
+      "houseSystem"
+    ],
+    "uncertaintyNote": "House placements depend on birth time and place; they are omitted when birth time is unknown.",
+    "sources": [
+      "Original wording written for natal. Draws on traditional Western house meanings; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "tropical.house.12",
+    "kind": "natal",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "House 12",
+    "tension": "Behind a closed door is where the twelfth house does its work. Western astrology links it with rest, solitude, hospitals, and things kept out of sight, even from yourself. You may know it from a worry you couldn't name, or a very long nap. Time alone may do you good, until you notice the phone has been off for three days.",
+    "question": null,
+    "fact": "Your 12th house cusp is in {sign} ({houseSystem}).",
+    "evidenceSlots": [
+      "sign",
+      "houseSystem"
+    ],
+    "uncertaintyNote": "House placements depend on birth time and place; they are omitted when birth time is unknown.",
+    "sources": [
+      "Original wording written for natal. Draws on traditional Western house meanings; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  }
+]

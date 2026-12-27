@@ -1,0 +1,103 @@
+{
+  // Open Birth Chart. The top level is staging (natal.unforced.dev); `env.production` below is the public
+  // site (openbirthchart.com). Same code, separate Worker, database and key stores.
+  // Local dev:  npx wrangler d1 migrations apply natal-staging --local && npx wrangler dev --local
+  // Deploy:     scripts/deploy-production.sh
+  "name": "natal-staging",
+  "main": "worker/index.js",
+  "compatibility_date": "2026-12-01",
+  "compatibility_flags": ["nodejs_compat", "global_fetch_strictly_public"],
+  "assets": {
+    "directory": "./app/dist",
+    "binding": "ASSETS",
+    "not_found_handling": "single-page-application",
+    // CRITICAL: browser navigations (Sec-Fetch-Mode: navigate) to paths that aren't files get
+    // index.html BEFORE the Worker runs unless listed here. Without this, magic-link verify and
+    // OAuth consent serve the SPA shell and sign-in breaks in real browsers, reference pages
+    // (/gate/34) open as an empty app, and www can't redirect. Only the built files skip the Worker.
+    "run_worker_first": [
+      "/*", "!/assets/*", "!/fonts/*", "!/icons/*"
+    ]
+  },
+  "dev": { "host": "localhost:8787" },
+  "workers_dev": false,
+  "routes": [
+    { "pattern": "natal.unforced.dev", "custom_domain": true }
+  ],
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "natal-staging",
+      "database_id": "f45b2355-8c96-40e4-b2b1-e30b080384b9"
+    }
+  ],
+  "kv_namespaces": [
+    { "binding": "OAUTH_KV", "id": "3c091cf845a4437285c11391ad4575f8" },
+    { "binding": "CALC_CACHE", "id": "277d701876c146eb80f6478802c094ea" }
+  ],
+  "send_email": [
+    { "name": "SEND_EMAIL" }
+  ],
+  "triggers": {
+    "crons": ["0 15 * * *"]
+  },
+  "rules": [
+    { "type": "Data", "globs": ["**/*.ttf"], "fallthrough": true }
+  ],
+  "vars": {
+    // The site's own address: links, calendar ids, sign-in and AI connections all follow it.
+    "SITE_ORIGIN": "https://natal.unforced.dev",
+    "SERVICE_NAME": "natal-staging",
+    "PERSONAL_OPEN_BETA": "true",
+    // Our Claude gateway (needs a key set as a secret). Point it at yours; see "Self-host" in README.md.
+    "AI_GATEWAY_URL": "https://haiku-gateway.unforced.workers.dev",
+    "STAGING": "true",
+    // Places search falls back to Open-Meteo geocoding (server-side) for towns the offline index lacks.
+    "ENABLE_EXTERNAL_GEOCODE": "true",
+    // Sender for magic links and digests. Must be on a domain onboarded to Cloudflare Email Sending
+    // (unforced.dev is; the natal. subdomain is not).
+    "EMAIL_FROM": "natal@unforced.dev"
+  },
+  "observability": {
+    "enabled": true
+  },
+
+  "env": {
+    // npx wrangler deploy --env production (through scripts/deploy-production.sh). Vars and bindings are
+    // not inherited, so all of them are repeated here. No STAGING: search engines may index the site.
+    "production": {
+      "name": "open-birth-chart",
+      "workers_dev": false,
+      "routes": [
+        { "pattern": "openbirthchart.com", "custom_domain": true },
+        // The Worker sends www to the bare address.
+        { "pattern": "www.openbirthchart.com", "custom_domain": true }
+      ],
+      "d1_databases": [
+        {
+          "binding": "DB",
+          "database_name": "open-birth-chart",
+          "database_id": "77eddbc9-c7b6-4cd1-b7e5-064f7455c9bd"
+        }
+      ],
+      "kv_namespaces": [
+        // obc-prod-oauth, obc-prod-calc-cache
+        { "binding": "OAUTH_KV", "id": "5a973fd4e57e4447b8a5e5b91319ec36" },
+        { "binding": "CALC_CACHE", "id": "5752027e13764debb57605aaf7f9bc8a" }
+      ],
+      "send_email": [
+        { "name": "SEND_EMAIL" }
+      ],
+      "vars": {
+        "SITE_ORIGIN": "https://openbirthchart.com",
+        "SERVICE_NAME": "open-birth-chart",
+        "EMAIL_FROM": "hello@openbirthchart.com",
+        "PERSONAL_OPEN_BETA": "true",
+        "AI_GATEWAY_URL": "https://haiku-gateway.unforced.workers.dev",
+        "ENABLE_EXTERNAL_GEOCODE": "true",
+        // Show reviewed notes on the public site (set to "false" to show approved notes only).
+        "SHOW_REVIEWED_NOTES": "true"
+      }
+    }
+  }
+}

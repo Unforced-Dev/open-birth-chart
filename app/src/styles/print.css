@@ -1,0 +1,303 @@
+/* ==========================================================================
+   Open Birth Chart — 7-Page Typeset Print Folio Stylesheet
+   Vector SVG plates, selectable vector text, A4 & Letter support.
+   ========================================================================== */
+
+.folio-print-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--s3);
+  padding: var(--s4);
+  background: var(--plate);
+  border: 1px solid var(--rule);
+  border-radius: var(--r);
+  margin-bottom: var(--s5);
+}
+
+.folio-print-toolbar .select {
+  width: auto;
+  min-height: 38px;
+  padding: 6px 10px;
+  font-size: 13.5px;
+}
+
+.folio-pages {
+  display: flex;
+  flex-direction: column;
+  gap: var(--s6);
+  align-items: center;
+}
+
+/* Every page is one sheet: a fixed sheet ratio on screen and a fixed sheet height in print, so all
+   seven footers share one baseline and a plate fills its sheet. */
+.folio-page {
+  width: min(794px, 100%);
+  aspect-ratio: 210 / 297;
+  background: #FFFFFF;
+  color: var(--ink);
+  border: 1px solid var(--rule);
+  box-shadow: var(--shadow);
+  padding: 44px 48px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: var(--s4);
+}
+
+.folio-page.is-plate-page {
+  overflow: hidden;
+}
+
+.folio-page-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: var(--s3);
+  padding-bottom: var(--s2);
+  border-bottom: 1px solid var(--rule);
+  font-size: 12px;
+  color: var(--ink-2);
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.folio-page-body {
+  flex: 1 1 auto;
+  display: flex;
+  flex-direction: column;
+  gap: var(--s4);
+}
+
+.folio-page-plate {
+  position: relative;
+  flex: 1 1 0;
+  min-height: 0;
+}
+
+/* The plate scales to the space between header and footer, centred, aspect kept. */
+.folio-page-plate svg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+.folio-cover-title {
+  font-family: var(--font-read);
+  font-size: 38px;
+  font-weight: 500;
+  line-height: 1.12;
+  margin-top: var(--s4);
+}
+
+.folio-colophon {
+  background: var(--paper);
+  border: 1px solid var(--rule);
+  border-radius: var(--r-sm);
+  padding: var(--s4);
+  font-size: 13px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.folio-page-foot {
+  margin-top: auto;
+  flex-shrink: 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: var(--s2);
+  border-top: 1px solid var(--rule-soft);
+  font-size: 11.5px;
+  color: var(--ink-2);
+}
+
+.folio-pages[data-paper-size="letter"] .folio-page {
+  width: min(816px, 100%);
+  aspect-ratio: 8.5 / 11;
+}
+
+/* On a phone the sheets flow with their content; plates take their natural height. */
+@media (max-width: 640px) {
+  .folio-page {
+    padding: 20px 18px;
+    aspect-ratio: auto;
+    overflow: visible;
+  }
+  .folio-page-plate {
+    position: static;
+    flex: none;
+  }
+  .folio-page-plate svg {
+    position: static;
+    height: auto;
+  }
+  .folio-cover-title {
+    font-size: 28px;
+  }
+}
+
+@page {
+  size: A4 portrait;
+  margin: 10mm;
+}
+
+@media print {
+  /* Fallback if a plate drawn dark was not re-drawn on beforeprint: its hatch tile is baked dark. */
+  svg[data-plate][data-theme="dark"] pattern rect[fill="#1e1c18"] { fill: #ffffff; }
+}
+
+@media print {
+  /* Every ancestor of the sheets is white, so no paper-tinted band shows under the last page. */
+  html,
+  .app-shell,
+  .app-main,
+  body {
+    background: #FFFFFF !important;
+    color: #1C1A17 !important;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  .site-header,
+  .site-footer,
+  .mobile-tabbar,
+  .folio-print-toolbar,
+  .toast-region,
+  .no-print {
+    display: none !important;
+  }
+
+  .app-main {
+    max-width: none !important;
+    padding: 0 !important;
+    margin: 0 !important;
+  }
+
+  .folio-pages {
+    gap: 0 !important;
+    display: block !important;
+  }
+
+  /* At least one sheet tall (page box less the 10 mm @page margins, less 1 mm so rounding never
+     spills onto an extra page), with generous editorial print padding so headers and card borders
+     never clip on paper or in print preview. Text pages may grow; plate pages are exactly one sheet. */
+  .folio-page {
+    box-sizing: border-box;
+    width: 100% !important;
+    min-height: calc(297mm - 21mm) !important;
+    aspect-ratio: auto !important;
+    background: #FFFFFF !important;
+    color: #1C1A17 !important;
+    border: none !important;
+    box-shadow: none !important;
+    padding: 7mm 8mm !important;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+    break-after: page;
+    page-break-after: always;
+  }
+
+  /* Keep Page 7 (up to 6 chapters + 5 pinned notes) comfortably inside one A4 or US Letter sheet. */
+  .folio-page[data-folio-page="7"] .folio-page-body {
+    gap: 10px;
+  }
+
+  .folio-page[data-folio-page="7"] .stack-3 {
+    gap: 6px;
+  }
+
+  .folio-page[data-folio-page="7"] .pass-list {
+    gap: 4px;
+    font-size: 12.5px;
+    line-height: 1.36;
+  }
+
+  .folio-page[data-folio-page="7"] .card-sunken {
+    padding: 7px 11px;
+  }
+
+  .folio-colophon,
+  .folio-page .card-sunken,
+  .folio-page-plate {
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  .folio-pages[data-paper-size="letter"] .folio-page {
+    min-height: calc(279.4mm - 21mm) !important;
+  }
+
+  /* US Letter is 17.6 mm shorter than A4: tighten Page 7 so 6 chapters + 5 long notes stay on 1 sheet. */
+  .folio-pages[data-paper-size="letter"] .folio-page[data-folio-page="7"] {
+    padding: 5mm 7mm !important;
+    gap: 6px;
+  }
+
+  .folio-pages[data-paper-size="letter"] .folio-page[data-folio-page="7"] .folio-page-head {
+    padding-bottom: 4px;
+  }
+
+  .folio-pages[data-paper-size="letter"] .folio-page[data-folio-page="7"] .folio-page-body {
+    gap: 8px;
+  }
+
+  .folio-pages[data-paper-size="letter"] .folio-page[data-folio-page="7"] .stack-3 {
+    gap: 4px;
+  }
+
+  .folio-pages[data-paper-size="letter"] .folio-page[data-folio-page="7"] .pass-list {
+    gap: 3px;
+    font-size: 11px;
+    line-height: 1.24;
+  }
+
+  .folio-pages[data-paper-size="letter"] .folio-page[data-folio-page="7"] .pass-list .small,
+  .folio-pages[data-paper-size="letter"] .folio-page[data-folio-page="7"] .pass-list p {
+    font-size: 11px;
+    line-height: 1.24;
+    margin: 0;
+  }
+
+  .folio-pages[data-paper-size="letter"] .folio-page[data-folio-page="7"] .card-sunken {
+    padding: 4px 8px;
+  }
+
+  .folio-pages[data-paper-size="letter"] .folio-page[data-folio-page="7"] .folio-page-foot {
+    padding-top: 4px;
+  }
+
+  .folio-page.is-plate-page {
+    height: calc(297mm - 21mm);
+    overflow: hidden !important;
+  }
+
+  .folio-pages[data-paper-size="letter"] .folio-page.is-plate-page {
+    height: calc(279.4mm - 21mm);
+  }
+
+  .folio-page-plate {
+    position: relative !important;
+    flex: 1 1 0 !important;
+  }
+
+  .folio-page-plate svg {
+    position: absolute !important;
+    height: 100% !important;
+  }
+
+  /* The Chord halo is a screen effect; a filter would turn plate elements into raster images. */
+  [data-calc-id].is-lit {
+    filter: none !important;
+  }
+
+  .folio-page:last-child {
+    break-after: auto;
+    page-break-after: auto;
+  }
+
+}

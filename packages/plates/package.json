@@ -1,0 +1,20 @@
+{
+  "name": "@natal/plates",
+  "version": "0.1.0",
+  "private": true,
+  "license": "AGPL-3.0-only",
+  "type": "module",
+  "exports": {
+    ".": "./index.js",
+    "./bodygraph": "./bodygraph.js",
+    "./wheel": "./wheel.js",
+    "./vedic": "./vedic.js",
+    "./places": "./places.js",
+    "./genekeys": "./genekeys.js",
+    "./png": "./png.js",
+    "./tokens": "./tokens.js"
+  },
+  "scripts": {
+    "test": "node --test tests/*.test.js"
+  }
+}

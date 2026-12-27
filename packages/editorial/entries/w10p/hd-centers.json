@@ -1,0 +1,380 @@
+[
+  {
+    "id": "hd.center.head.defined",
+    "kind": "natal",
+    "tradition": "human-design",
+    "status": "reviewed",
+    "headline": "Defined Head Center",
+    "tension": "The same few questions may follow you from the shower to the office. Human Design calls your Head center defined, which means a channel joins it to your Ajna, the center for thinking. The pressure to work things out tends to be steady. It can be fuel on a slow day, and poor company at two in the morning.",
+    "question": null,
+    "fact": "Your Head center is defined in your birth Human Design chart.",
+    "evidenceSlots": [],
+    "uncertaintyNote": "Gates in the Head center can shift when the birth time is unknown, especially if the Moon sits near a gate boundary.",
+    "sources": [
+      "Original wording written for natal describing Human Design center structure; no external keynotes copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "hd.center.head.undefined",
+    "kind": "natal",
+    "tradition": "human-design",
+    "status": "reviewed",
+    "headline": "Undefined Head Center",
+    "tension": "Somebody mentions a puzzle at lunch, and you may still be on it at bedtime. With no channel fixed to your Head center, Human Design expects other people's questions to get in easily. That can make you curious about almost anything. It can also fill an evening with problems that were not yours to solve.",
+    "question": null,
+    "fact": "Your Head center is {state} in your birth Human Design chart.",
+    "evidenceSlots": [
+      "state"
+    ],
+    "uncertaintyNote": "Gates in the Head center can shift when the birth time is unknown, especially if the Moon sits near a gate boundary.",
+    "sources": [
+      "Original wording written for natal describing Human Design center structure; no external keynotes copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "hd.center.ajna.defined",
+    "kind": "natal",
+    "tradition": "human-design",
+    "status": "reviewed",
+    "headline": "Defined Ajna Center",
+    "tension": "You may have a set way of thinking a thing through, and use it on tax forms and family arguments alike. In Human Design that goes with a defined Ajna, the center for ideas and opinions. Friends often know roughly what you are going to say. Changing your mind can take longer than you expect, even with good evidence.",
+    "question": null,
+    "fact": "Your Ajna center is defined in your birth Human Design chart.",
+    "evidenceSlots": [],
+    "uncertaintyNote": "Gates in the Ajna center can shift when the birth time is unknown, which can change whether this center is defined.",
+    "sources": [
+      "Original wording written for natal describing Human Design center structure; no external keynotes copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "hd.center.ajna.undefined",
+    "kind": "natal",
+    "tradition": "human-design",
+    "status": "reviewed",
+    "headline": "Undefined Ajna Center",
+    "tension": "Asked on Tuesday and again on Friday, you may make a good case for each side. Human Design says an undefined Ajna has no one fixed way of thinking. You can often see why everybody at the table is right, and when someone wants a firm opinion on the spot, you may pretend to have one.",
+    "question": null,
+    "fact": "Your Ajna center is {state} in your birth Human Design chart.",
+    "evidenceSlots": [
+      "state"
+    ],
+    "uncertaintyNote": "Gates in the Ajna center can shift when the birth time is unknown, which can change whether this center is defined.",
+    "sources": [
+      "Original wording written for natal describing Human Design center structure; no external keynotes copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "hd.center.throat.defined",
+    "kind": "natal",
+    "tradition": "human-design",
+    "status": "reviewed",
+    "headline": "Defined Throat Center",
+    "tension": "Your way of talking may be much the same at a funeral, a job interview, and school pickup. In Human Design, a defined Throat is joined to at least one other center, so speech and action have a steady source. People often know your voice on the page too. Softening it for a touchy room can take effort.",
+    "question": null,
+    "fact": "Your Throat center is defined in your birth Human Design chart.",
+    "evidenceSlots": [],
+    "uncertaintyNote": "Without a birth time, a moving Moon gate can form or break a channel to the Throat center.",
+    "sources": [
+      "Original wording written for natal describing Human Design center structure; no external keynotes copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "hd.center.throat.undefined",
+    "kind": "natal",
+    "tradition": "human-design",
+    "status": "reviewed",
+    "headline": "Undefined Throat Center",
+    "tension": "How much you say may depend on who else is there. An undefined Throat has no fixed channel, so Human Design sees your speech as changing with the company. Around one friend you may be funny, and around another hardly say a word. In a long silence, it can be tempting to talk just to be noticed.",
+    "question": null,
+    "fact": "Your Throat center is {state} in your birth Human Design chart.",
+    "evidenceSlots": [
+      "state"
+    ],
+    "uncertaintyNote": "Without a birth time, a moving Moon gate can form or break a channel to the Throat center.",
+    "sources": [
+      "Original wording written for natal describing Human Design center structure; no external keynotes copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "hd.center.g.defined",
+    "kind": "natal",
+    "tradition": "human-design",
+    "status": "reviewed",
+    "headline": "Defined G Center",
+    "tension": "Moving to a new town or changing jobs may not change who you feel you are. Human Design puts identity and direction in the G center, and yours is defined. You often have a sense of where you are headed, even without a map, and loved ones going another way may find you hard to turn.",
+    "question": null,
+    "fact": "Your G center is defined in your birth Human Design chart.",
+    "evidenceSlots": [],
+    "uncertaintyNote": "Without a birth time, a moving Moon gate can form or break a channel touching the G center.",
+    "sources": [
+      "Original wording written for natal describing Human Design center structure; no external keynotes copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "hd.center.g.undefined",
+    "kind": "natal",
+    "tradition": "human-design",
+    "status": "reviewed",
+    "headline": "Undefined G Center",
+    "tension": "Some places may make you feel like yourself, and others like a guest who came on the wrong day. In Human Design, an undefined G center takes its sense of direction from where you are and who you are with. You can fit in with very different crowds. On a quiet Sunday, you might wonder which version is you.",
+    "question": null,
+    "fact": "Your G center is {state} in your birth Human Design chart.",
+    "evidenceSlots": [
+      "state"
+    ],
+    "uncertaintyNote": "Without a birth time, a moving Moon gate can form or break a channel touching the G center.",
+    "sources": [
+      "Original wording written for natal describing Human Design center structure; no external keynotes copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "hd.center.heart.defined",
+    "kind": "natal",
+    "tradition": "human-design",
+    "status": "reviewed",
+    "headline": "Defined Heart Center",
+    "tension": "Say you promise to paint the fence by Sunday, and you may be out there at dusk finishing it. Human Design puts willpower in the Heart center, and a defined one is thought to have a regular supply. Fair pay and credit can matter to you. You may also expect the same push from people who don't have it.",
+    "question": null,
+    "fact": "Your Heart center is defined in your birth Human Design chart.",
+    "evidenceSlots": [],
+    "uncertaintyNote": "Without a birth time, a moving Moon gate can form or break a channel touching the Heart center.",
+    "sources": [
+      "Original wording written for natal describing Human Design center structure; no external keynotes copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "hd.center.heart.undefined",
+    "kind": "natal",
+    "tradition": "human-design",
+    "status": "reviewed",
+    "headline": "Undefined Heart Center",
+    "tension": "Willpower may come and go for you, strong on the first of January and missing by the tenth. Human Design treats that as normal for an undefined Heart center. You may agree to too much when you want to be taken seriously, and by spring the unused gym card in your wallet can feel like a small scolding.",
+    "question": null,
+    "fact": "Your Heart center is {state} in your birth Human Design chart.",
+    "evidenceSlots": [
+      "state"
+    ],
+    "uncertaintyNote": "Without a birth time, a moving Moon gate can form or break a channel touching the Heart center.",
+    "sources": [
+      "Original wording written for natal describing Human Design center structure; no external keynotes copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "hd.center.sacral.defined",
+    "kind": "natal",
+    "tradition": "human-design",
+    "status": "reviewed",
+    "headline": "Defined Sacral Center",
+    "tension": "There may be a hum of energy in you that wants to be used up by bedtime. Human Design calls the Sacral the center of life and work energy, and yours is defined. A job you like can keep you going for hours. After a day of things you didn't care about, you may be tired and still unable to sleep.",
+    "question": null,
+    "fact": "Your Sacral center is defined in your birth Human Design chart.",
+    "evidenceSlots": [],
+    "uncertaintyNote": "Without a birth time, a moving Moon gate can define or un-define the Sacral center and change your type.",
+    "sources": [
+      "Original wording written for natal describing Human Design center structure; no external keynotes copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "hd.center.sacral.undefined",
+    "kind": "natal",
+    "tradition": "human-design",
+    "status": "reviewed",
+    "headline": "Undefined Sacral Center",
+    "tension": "Keeping up with a busy house can be fun until suddenly it isn't. An undefined Sacral, in Human Design, picks up working energy from other people and has no steady supply of its own. You may outwork everyone for an afternoon. Noticing that you have had enough tends to come late, sometimes on the train home.",
+    "question": null,
+    "fact": "Your Sacral center is {state} in your birth Human Design chart.",
+    "evidenceSlots": [
+      "state"
+    ],
+    "uncertaintyNote": "Without a birth time, a moving Moon gate can define or un-define the Sacral center and change your type.",
+    "sources": [
+      "Original wording written for natal describing Human Design center structure; no external keynotes copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "hd.center.solar-plexus.defined",
+    "kind": "natal",
+    "tradition": "human-design",
+    "status": "reviewed",
+    "headline": "Defined Solar Plexus Center",
+    "tension": "Nothing much has happened, and still the day may feel brighter or heavier than yesterday. Human Design describes a defined Solar Plexus as an emotional wave that rises and falls by its own clock. Music, food, and company can seem different to you along the way. A message sent at the top or the bottom may read oddly by morning.",
+    "question": null,
+    "fact": "Your Solar Plexus center is defined in your birth Human Design chart.",
+    "evidenceSlots": [],
+    "uncertaintyNote": "Without a birth time, a moving Moon gate can define or un-define the Solar Plexus center and alter your authority.",
+    "sources": [
+      "Original wording written for natal describing Human Design center structure; no external keynotes copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "hd.center.solar-plexus.undefined",
+    "kind": "natal",
+    "tradition": "human-design",
+    "status": "reviewed",
+    "headline": "Undefined Solar Plexus Center",
+    "tension": "An argument in the next room can land in your stomach before you know what it is about. Human Design says an undefined Solar Plexus takes in other people's feelings and often makes them bigger. Alone, you may be quite calm. To keep things pleasant you might put off a hard subject for weeks, while it quietly gets harder.",
+    "question": null,
+    "fact": "Your Solar Plexus center is {state} in your birth Human Design chart.",
+    "evidenceSlots": [
+      "state"
+    ],
+    "uncertaintyNote": "Without a birth time, a moving Moon gate can define or un-define the Solar Plexus center and alter your authority.",
+    "sources": [
+      "Original wording written for natal describing Human Design center structure; no external keynotes copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "hd.center.spleen.defined",
+    "kind": "natal",
+    "tradition": "human-design",
+    "status": "reviewed",
+    "headline": "Defined Spleen Center",
+    "tension": "You may step back from the curb, or put down the milk, and only then wonder why. A defined Spleen, in Human Design, is a steady source of quick body sense about health and safety. The signal is often faint. With music on and a friend talking, you may miss it, and be annoyed with yourself later.",
+    "question": null,
+    "fact": "Your Spleen center is defined in your birth Human Design chart.",
+    "evidenceSlots": [],
+    "uncertaintyNote": "Without a birth time, a moving Moon gate can form or break a channel touching the Spleen center.",
+    "sources": [
+      "Original wording written for natal describing Human Design center structure; no external keynotes copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "hd.center.spleen.undefined",
+    "kind": "natal",
+    "tradition": "human-design",
+    "status": "reviewed",
+    "headline": "Undefined Spleen Center",
+    "tension": "An old sweater, an old job, or an old friendship may be hard for you to let go. In Human Design, an undefined Spleen has no steady feeling of safety of its own, so whatever is familiar can stand in for it. You may sense that someone is getting a cold before they sneeze. Small worries can hang around all day.",
+    "question": null,
+    "fact": "Your Spleen center is {state} in your birth Human Design chart.",
+    "evidenceSlots": [
+      "state"
+    ],
+    "uncertaintyNote": "Without a birth time, a moving Moon gate can form or break a channel touching the Spleen center.",
+    "sources": [
+      "Original wording written for natal describing Human Design center structure; no external keynotes copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "hd.center.root.defined",
+    "kind": "natal",
+    "tradition": "human-design",
+    "status": "reviewed",
+    "headline": "Defined Root Center",
+    "tension": "Deadlines may find you already at your own pace, neither early nor in a panic. Human Design calls the Root center a source of pressure to get things moving, and a defined one handles it in a regular way. You can keep a cool head when the printer jams at five to nine. Others may feel pushed just by standing near you.",
+    "question": null,
+    "fact": "Your Root center is defined in your birth Human Design chart.",
+    "evidenceSlots": [],
+    "uncertaintyNote": "Without a birth time, a moving Moon gate can form or break a channel touching the Root center.",
+    "sources": [
+      "Original wording written for natal describing Human Design center structure; no external keynotes copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "hd.center.root.undefined",
+    "kind": "natal",
+    "tradition": "human-design",
+    "status": "reviewed",
+    "headline": "Undefined Root Center",
+    "tension": "Three unread messages can make you walk faster. With an undefined Root, Human Design says, pressure from outside gets in and grows, so you may hurry to be rid of it. A list often gets done early that way, until a new one turns up and lunch may be something you ate standing.",
+    "question": null,
+    "fact": "Your Root center is {state} in your birth Human Design chart.",
+    "evidenceSlots": [
+      "state"
+    ],
+    "uncertaintyNote": "Without a birth time, a moving Moon gate can form or break a channel touching the Root center.",
+    "sources": [
+      "Original wording written for natal describing Human Design center structure; no external keynotes copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  }
+]

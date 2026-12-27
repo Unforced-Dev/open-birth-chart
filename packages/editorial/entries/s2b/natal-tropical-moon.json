@@ -1,0 +1,278 @@
+[
+  {
+    "id": "natal.tropical.moon.aries",
+    "kind": "natal",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "Moon in Aries",
+    "tension": "Feelings may reach you fast and leave almost as fast. Western astrology puts your Moon in Aries, a fire sign, where a mood wants something to do. A walk or a straight answer often helps more than being told to calm down. You may be over the argument while the other person is still in it.",
+    "question": null,
+    "fact": "Your birth Moon is in {sign} at {degree} (Tropical).",
+    "evidenceSlots": [
+      "sign",
+      "degree"
+    ],
+    "uncertaintyNote": "The Moon moves about thirteen degrees a day; without a birth time, it may cross into a neighboring sign during the birth day.",
+    "sources": [
+      "Original wording written for natal. Draws on standard Western tropical astrology; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "natal.tropical.moon.taurus",
+    "kind": "natal",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "Moon in Taurus",
+    "tension": "Western astrology calls the Moon exalted in Taurus, which means it is thought to be well placed there. Familiar food, a soft blanket, and the same walk home can settle you. You may take a while to get upset, and a while to come back from it. A sudden change of plan can spoil an afternoon.",
+    "question": null,
+    "fact": "Your birth Moon is in {sign} at {degree} (Tropical).",
+    "evidenceSlots": [
+      "sign",
+      "degree"
+    ],
+    "uncertaintyNote": "The Moon moves about thirteen degrees a day; without a birth time, it may cross into a neighboring sign during the birth day.",
+    "sources": [
+      "Original wording written for natal. Draws on standard Western tropical astrology; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "natal.tropical.moon.gemini",
+    "kind": "natal",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "Moon in Gemini",
+    "tension": "Moods may turn into words quickly for you. In Western astrology your Moon is in Gemini, an air sign, so a feeling often becomes a message, a list, or a joke. A chat can lift you in ten minutes. At night the same busy mind may keep going when you would rather sleep.",
+    "question": null,
+    "fact": "Your birth Moon is in {sign} at {degree} (Tropical).",
+    "evidenceSlots": [
+      "sign",
+      "degree"
+    ],
+    "uncertaintyNote": "The Moon moves about thirteen degrees a day; without a birth time, it may cross into a neighboring sign during the birth day.",
+    "sources": [
+      "Original wording written for natal. Draws on standard Western tropical astrology; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "natal.tropical.moon.cancer",
+    "kind": "natal",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "Moon in Cancer",
+    "tension": "The Moon rules Cancer, so Western astrology says yours is at home. You may feel most like yourself with a few people, a full kitchen, and nowhere to be. An old photo or a certain song can change your whole evening. When you are hurt you may go quiet and hope somebody asks.",
+    "question": null,
+    "fact": "Your birth Moon is in {sign} at {degree} (Tropical).",
+    "evidenceSlots": [
+      "sign",
+      "degree"
+    ],
+    "uncertaintyNote": "The Moon moves about thirteen degrees a day; without a birth time, it may cross into a neighboring sign during the birth day.",
+    "sources": [
+      "Original wording written for natal. Draws on standard Western tropical astrology; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "natal.tropical.moon.leo",
+    "kind": "natal",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "Moon in Leo",
+    "tension": "With a Leo Moon, Western astrology says feelings like to be seen. When you are happy, you may tell a story with your whole body. Being overlooked can hurt more than being criticized. You might laugh it off in the moment and think about it on the way home.",
+    "question": null,
+    "fact": "Your birth Moon is in {sign} at {degree} (Tropical).",
+    "evidenceSlots": [
+      "sign",
+      "degree"
+    ],
+    "uncertaintyNote": "The Moon moves about thirteen degrees a day; without a birth time, it may cross into a neighboring sign during the birth day.",
+    "sources": [
+      "Original wording written for natal. Draws on standard Western tropical astrology; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "natal.tropical.moon.virgo",
+    "kind": "natal",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "Moon in Virgo",
+    "tension": "You may clean the kitchen when you are worried. Western astrology links the Moon in Virgo with comfort through small, useful jobs. A list with three things crossed off can change how you feel about the day. Someone else's bad mood may start to look like a thing you should have fixed.",
+    "question": null,
+    "fact": "Your birth Moon is in {sign} at {degree} (Tropical).",
+    "evidenceSlots": [
+      "sign",
+      "degree"
+    ],
+    "uncertaintyNote": "The Moon moves about thirteen degrees a day; without a birth time, it may cross into a neighboring sign during the birth day.",
+    "sources": [
+      "Original wording written for natal. Draws on standard Western tropical astrology; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "natal.tropical.moon.libra",
+    "kind": "natal",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "Moon in Libra",
+    "tension": "A tense room can be hard to stay in, even when the quarrel isn't yours. Western astrology gives you a Libra Moon, which looks for calm and good company. You may feel better once you have talked a thing through with someone. With nobody there to ask, finding out what you want can take longer.",
+    "question": null,
+    "fact": "Your birth Moon is in {sign} at {degree} (Tropical).",
+    "evidenceSlots": [
+      "sign",
+      "degree"
+    ],
+    "uncertaintyNote": "The Moon moves about thirteen degrees a day; without a birth time, it may cross into a neighboring sign during the birth day.",
+    "sources": [
+      "Original wording written for natal. Draws on standard Western tropical astrology; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "natal.tropical.moon.scorpio",
+    "kind": "natal",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "Moon in Scorpio",
+    "tension": "Few people may know how strongly you feel about things. In Western astrology the Moon in Scorpio runs deep and keeps things to itself. You may sense when someone is hiding something, and hide things just as well. Trusting someone with the whole story may take you years, and a broken promise can undo that trust in a day.",
+    "question": null,
+    "fact": "Your birth Moon is in {sign} at {degree} (Tropical).",
+    "evidenceSlots": [
+      "sign",
+      "degree"
+    ],
+    "uncertaintyNote": "The Moon moves about thirteen degrees a day; without a birth time, it may cross into a neighboring sign during the birth day.",
+    "sources": [
+      "Original wording written for natal. Draws on standard Western tropical astrology; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "natal.tropical.moon.sagittarius",
+    "kind": "natal",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "Moon in Sagittarius",
+    "tension": "Open space can help, and so can a joke. Western astrology reads your Moon in Sagittarius as restless and hopeful. After a bad day you may plan a trip, or start looking for the lesson in it. Friends may still be on the sad part when you have moved on.",
+    "question": null,
+    "fact": "Your birth Moon is in {sign} at {degree} (Tropical).",
+    "evidenceSlots": [
+      "sign",
+      "degree"
+    ],
+    "uncertaintyNote": "The Moon moves about thirteen degrees a day; without a birth time, it may cross into a neighboring sign during the birth day.",
+    "sources": [
+      "Original wording written for natal. Draws on standard Western tropical astrology; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "natal.tropical.moon.capricorn",
+    "kind": "natal",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "Moon in Capricorn",
+    "tension": "Your Moon is in Capricorn, a sign Western astrology describes as sober and self-reliant. You may handle a hard day well and only feel it a week later. Having a job to do can steady you. People close to you might not know you were struggling, because you often tell them once it is over.",
+    "question": null,
+    "fact": "Your birth Moon is in {sign} at {degree} (Tropical).",
+    "evidenceSlots": [
+      "sign",
+      "degree"
+    ],
+    "uncertaintyNote": "The Moon moves about thirteen degrees a day; without a birth time, it may cross into a neighboring sign during the birth day.",
+    "sources": [
+      "Original wording written for natal. Draws on standard Western tropical astrology; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "natal.tropical.moon.aquarius",
+    "kind": "natal",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "Moon in Aquarius",
+    "tension": "Stepping back may be the first thing you do with a strong feeling. Western astrology links an Aquarius Moon with cool thought and a wide circle of friends. You can be kind and a little far away at the same time. When someone wants a hug right now, you may offer a good idea.",
+    "question": null,
+    "fact": "Your birth Moon is in {sign} at {degree} (Tropical).",
+    "evidenceSlots": [
+      "sign",
+      "degree"
+    ],
+    "uncertaintyNote": "The Moon moves about thirteen degrees a day; without a birth time, it may cross into a neighboring sign during the birth day.",
+    "sources": [
+      "Original wording written for natal. Draws on standard Western tropical astrology; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "natal.tropical.moon.pisces",
+    "kind": "natal",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "Moon in Pisces",
+    "tension": "In Western astrology your Moon is in Pisces, a water sign that picks up the mood of a room. You may feel someone else's day before they tell you about it. It can take time alone to work out which feelings are yours. Music, sleep, and water often help.",
+    "question": null,
+    "fact": "Your birth Moon is in {sign} at {degree} (Tropical).",
+    "evidenceSlots": [
+      "sign",
+      "degree"
+    ],
+    "uncertaintyNote": "The Moon moves about thirteen degrees a day; without a birth time, it may cross into a neighboring sign during the birth day.",
+    "sources": [
+      "Original wording written for natal. Draws on standard Western tropical astrology; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  }
+]

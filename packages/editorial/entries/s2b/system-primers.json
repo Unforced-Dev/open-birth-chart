@@ -1,0 +1,124 @@
+[
+  {
+    "id": "system.hd",
+    "kind": "system",
+    "tradition": "natal-own",
+    "status": "reviewed",
+    "headline": "Human Design Bodygraph",
+    "tension": "Two moments go into this chart: your birth, and about three months earlier, when the Sun was 88 degrees back. Human Design draws both on one map of nine centers. Defined centers are said to be steady in you, and open ones to take in more from other people. Numbers are gates, and two joined gates make a channel.",
+    "question": null,
+    "fact": "Your Human Design bodygraph combines {frameLabel} Personality (birth) and Design (88° solar arc prior) activations across {definedCenterCount} defined centers and {channelCount} channels.",
+    "evidenceSlots": [
+      "frameLabel",
+      "definedCenterCount",
+      "channelCount"
+    ],
+    "uncertaintyNote": "Without a birth time, the Moon changes gate two or three times across the birth day, and other planets near a gate edge can too, which can change your type, authority, channels, or centers; a Sun line change can also shift your profile.",
+    "sources": [
+      "Original primer written for natal explaining the Human Design plate; no external keynotes copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "system.gk",
+    "kind": "system",
+    "tradition": "natal-own",
+    "status": "reviewed",
+    "headline": "64-Hexagram Planetary Map",
+    "tension": "Eleven positions, five from your birth and six from about three months before, sit on a wheel of the 64 I Ching hexagrams. Each has a number, called a key, and a line from one to six. Any name beside it is credited to its source. You may find it easier to start with just one number.",
+    "question": null,
+    "fact": "This plate plots {sphereCount} planetary positions (5 birth, 6 pre-birth at 88° solar arc) across {pathwayCount} pathways and {spokeCount} spokes ({frameLabel}, 64-hexagram wheel, keys and lines with credited labels).",
+    "evidenceSlots": [
+      "sphereCount",
+      "pathwayCount",
+      "spokeCount",
+      "frameLabel"
+    ],
+    "uncertaintyNote": "Most hexagram numbers hold across the birth day, but the pre-birth Moon's can change; line numbers can shift when the birth time is unknown.",
+    "sources": [
+      "Credit: Gene Keys, Richard Rudd (genekeys.com).",
+      "Original primer written for natal describing the 11-marker planetary map and 64-hexagram wheel; the primer text itself quotes none of the labels."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "system.tropical",
+    "kind": "system",
+    "tradition": "natal-own",
+    "status": "reviewed",
+    "headline": "Tropical Natal Wheel",
+    "tension": "This wheel shows the sky on the day you were born. Western astrology measures the signs from the seasons, starting at the March equinox. Planets stand for drives, signs for style, and houses for parts of life like work and home. Aspects are the angles between planets, and you may find more of them than you can use at once.",
+    "question": null,
+    "fact": "Your {frameLabel} wheel places birth planets and angles in the seasonal zodiac using {houseSystem} houses ({ephemeris}).",
+    "evidenceSlots": [
+      "frameLabel",
+      "houseSystem",
+      "ephemeris"
+    ],
+    "uncertaintyNote": "Without a birth time, houses and angles are omitted, and the Moon or cusp-day placements can shift into a neighboring sign.",
+    "sources": [
+      "Original primer written for natal explaining the Tropical wheel plate; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "system.vedic",
+    "kind": "system",
+    "tradition": "natal-own",
+    "status": "reviewed",
+    "headline": "Vedic Sidereal Chart",
+    "tension": "Your sign here may differ from the one you know. Vedic astrology measures the zodiac against the fixed stars, which now puts it about 24 degrees away from the Western one. It leans on the Moon: its sign, its nakshatra (one of 27 equal parts of the zodiac), and long periods called dashas. The names may be new to you.",
+    "question": null,
+    "fact": "Your Vedic chart uses the sidereal zodiac ({ayanamsa} ayanamsa, offset {offsetDeg}°) with {houseSystem} houses and Vimshottari Dasha periods.",
+    "evidenceSlots": [
+      "ayanamsa",
+      "offsetDeg",
+      "houseSystem"
+    ],
+    "uncertaintyNote": "Without a birth time, the rising sign and houses are omitted, the Moon nakshatra almost always shifts across the day, and Dasha dates can shift by years or be omitted.",
+    "sources": [
+      "Original primer written for natal explaining the Vedic square and Dasha plate; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "system.places",
+    "kind": "system",
+    "tradition": "natal-own",
+    "status": "reviewed",
+    "headline": "Astrocartography Places Map",
+    "tension": "At the moment you were born, each planet was rising somewhere on Earth, setting somewhere else, and at its highest or lowest in other places. Astrocartography draws those places as lines on a map. A planet is said to be felt more strongly near its line. A city you love can still be nowhere near one.",
+    "question": null,
+    "fact": "Your Places map plots {lineCount} planetary angle lines (MC, IC, ASC, DSC) across Earth's surface for your birth date ({birthDate}) and time ({birthTime}).",
+    "evidenceSlots": [
+      "lineCount",
+      "birthDate",
+      "birthTime"
+    ],
+    "uncertaintyNote": "Planetary map lines shift roughly one degree of longitude every four minutes, so an accurate birth time is required for reliable placement.",
+    "sources": [
+      "Original primer written for natal explaining the Places world-map plate; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  }
+]

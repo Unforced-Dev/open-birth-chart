@@ -1,0 +1,33 @@
+{
+  "id": "bond.hd.electromagnetic",
+  "kind": "bond-hd",
+  "tradition": "human-design",
+  "status": "reviewed",
+  "headline": "Electromagnetic channel",
+  "tension": "When a gate in your chart meets its match in the other person's, the two make a whole channel. Human Design calls this electromagnetic and links it with a pull between people. Where it happens, you may feel more awake around each other. The same pull can rub, and time apart may come as a relief to both of you.",
+  "question": null,
+  "byContext": {
+    "romantic": "How do you balance the draw of this shared channel with separate routines?",
+    "friend": "Which shared activities energize both of you, and when does either person need space?",
+    "family": "How do you keep this shared pattern from turning into fixed family roles?",
+    "cofounder": "Which parts of the work belong to each partner so responsibilities stay clear?"
+  },
+  "fact": "Your gate {gateA} and {otherName}'s gate {gateB} meet across channel {channelId}, linking {centerA} and {centerB}.",
+  "evidenceSlots": [
+    "gateA",
+    "gateB",
+    "otherName",
+    "channelId",
+    "centerA",
+    "centerB"
+  ],
+  "uncertaintyNote": "When either birth time is unknown and a gate sits near a boundary, this link is marked time-sensitive and may not hold across the full day.",
+  "sources": [
+    "Original wording written for natal describing paired center connections; no external keynotes copied."
+  ],
+  "license": "CC-BY-4.0",
+  "author": "Claude, for Unforced Development",
+  "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+  "version": 2,
+  "updatedAt": "2026-12-21"
+}

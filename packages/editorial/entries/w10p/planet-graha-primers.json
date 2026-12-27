@@ -1,0 +1,409 @@
+[
+  {
+    "id": "tropical.planet.mercury",
+    "kind": "natal",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "Mercury",
+    "tension": "How you text, haggle, and tell a joke all come under Mercury. In Western astrology it is the planet of talk, study, and getting around. Its sign describes a style of thinking, and its house shows where you may use it most. On a busy day, the same quick mind can send the email and forget the attachment.",
+    "question": null,
+    "fact": "Your birth Mercury sits at {degree} {sign} (Tropical).",
+    "evidenceSlots": [
+      "degree",
+      "sign"
+    ],
+    "uncertaintyNote": "Mercury moves about one degree per day; its sign rarely shifts across one birth day, though its house requires a birth time.",
+    "sources": [
+      "Original wording written for natal. Draws on standard Western tropical astrology; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "tropical.planet.venus",
+    "kind": "natal",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "Venus",
+    "tension": "What you find beautiful, and how you show someone you like them, are Venus's business. Western astrology links the planet with love, taste, money, and ease. Its sign may describe the gifts you choose and the rooms you linger in. A wish to keep things pleasant can leave you paying more than your share.",
+    "question": null,
+    "fact": "Your birth Venus sits at {degree} {sign} (Tropical).",
+    "evidenceSlots": [
+      "degree",
+      "sign"
+    ],
+    "uncertaintyNote": "Venus moves around one degree per day; its house requires a birth time.",
+    "sources": [
+      "Original wording written for natal. Draws on standard Western tropical astrology; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "tropical.planet.mars",
+    "kind": "natal",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "Mars",
+    "tension": "A stuck jar, a slow driver, or a race for the last seat can bring Mars out in you. It stands for drive, anger, and courage in Western astrology. The sign tends to color how you go after something, and the house where you do it. Used on the wrong target, that heat may need an apology later.",
+    "question": null,
+    "fact": "Your birth Mars sits at {degree} {sign} (Tropical).",
+    "evidenceSlots": [
+      "degree",
+      "sign"
+    ],
+    "uncertaintyNote": "Mars moves about half a degree per day; its house requires a birth time.",
+    "sources": [
+      "Original wording written for natal. Draws on standard Western tropical astrology; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "tropical.planet.jupiter",
+    "kind": "natal",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "Jupiter",
+    "tension": "Second helpings belong to Jupiter. Western astrology links the largest planet with growth, faith, travel, and good luck. Its house can show where you tend to be generous or hopeful, and where people may be generous back. More has a price too, and you may say yes to three weddings in one weekend.",
+    "question": null,
+    "fact": "Your birth Jupiter sits at {degree} {sign} (Tropical).",
+    "evidenceSlots": [
+      "degree",
+      "sign"
+    ],
+    "uncertaintyNote": "Jupiter changes sign roughly once a year; its house requires a birth time.",
+    "sources": [
+      "Original wording written for natal. Draws on standard Western tropical astrology; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "tropical.planet.saturn",
+    "kind": "natal",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "Saturn",
+    "tension": "The part of life that felt like homework early on may be where Saturn sits in your chart. Western astrology ties it to limits, time, duty, and skill that comes slowly. You may be hard on yourself in the matters of its house. Years in, people can come to you for exactly that, while you still see the mistakes.",
+    "question": null,
+    "fact": "Your birth Saturn sits at {degree} {sign} (Tropical).",
+    "evidenceSlots": [
+      "degree",
+      "sign"
+    ],
+    "uncertaintyNote": "Saturn spends over two years per sign; its house requires a birth time.",
+    "sources": [
+      "Original wording written for natal. Draws on standard Western tropical astrology; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "tropical.planet.uranus",
+    "kind": "natal",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "Uranus",
+    "tension": "Most people born within a few years of you share your Uranus sign. In modern Western astrology the planet stands for change, invention, and breaks from habit. Its house is more personal, and may be where you do things your own way. Friends can call it refreshing one week and unreliable the next.",
+    "question": null,
+    "fact": "Your birth Uranus sits at {degree} {sign} (Tropical).",
+    "evidenceSlots": [
+      "degree",
+      "sign"
+    ],
+    "uncertaintyNote": "Uranus spends about seven years per sign; its house requires a birth time.",
+    "sources": [
+      "Original wording written for natal. Draws on standard Western tropical astrology; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "tropical.planet.neptune",
+    "kind": "natal",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "Neptune",
+    "tension": "Daydreams, movies, and songs that make you cry on the bus are Neptune's territory. In modern Western astrology it blurs edges, and it spends about fourteen years in a sign. Its house may be where you picture things as better than they are, which can make you kind and also slow to read the fine print.",
+    "question": null,
+    "fact": "Your birth Neptune sits at {degree} {sign} (Tropical).",
+    "evidenceSlots": [
+      "degree",
+      "sign"
+    ],
+    "uncertaintyNote": "Neptune spends about fourteen years per sign; its house requires a birth time.",
+    "sources": [
+      "Original wording written for natal. Draws on standard Western tropical astrology; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "tropical.planet.pluto",
+    "kind": "natal",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "Pluto",
+    "tension": "Slow and far out, Pluto takes twelve years or more to cross a sign, so you share yours with a generation. Modern Western astrology links it with power, endings, and what people would rather not mention. Its house may be where you hold on hardest. You might dig for the whole story there and lose sleep over it.",
+    "question": null,
+    "fact": "Your birth Pluto sits at {degree} {sign} (Tropical).",
+    "evidenceSlots": [
+      "degree",
+      "sign"
+    ],
+    "uncertaintyNote": "Pluto spends twelve to thirty years per sign; its house requires a birth time.",
+    "sources": [
+      "Original wording written for natal. Draws on standard Western tropical astrology; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "tropical.planet.north-node",
+    "kind": "natal",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "North Node",
+    "tension": "This is a point in the sky and not a planet: the place where the Moon's path crosses the Sun's going north. Western astrology reads your North Node as unfamiliar ground that can help you grow. You may feel clumsy there, like a first day at a new school. The old, easy way often looks better by Thursday.",
+    "question": null,
+    "fact": "Your birth North Node sits at {degree} {sign} (Tropical).",
+    "evidenceSlots": [
+      "degree",
+      "sign"
+    ],
+    "uncertaintyNote": "The lunar nodes spend about eighteen months per sign; their house requires a birth time.",
+    "sources": [
+      "Original wording written for natal. Draws on standard Western tropical astrology; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "vedic.graha.sun",
+    "kind": "natal",
+    "tradition": "vedic",
+    "status": "reviewed",
+    "headline": "Sun (Surya)",
+    "tension": "Surya is the Sun's Sanskrit name, and Vedic astrology gives him the self, the father, health, and public standing. His sign and house may show where you want to be counted on. Some mornings that can mean standing straight while you feel unsure. Being passed over for a thank-you may stay on your mind through dinner.",
+    "question": null,
+    "fact": "Your sidereal Sun sits in {rashi} ({nakshatra} nakshatra) at {degree} ({ayanamsa} ayanamsa).",
+    "evidenceSlots": [
+      "rashi",
+      "nakshatra",
+      "degree",
+      "ayanamsa"
+    ],
+    "uncertaintyNote": "The Sun moves about one degree a day; without a birth time, its rashi or nakshatra can shift only near a boundary.",
+    "sources": [
+      "Original wording written for natal. Draws on classical Jyotish graha practice; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "vedic.graha.mercury",
+    "kind": "natal",
+    "tradition": "vedic",
+    "status": "reviewed",
+    "headline": "Mercury (Budha)",
+    "tension": "Numbers, puns, and a good price at the market are Budha's domain. Vedic astrology uses that name for Mercury and links him with speech, study, trade, and skill. Where he sits may show how you learn something and pass it on. A clever answer can come to you quickly, and you may say it before checking that it's kind.",
+    "question": null,
+    "fact": "Your sidereal Mercury sits in {rashi} ({nakshatra} nakshatra) at {degree} ({ayanamsa} ayanamsa).",
+    "evidenceSlots": [
+      "rashi",
+      "nakshatra",
+      "degree",
+      "ayanamsa"
+    ],
+    "uncertaintyNote": "Houses depend on birth time and place; without a birth time, only the rashi and nakshatra are shown when stable.",
+    "sources": [
+      "Original wording written for natal. Draws on classical Jyotish graha practice; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "vedic.graha.venus",
+    "kind": "natal",
+    "tradition": "vedic",
+    "status": "reviewed",
+    "headline": "Venus (Shukra)",
+    "tension": "In the old stories Shukra teaches the demons, and knows how to bring the dead back to life. Vedic astrology gives Venus that name and ties it to marriage, art, comfort, and vehicles. Its place may show what you find sweet in life. You can spend a month's care, or a month's pay, on making things nice.",
+    "question": null,
+    "fact": "Your sidereal Venus sits in {rashi} ({nakshatra} nakshatra) at {degree} ({ayanamsa} ayanamsa).",
+    "evidenceSlots": [
+      "rashi",
+      "nakshatra",
+      "degree",
+      "ayanamsa"
+    ],
+    "uncertaintyNote": "Houses depend on birth time and place; without a birth time, only the rashi and nakshatra are shown when stable.",
+    "sources": [
+      "Original wording written for natal. Draws on classical Jyotish graha practice; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "vedic.graha.mars",
+    "kind": "natal",
+    "tradition": "vedic",
+    "status": "reviewed",
+    "headline": "Mars (Mangala)",
+    "tension": "Brothers, sisters, land, and the tools in the shed all fall under Mangala. That is Mars in Vedic astrology, a planet of courage and effort. You may see him in how you defend a friend or attack a clogged drain. He can be short on patience, and a quick remark of yours might outlast the problem.",
+    "question": null,
+    "fact": "Your sidereal Mars sits in {rashi} ({nakshatra} nakshatra) at {degree} ({ayanamsa} ayanamsa).",
+    "evidenceSlots": [
+      "rashi",
+      "nakshatra",
+      "degree",
+      "ayanamsa"
+    ],
+    "uncertaintyNote": "Houses depend on birth time and place; without a birth time, only the rashi and nakshatra are shown when stable.",
+    "sources": [
+      "Original wording written for natal. Draws on classical Jyotish graha practice; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "vedic.graha.jupiter",
+    "kind": "natal",
+    "tradition": "vedic",
+    "status": "reviewed",
+    "headline": "Jupiter (Guru)",
+    "tension": "Guru means teacher, and Vedic astrology uses the word for Jupiter. He stands for learning, faith, children, and good counsel. His sign and house may show whose advice you trust and when others ask for yours. You can be generous with it, and a niece who only wanted to complain may get a lecture.",
+    "question": null,
+    "fact": "Your sidereal Jupiter sits in {rashi} ({nakshatra} nakshatra) at {degree} ({ayanamsa} ayanamsa).",
+    "evidenceSlots": [
+      "rashi",
+      "nakshatra",
+      "degree",
+      "ayanamsa"
+    ],
+    "uncertaintyNote": "Houses depend on birth time and place; Jupiter stays in one rashi for roughly a year.",
+    "sources": [
+      "Original wording written for natal. Draws on classical Jyotish graha practice; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "vedic.graha.saturn",
+    "kind": "natal",
+    "tradition": "vedic",
+    "status": "reviewed",
+    "headline": "Saturn (Shani)",
+    "tension": "Of the planets people could follow before telescopes, Shani is the slowest, and his name is often read as slow mover. In Vedic astrology he stands for duty, hard work, old age, and delay. Where he sits you may wait longer than your friends did. What you build there can last, though the years of it may feel unfair.",
+    "question": null,
+    "fact": "Your sidereal Saturn sits in {rashi} ({nakshatra} nakshatra) at {degree} ({ayanamsa} ayanamsa).",
+    "evidenceSlots": [
+      "rashi",
+      "nakshatra",
+      "degree",
+      "ayanamsa"
+    ],
+    "uncertaintyNote": "Houses depend on birth time and place; Saturn stays in one rashi for roughly two and a half years.",
+    "sources": [
+      "Original wording written for natal. Draws on classical Jyotish graha practice; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "vedic.graha.rahu",
+    "kind": "natal",
+    "tradition": "vedic",
+    "status": "reviewed",
+    "headline": "Rahu (North Node)",
+    "tension": "A demon's head with no body is how the old stories picture Rahu, so whatever he eats can't fill him. Vedic astrology places him at the Moon's north node and links him with ambition, foreign things, and risk. Near him you may want what your family didn't have. Getting it can make you want the next size up.",
+    "question": null,
+    "fact": "Your sidereal Rahu sits in {rashi} ({nakshatra} nakshatra) at {degree} ({ayanamsa} ayanamsa).",
+    "evidenceSlots": [
+      "rashi",
+      "nakshatra",
+      "degree",
+      "ayanamsa"
+    ],
+    "uncertaintyNote": "Houses depend on birth time and place; Rahu stays in one rashi for roughly eighteen months.",
+    "sources": [
+      "Original wording written for natal. Draws on classical Jyotish graha practice; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "vedic.graha.ketu",
+    "kind": "natal",
+    "tradition": "vedic",
+    "status": "reviewed",
+    "headline": "Ketu (South Node)",
+    "tension": "Rahu's other half is Ketu, the body without a head. Vedic astrology sets him at the Moon's south node and gives him letting go, sharp focus, and old skills. You may be good at something here and oddly bored by it, and when people ask why you gave it up, you might not have a reason they would accept.",
+    "question": null,
+    "fact": "Your sidereal Ketu sits in {rashi} ({nakshatra} nakshatra) at {degree} ({ayanamsa} ayanamsa).",
+    "evidenceSlots": [
+      "rashi",
+      "nakshatra",
+      "degree",
+      "ayanamsa"
+    ],
+    "uncertaintyNote": "Houses depend on birth time and place; Ketu stays in one rashi for roughly eighteen months.",
+    "sources": [
+      "Original wording written for natal. Draws on classical Jyotish graha practice; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  }
+]

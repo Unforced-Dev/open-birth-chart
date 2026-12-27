@@ -1,0 +1,147 @@
+/* Connections header, shared by /connections (1:1) and /team (Group / Penta).
+   The toggle sits in its own left grid cell with fixed heights above it, so its
+   x, y, width and height are identical on both pages whatever the actions hold. */
+
+.page-header.connections-header {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  grid-template-areas:
+    "text text"
+    "toggle actions";
+  align-items: start;
+  column-gap: var(--s3);
+  row-gap: var(--s3);
+}
+
+.connections-header-text {
+  grid-area: text;
+  min-width: 0;
+}
+
+.connections-header .connections-header-title,
+.connections-header .connections-header-subtitle {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.connections-header .connections-header-title {
+  line-height: 1.15;
+  height: 1.15em;
+  box-sizing: content-box;
+}
+
+.connections-header .connections-header-subtitle {
+  line-height: 1.4;
+  height: 1.4em;
+}
+
+.connections-header-toggle {
+  grid-area: toggle;
+  justify-self: start;
+  align-self: start;
+}
+
+.connections-header .connections-mode-toggle {
+  /* Equal-width fixed columns: balanced segments and zero shift between /connections and /team */
+  display: inline-grid;
+  grid-template-columns: repeat(2, minmax(132px, 1fr));
+  align-items: center;
+  gap: 4px;
+  height: 44px;
+  min-height: 44px;
+  min-width: 278px;
+  padding: 3px;
+  box-sizing: border-box;
+}
+
+.connections-header .connections-mode-toggle .seg-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: 36px;
+  min-width: 0;
+  min-height: 0;
+  padding: 0 10px;
+  line-height: 1;
+  color: #3E3830; /* 10.1:1 on light --sunken (#F3EFE7), well above 4.5:1 */
+  text-decoration: none;
+}
+
+/* Non-hue state: weight + border, readable in greyscale */
+.connections-header .connections-mode-toggle .seg-btn[aria-current="page"] {
+  color: var(--ink);
+  font-weight: 650;
+  border-color: var(--control-border);
+}
+
+@media screen {
+  [data-theme="dark"] .connections-header .connections-mode-toggle .seg-btn:not([aria-current="page"]) {
+    color: #CFC8BC; /* >11:1 on dark --sunken (#0C0B09) */
+  }
+}
+
+.connections-header .connections-mode-toggle .seg-btn:focus-visible {
+  outline: 2px solid var(--ink);
+  outline-offset: 1px;
+}
+
+.connections-header .connections-header-actions {
+  grid-area: actions;
+  justify-self: end;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 8px;
+  min-width: 0;
+}
+
+.connections-header .connections-header-actions:empty {
+  display: none;
+}
+
+.connections-header .connections-header-actions .btn {
+  min-height: 44px;
+}
+
+@media (max-width: 640px) {
+  .page-header.connections-header {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-areas:
+      "text"
+      "toggle"
+      "actions";
+  }
+  .connections-header .connections-mode-toggle {
+    height: 52px;
+    min-height: 52px;
+  }
+  .connections-header .connections-mode-toggle .seg-btn {
+    height: 44px;
+    min-height: 44px;
+  }
+  .connections-header .connections-header-actions {
+    justify-self: stretch;
+    justify-content: flex-start;
+  }
+}
+
+@media print {
+  .connections-header-toggle,
+  .connections-header .connections-header-actions {
+    display: none;
+  }
+}
+
+.connections-header-cta {
+  height: 44px;
+  min-height: 44px;
+  padding-inline: 14px;
+}
+@media (max-width: 640px) {
+  .connections-header-cta {
+    height: 52px;
+    min-height: 52px;
+  }
+}

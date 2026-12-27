@@ -1,0 +1,556 @@
+[
+  {
+    "id": "natal.hd.type.manifestor",
+    "kind": "natal",
+    "tradition": "human-design",
+    "status": "reviewed",
+    "headline": "Manifestor",
+    "tension": "A motor center in your chart connects to the Throat while your Sacral is undefined, and Human Design calls that a Manifestor. You may act on an idea before anyone knows you had one. People nearby can feel left out, or try to slow you down. A quick word beforehand often spares you the argument later.",
+    "question": null,
+    "fact": "Your Human Design type is {typeName}: a motor center connects to the Throat, with an undefined Sacral center ({definedCenterCount} defined centers).",
+    "evidenceSlots": [
+      "typeName",
+      "definedCenterCount"
+    ],
+    "uncertaintyNote": "Without a birth time, the Moon changes gate two or three times across the birth day, and other planets near a gate edge can too; that can form or break a channel and change your defined centers and type.",
+    "sources": [
+      "Original wording written for natal describing Human Design center structure; no external keynotes copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "natal.hd.type.generator",
+    "kind": "natal",
+    "tradition": "human-design",
+    "status": "reviewed",
+    "headline": "Generator",
+    "tension": "Your Sacral center is defined and no motor reaches your Throat, so Human Design calls you a Generator. The system says your energy wakes up in response. Something arrives, and your gut often leans in or pulls away before your mind has an opinion. Work you start only because you think you should can leave that energy flat.",
+    "question": null,
+    "fact": "Your Human Design type is {typeName}: the Sacral center is defined, with no motor connection to the Throat ({definedCenterCount} defined centers).",
+    "evidenceSlots": [
+      "typeName",
+      "definedCenterCount"
+    ],
+    "uncertaintyNote": "Without a birth time, the Moon changes gate two or three times across the birth day, and other planets near a gate edge can too; that can form or break a channel and change your defined centers and type.",
+    "sources": [
+      "Original wording written for natal describing Human Design center structure; no external keynotes copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "natal.hd.type.manifesting-generator",
+    "kind": "natal",
+    "tradition": "human-design",
+    "status": "reviewed",
+    "headline": "Manifesting Generator",
+    "tension": "Human Design describes the Manifesting Generator as a defined Sacral center plus a motor wired to the Throat. You may feel a yes in your gut and be halfway through the job a minute later. Doing three things at once can suit you. Skipped steps are common, and going back for them can test your temper.",
+    "question": null,
+    "fact": "Your Human Design type is {typeName}: the Sacral center is defined and a motor center connects to the Throat ({definedCenterCount} defined centers).",
+    "evidenceSlots": [
+      "typeName",
+      "definedCenterCount"
+    ],
+    "uncertaintyNote": "Without a birth time, the Moon changes gate two or three times across the birth day, and other planets near a gate edge can too; that can form or break a channel and change your defined centers and type.",
+    "sources": [
+      "Original wording written for natal describing Human Design center structure; no external keynotes copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "natal.hd.type.projector",
+    "kind": "natal",
+    "tradition": "human-design",
+    "status": "reviewed",
+    "headline": "Projector",
+    "tension": "Some of your centers are defined, but not your Sacral, and no motor reaches your Throat. Human Design calls that a Projector. You may see how someone could do their work better well before they ask. Said too soon, good advice can fall flat, and a full day at other people's pace often wears you out.",
+    "question": null,
+    "fact": "Your Human Design type is {typeName}: the Sacral center is undefined and no motor connects to the Throat ({definedCenterCount} defined centers).",
+    "evidenceSlots": [
+      "typeName",
+      "definedCenterCount"
+    ],
+    "uncertaintyNote": "Without a birth time, the Moon changes gate two or three times across the birth day, and other planets near a gate edge can too; that can form or break a channel and change your defined centers and type.",
+    "sources": [
+      "Original wording written for natal describing Human Design center structure; no external keynotes copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "natal.hd.type.reflector",
+    "kind": "natal",
+    "tradition": "human-design",
+    "status": "reviewed",
+    "headline": "Reflector",
+    "tension": "None of your nine centers is defined, which makes you a Reflector in Human Design. The mood of an office or a house can become your mood by lunchtime. That may make you a good judge of how a group is doing. It can also be hard to say what you want until you have had time away from everyone.",
+    "question": null,
+    "fact": "Your Human Design type is {typeName}: all nine centers are undefined, with no defined channels at birth.",
+    "evidenceSlots": [
+      "typeName"
+    ],
+    "uncertaintyNote": "Without a birth time, the Moon changes gate two or three times across the birth day, and other planets near a gate edge can too; that can form or break a channel and change your defined centers and type.",
+    "sources": [
+      "Original wording written for natal describing Human Design center structure; no external keynotes copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "natal.hd.authority.emotional",
+    "kind": "natal",
+    "tradition": "human-design",
+    "status": "reviewed",
+    "headline": "Emotional authority",
+    "tension": "Your Solar Plexus is defined, so Human Design places your clearest choices on the far side of a mood. Excitement and doubt may both pass through, and each can sound certain while it lasts. You may find that you stand by the choice that still looks good after a calm night. Waiting can be part of how you decide.",
+    "question": null,
+    "fact": "Your chart carries Emotional Authority through a defined Solar Plexus center ({definedChannels}).",
+    "evidenceSlots": [
+      "definedChannels"
+    ],
+    "uncertaintyNote": "Without a birth time, the Moon changes gate two or three times across the birth day, and other planets near a gate edge can too; that can form or break a channel and change your authority.",
+    "sources": [
+      "Original wording written for natal describing Human Design decision centers; no external keynotes copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "natal.hd.authority.sacral",
+    "kind": "natal",
+    "tradition": "human-design",
+    "status": "reviewed",
+    "headline": "Sacral authority",
+    "tension": "You have a defined Sacral center and an undefined Solar Plexus, so Human Design points you to your gut. The answer may come as a small sound or a pull, before you have any reasons. A plain yes-or-no question often gets it out faster. Once you start explaining it to yourself, that first answer can be hard to hear.",
+    "question": null,
+    "fact": "Your chart carries Sacral Authority through a defined Sacral center with an undefined Solar Plexus ({definedChannels}).",
+    "evidenceSlots": [
+      "definedChannels"
+    ],
+    "uncertaintyNote": "Without a birth time, the Moon changes gate two or three times across the birth day, and other planets near a gate edge can too; that can form or break a channel and change your authority.",
+    "sources": [
+      "Original wording written for natal describing Human Design decision centers; no external keynotes copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "natal.hd.authority.splenic",
+    "kind": "natal",
+    "tradition": "human-design",
+    "status": "reviewed",
+    "headline": "Splenic authority",
+    "tension": "With no defined Solar Plexus or Sacral to speak over it, your Spleen is what Human Design trusts for decisions. You may get a brief sense that a room or a deal is off, with no reason attached. It often comes once, and quietly. You can talk yourself out of it in seconds.",
+    "question": null,
+    "fact": "Your chart carries Splenic Authority through a defined Spleen, with the Solar Plexus and Sacral undefined ({definedChannels}).",
+    "evidenceSlots": [
+      "definedChannels"
+    ],
+    "uncertaintyNote": "Without a birth time, the Moon changes gate two or three times across the birth day, and other planets near a gate edge can too; that can form or break a channel and change your authority.",
+    "sources": [
+      "Original wording written for natal describing Human Design decision centers; no external keynotes copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "natal.hd.authority.ego",
+    "kind": "natal",
+    "tradition": "human-design",
+    "status": "reviewed",
+    "headline": "Ego authority",
+    "tension": "Willpower is where Human Design puts your decisions, because your Heart center is defined and your Solar Plexus, Sacral, and Spleen are not. The promises you make easily may show you what you want. A yes given to be polite can be hard to keep. Asking what is in it for you can feel rude, yet it often helps.",
+    "question": null,
+    "fact": "Your chart carries Ego/Heart Authority through a defined Heart center ({definedChannels}).",
+    "evidenceSlots": [
+      "definedChannels"
+    ],
+    "uncertaintyNote": "Without a birth time, the Moon changes gate two or three times across the birth day, and other planets near a gate edge can too; that can form or break a channel and change your authority.",
+    "sources": [
+      "Original wording written for natal describing Human Design decision centers; no external keynotes copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "natal.hd.authority.self",
+    "kind": "natal",
+    "tradition": "human-design",
+    "status": "reviewed",
+    "headline": "Self-projected authority",
+    "tension": "Your G center connects to your Throat, and Human Design says you hear a decision when you speak it. You may start a sentence unsure and find your mind made up by the end. A friend who just listens can help more than one with advice. Alone with a list of pros and cons, you may go in circles.",
+    "question": null,
+    "fact": "Your chart carries Self-Projected Authority through a defined G center connected to the Throat ({definedChannels}).",
+    "evidenceSlots": [
+      "definedChannels"
+    ],
+    "uncertaintyNote": "Without a birth time, the Moon changes gate two or three times across the birth day, and other planets near a gate edge can too; that can form or break a channel and change your authority.",
+    "sources": [
+      "Original wording written for natal describing Human Design decision centers; no external keynotes copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "natal.hd.authority.mental",
+    "kind": "natal",
+    "tradition": "human-design",
+    "status": "reviewed",
+    "headline": "Mental authority",
+    "tension": "No center below your Throat is defined, so Human Design gives you no inner signal to wait for. Your view may clear as you talk it over with a few people and notice what you say to each. Where you are can matter too. The same question may look different at a kitchen table than it does at your desk.",
+    "question": null,
+    "fact": "Your chart carries Mental Authority (Environmental), with no centers defined below the Throat ({definedChannels}).",
+    "evidenceSlots": [
+      "definedChannels"
+    ],
+    "uncertaintyNote": "Without a birth time, the Moon changes gate two or three times across the birth day, and other planets near a gate edge can too; that can form or break a channel and change your authority.",
+    "sources": [
+      "Original wording written for natal describing Human Design decision centers; no external keynotes copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "natal.hd.authority.lunar",
+    "kind": "natal",
+    "tradition": "human-design",
+    "status": "reviewed",
+    "headline": "Lunar authority",
+    "tension": "A full cycle of the Moon, about 28 days, is how long Human Design gives you for a big decision. All nine of your centers are undefined, so your view can change with the day and the company. You may love a plan on Monday and doubt it by Friday. Other people may find the wait harder than you do.",
+    "question": null,
+    "fact": "Your chart carries Lunar Authority, with all nine centers undefined and no defined channels.",
+    "evidenceSlots": [],
+    "uncertaintyNote": "Without a birth time, the Moon changes gate two or three times across the birth day, and other planets near a gate edge can too; that can form or break a channel and change your authority.",
+    "sources": [
+      "Original wording written for natal describing Human Design decision centers; no external keynotes copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "natal.hd.profile.1-3",
+    "kind": "natal",
+    "tradition": "human-design",
+    "status": "reviewed",
+    "headline": "Profile 1/3",
+    "tension": "Profile 1/3 in Human Design joins a line that studies with a line that finds out by trying. You may read the whole manual and then learn the most from the part that broke. Not knowing enough can bother you more than being wrong does. People may ask your advice because you have tried things yourself.",
+    "question": null,
+    "fact": "Your Human Design profile is {profileNumbers} (Personality Sun line {personalityLine}, Design Sun line {designLine}).",
+    "evidenceSlots": [
+      "profileNumbers",
+      "personalityLine",
+      "designLine"
+    ],
+    "uncertaintyNote": "The Personality and Design Sun each change line about once a day; without a birth time, either line can change during the birth day, so the profile may shift.",
+    "sources": [
+      "Original wording written for natal describing Human Design profile line pairings; no external keynotes copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "natal.hd.profile.1-4",
+    "kind": "natal",
+    "tradition": "human-design",
+    "status": "reviewed",
+    "headline": "Profile 1/4",
+    "tension": "In Human Design, line 1 is the side of yourself you know, and it wants to get to the bottom of things. Line 4 works through friends. You may spend months on a subject alone, then find that it spreads through people who already like you. A room of strangers can be a much harder audience.",
+    "question": null,
+    "fact": "Your Human Design profile is {profileNumbers} (Personality Sun line {personalityLine}, Design Sun line {designLine}).",
+    "evidenceSlots": [
+      "profileNumbers",
+      "personalityLine",
+      "designLine"
+    ],
+    "uncertaintyNote": "The Personality and Design Sun each change line about once a day; without a birth time, either line can change during the birth day, so the profile may shift.",
+    "sources": [
+      "Original wording written for natal describing Human Design profile line pairings; no external keynotes copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "natal.hd.profile.2-4",
+    "kind": "natal",
+    "tradition": "human-design",
+    "status": "reviewed",
+    "headline": "Profile 2/4",
+    "tension": "Time alone and time with friends both matter in the profile Human Design writes as 2/4. Line 2 can be good at something without calling it a skill. Line 4 keeps close friends, and they are often the ones who call you out of the house. Too many calls in one week can make you want to hide.",
+    "question": null,
+    "fact": "Your Human Design profile is {profileNumbers} (Personality Sun line {personalityLine}, Design Sun line {designLine}).",
+    "evidenceSlots": [
+      "profileNumbers",
+      "personalityLine",
+      "designLine"
+    ],
+    "uncertaintyNote": "The Personality and Design Sun each change line about once a day; without a birth time, either line can change during the birth day, so the profile may shift.",
+    "sources": [
+      "Original wording written for natal describing Human Design profile line pairings; no external keynotes copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "natal.hd.profile.2-5",
+    "kind": "natal",
+    "tradition": "human-design",
+    "status": "reviewed",
+    "headline": "Profile 2/5",
+    "tension": "Other people may see a talent in you that you would rather be left alone with. Human Design links that to line 2, which likes its own company, and line 5, which others look to for answers. Being needed can feel good at first. It can also come with hopes you didn't agree to.",
+    "question": null,
+    "fact": "Your Human Design profile is {profileNumbers} (Personality Sun line {personalityLine}, Design Sun line {designLine}).",
+    "evidenceSlots": [
+      "profileNumbers",
+      "personalityLine",
+      "designLine"
+    ],
+    "uncertaintyNote": "The Personality and Design Sun each change line about once a day; without a birth time, either line can change during the birth day, so the profile may shift.",
+    "sources": [
+      "Original wording written for natal describing Human Design profile line pairings; no external keynotes copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "natal.hd.profile.3-5",
+    "kind": "natal",
+    "tradition": "human-design",
+    "status": "reviewed",
+    "headline": "Profile 3/5",
+    "tension": "Human Design gives you line 3 on the side you know and line 5 on the side other people tend to meet. You may learn best by trying things, including the ones that break. People may come to you for a fix before you feel ready to give one. What went wrong last time is often what makes you useful.",
+    "question": null,
+    "fact": "Your Human Design profile is {profileNumbers} (Personality Sun line {personalityLine}, Design Sun line {designLine}).",
+    "evidenceSlots": [
+      "profileNumbers",
+      "personalityLine",
+      "designLine"
+    ],
+    "uncertaintyNote": "The Personality and Design Sun each change line about once a day; without a birth time, either line can change during the birth day, so the profile may shift.",
+    "sources": [
+      "Original wording written for natal describing Human Design profile line pairings; no external keynotes copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "natal.hd.profile.3-6",
+    "kind": "natal",
+    "tradition": "human-design",
+    "status": "reviewed",
+    "headline": "Profile 3/6",
+    "tension": "Trial and error comes first in a 3/6 profile, as Human Design tells it, and the long view comes later. You may change jobs, homes, or plans more often than your friends do. Around thirty you may pull back a little and watch more. The early tries can feel like wasted time until somebody asks you about them.",
+    "question": null,
+    "fact": "Your Human Design profile is {profileNumbers} (Personality Sun line {personalityLine}, Design Sun line {designLine}).",
+    "evidenceSlots": [
+      "profileNumbers",
+      "personalityLine",
+      "designLine"
+    ],
+    "uncertaintyNote": "The Personality and Design Sun each change line about once a day; without a birth time, either line can change during the birth day, so the profile may shift.",
+    "sources": [
+      "Original wording written for natal describing Human Design profile line pairings; no external keynotes copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "natal.hd.profile.4-6",
+    "kind": "natal",
+    "tradition": "human-design",
+    "status": "reviewed",
+    "headline": "Profile 4/6",
+    "tension": "Most of what comes your way may come through people you already know. In Human Design that is line 4, the side of you that builds friendships. Line 6 stands a little apart and takes the long view. You can be close to a whole circle and still feel like the one watching from the edge.",
+    "question": null,
+    "fact": "Your Human Design profile is {profileNumbers} (Personality Sun line {personalityLine}, Design Sun line {designLine}).",
+    "evidenceSlots": [
+      "profileNumbers",
+      "personalityLine",
+      "designLine"
+    ],
+    "uncertaintyNote": "The Personality and Design Sun each change line about once a day; without a birth time, either line can change during the birth day, so the profile may shift.",
+    "sources": [
+      "Original wording written for natal describing Human Design profile line pairings; no external keynotes copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "natal.hd.profile.4-1",
+    "kind": "natal",
+    "tradition": "human-design",
+    "status": "reviewed",
+    "headline": "Profile 4/1",
+    "tension": "Human Design treats the 4/1 as a profile that holds its course. Line 4 reaches people through friendship, and line 1 wants firm knowledge underneath. You may be warm and easy to be around until someone wants you to change your mind about a thing you have studied. Bending can cost you more than you let on.",
+    "question": null,
+    "fact": "Your Human Design profile is {profileNumbers} (Personality Sun line {personalityLine}, Design Sun line {designLine}).",
+    "evidenceSlots": [
+      "profileNumbers",
+      "personalityLine",
+      "designLine"
+    ],
+    "uncertaintyNote": "The Personality and Design Sun each change line about once a day; without a birth time, either line can change during the birth day, so the profile may shift.",
+    "sources": [
+      "Original wording written for natal describing Human Design profile line pairings; no external keynotes copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "natal.hd.profile.5-1",
+    "kind": "natal",
+    "tradition": "human-design",
+    "status": "reviewed",
+    "headline": "Profile 5/1",
+    "tension": "People may expect you to have the answer before you have heard the question. In Human Design that comes with line 5, the side others look to in trouble. Line 1 does the homework behind it. Their trust often holds when you have had time to prepare, and it can fade fast when you have not.",
+    "question": null,
+    "fact": "Your Human Design profile is {profileNumbers} (Personality Sun line {personalityLine}, Design Sun line {designLine}).",
+    "evidenceSlots": [
+      "profileNumbers",
+      "personalityLine",
+      "designLine"
+    ],
+    "uncertaintyNote": "The Personality and Design Sun each change line about once a day; without a birth time, either line can change during the birth day, so the profile may shift.",
+    "sources": [
+      "Original wording written for natal describing Human Design profile line pairings; no external keynotes copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "natal.hd.profile.5-2",
+    "kind": "natal",
+    "tradition": "human-design",
+    "status": "reviewed",
+    "headline": "Profile 5/2",
+    "tension": "Called on in public and restored in private is how Human Design draws the 5/2. Line 5 attracts requests for practical help. Line 2 would often rather work behind a closed door. You may solve the problem well, then want a quiet day and have trouble explaining why.",
+    "question": null,
+    "fact": "Your Human Design profile is {profileNumbers} (Personality Sun line {personalityLine}, Design Sun line {designLine}).",
+    "evidenceSlots": [
+      "profileNumbers",
+      "personalityLine",
+      "designLine"
+    ],
+    "uncertaintyNote": "The Personality and Design Sun each change line about once a day; without a birth time, either line can change during the birth day, so the profile may shift.",
+    "sources": [
+      "Original wording written for natal describing Human Design profile line pairings; no external keynotes copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "natal.hd.profile.6-2",
+    "kind": "natal",
+    "tradition": "human-design",
+    "status": "reviewed",
+    "headline": "Profile 6/2",
+    "tension": "Three stages shape a line 6 life in Human Design: trying things, stepping back, and later being someone others look to. Line 2 adds a natural knack and a liking for time alone. You may seem older than your age, or a bit out of reach. Being held up as an example can feel odd while you are still learning.",
+    "question": null,
+    "fact": "Your Human Design profile is {profileNumbers} (Personality Sun line {personalityLine}, Design Sun line {designLine}).",
+    "evidenceSlots": [
+      "profileNumbers",
+      "personalityLine",
+      "designLine"
+    ],
+    "uncertaintyNote": "The Personality and Design Sun each change line about once a day; without a birth time, either line can change during the birth day, so the profile may shift.",
+    "sources": [
+      "Original wording written for natal describing Human Design profile line pairings; no external keynotes copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "natal.hd.profile.6-3",
+    "kind": "natal",
+    "tradition": "human-design",
+    "status": "reviewed",
+    "headline": "Profile 6/3",
+    "tension": "You may hold a clear picture of how life should go and keep finding out that it doesn't. Human Design pairs line 6, which looks for the wise way to do things, with line 3, which learns from what fails. A lot can change, even late on. The views you keep tend to be the ones you tested yourself.",
+    "question": null,
+    "fact": "Your Human Design profile is {profileNumbers} (Personality Sun line {personalityLine}, Design Sun line {designLine}).",
+    "evidenceSlots": [
+      "profileNumbers",
+      "personalityLine",
+      "designLine"
+    ],
+    "uncertaintyNote": "The Personality and Design Sun each change line about once a day; without a birth time, either line can change during the birth day, so the profile may shift.",
+    "sources": [
+      "Original wording written for natal describing Human Design profile line pairings; no external keynotes copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  }
+]

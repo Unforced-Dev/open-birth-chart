@@ -1,0 +1,16 @@
+{
+  "name": "Open Birth Chart",
+  "short_name": "Birth Chart",
+  "description": "Your birth chart in five systems, and what is active for you now.",
+  "id": "/timing",
+  "start_url": "/timing",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#FAF8F4",
+  "theme_color": "#FAF8F4",
+  "icons": [
+    { "src": "/favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" },
+    { "src": "/icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" }
+  ]
+}

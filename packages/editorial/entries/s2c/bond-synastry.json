@@ -1,0 +1,2144 @@
+[
+  {
+    "id": "bond.syn.sun.conjunction.sun",
+    "kind": "bond-syn",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "Sun conjunct Sun",
+    "tension": "Your birthdays fall close together in the calendar. Western astrology reads two Suns side by side as two people who want similar things and like to be noticed for them. You may understand each other's pride without a word. You can also want the same chair, or forget that other people may see things differently.",
+    "question": null,
+    "byContext": {
+      "romantic": "Where does this shared Sun style align easily, and where do you need clear space?",
+      "friend": "Which shared habits feel natural here without crowding either person?",
+      "family": "How does this shared Sun style shape regular family plans and talk?",
+      "cofounder": "How should you divide ownership so this shared Sun style does not overlap?"
+    },
+    "fact": "{personA}'s {bodyA} and {personB}'s {bodyB} sit {angle}° apart ({aspectName}, {orbDeg}° orb).",
+    "evidenceSlots": [
+      "personA",
+      "bodyA",
+      "personB",
+      "bodyB",
+      "angle",
+      "aspectName",
+      "orbDeg"
+    ],
+    "uncertaintyNote": "Without a birth time, each body drifts about a degree across a day (up to two degrees combined if both times are unknown), which can shift this orb.",
+    "sources": [
+      "Original wording written for natal. Draws on standard Western synastry practice; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "bond.syn.sun.hard.sun",
+    "kind": "bond-syn",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "Sun square or opposite Sun",
+    "tension": "Birthdays about three or six months apart put your two Suns at a hard angle. Western astrology reads that as two people who are proud of different things. One of you may be waiting for thanks while the other hasn't noticed the effort. The difference can teach you both something, or on a long day just wear you out.",
+    "question": null,
+    "byContext": {
+      "romantic": "Which plain ground rules keep this shared Sun style from repeating the same friction?",
+      "friend": "Where does the contrast in this shared Sun style add useful range to your views?",
+      "family": "What helps keep differences in this shared Sun style calm during family decisions?",
+      "cofounder": "How do you turn the contrast in this shared Sun style into clearer product calls?"
+    },
+    "fact": "{personA}'s {bodyA} and {personB}'s {bodyB} sit {angle}° apart ({aspectName}, {orbDeg}° orb).",
+    "evidenceSlots": [
+      "personA",
+      "bodyA",
+      "personB",
+      "bodyB",
+      "angle",
+      "aspectName",
+      "orbDeg"
+    ],
+    "uncertaintyNote": "Without a birth time, each body drifts about a degree across a day (up to two degrees combined if both times are unknown), which can shift this orb.",
+    "sources": [
+      "Original wording written for natal. Draws on standard Western synastry practice; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "bond.syn.sun.soft.sun",
+    "kind": "bond-syn",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "Sun trine or sextile Sun",
+    "tension": "Suns at an easy angle are a sign of goodwill in Western astrology, and birthdays about two or four months apart tend to put them there. You may back each other's plans without needing them explained. With so little to argue about, a real difference can go a long time without being said.",
+    "question": null,
+    "byContext": {
+      "romantic": "Where does the ease of this shared Sun style support daily trust and shared plans?",
+      "friend": "What makes teaming up or talking feel smooth around this shared Sun style?",
+      "family": "Which family tasks run more smoothly because of this shared Sun style?",
+      "cofounder": "Which parts of the work benefit most from the easy flow of this shared Sun style?"
+    },
+    "fact": "{personA}'s {bodyA} and {personB}'s {bodyB} sit {angle}° apart ({aspectName}, {orbDeg}° orb).",
+    "evidenceSlots": [
+      "personA",
+      "bodyA",
+      "personB",
+      "bodyB",
+      "angle",
+      "aspectName",
+      "orbDeg"
+    ],
+    "uncertaintyNote": "Without a birth time, each body drifts about a degree across a day (up to two degrees combined if both times are unknown), which can shift this orb.",
+    "sources": [
+      "Original wording written for natal. Draws on standard Western synastry practice; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "bond.syn.sun.conjunction.moon",
+    "kind": "bond-syn",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "Sun conjunct Moon",
+    "tension": "Western astrology counts one person's Sun on another's Moon among the closest ties between two charts, as if one's light fell on the other's feelings. One of you may feel seen, and the other needed. It can be hard for either of you to have a bad day that stays your own.",
+    "question": null,
+    "byContext": {
+      "romantic": "Where does this Sun–Moon link align easily, and where do you need clear space?",
+      "friend": "Which shared habits feel natural here without crowding either person?",
+      "family": "How does this Sun–Moon link shape regular family plans and talk?",
+      "cofounder": "How should you divide ownership so this Sun–Moon link does not overlap?"
+    },
+    "fact": "{personA}'s {bodyA} and {personB}'s {bodyB} sit {angle}° apart ({aspectName}, {orbDeg}° orb).",
+    "evidenceSlots": [
+      "personA",
+      "bodyA",
+      "personB",
+      "bodyB",
+      "angle",
+      "aspectName",
+      "orbDeg"
+    ],
+    "uncertaintyNote": "Without a birth time, the Moon moves roughly 12° to 15° across a day, so this aspect's orb or presence can change significantly.",
+    "sources": [
+      "Original wording written for natal. Draws on standard Western synastry practice; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "bond.syn.sun.hard.moon",
+    "kind": "bond-syn",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "Sun square or opposite Moon",
+    "tension": "What one of you is proud of may step on what the other needs. Western astrology reads the Sun square or opposite another person's Moon as aims and feelings out of step. One may push to get going while the other wants to eat first and talk. Neither of you may be wrong, which can make the argument longer.",
+    "question": null,
+    "byContext": {
+      "romantic": "Which plain ground rules keep this Sun–Moon link from repeating the same friction?",
+      "friend": "Where does the contrast in this Sun–Moon link add useful range to your views?",
+      "family": "What helps keep differences in this Sun–Moon link calm during family decisions?",
+      "cofounder": "How do you turn the contrast in this Sun–Moon link into clearer product calls?"
+    },
+    "fact": "{personA}'s {bodyA} and {personB}'s {bodyB} sit {angle}° apart ({aspectName}, {orbDeg}° orb).",
+    "evidenceSlots": [
+      "personA",
+      "bodyA",
+      "personB",
+      "bodyB",
+      "angle",
+      "aspectName",
+      "orbDeg"
+    ],
+    "uncertaintyNote": "Without a birth time, the Moon moves roughly 12° to 15° across a day, so this aspect's orb or presence can change significantly.",
+    "sources": [
+      "Original wording written for natal. Draws on standard Western synastry practice; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "bond.syn.sun.soft.moon",
+    "kind": "bond-syn",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "Sun trine or sextile Moon",
+    "tension": "An easy angle joins the Sun in one chart to the Moon in the other. Western astrology links it with everyday comfort, where one person's aims and the other's moods leave each other room. The two of you may run errands or share a meal without much planning. It can be so easy that neither of you says thank you.",
+    "question": null,
+    "byContext": {
+      "romantic": "Where does the ease of this Sun–Moon link support daily trust and shared plans?",
+      "friend": "What makes teaming up or talking feel smooth around this Sun–Moon link?",
+      "family": "Which family tasks run more smoothly because of this Sun–Moon link?",
+      "cofounder": "Which parts of the work benefit most from the easy flow of this Sun–Moon link?"
+    },
+    "fact": "{personA}'s {bodyA} and {personB}'s {bodyB} sit {angle}° apart ({aspectName}, {orbDeg}° orb).",
+    "evidenceSlots": [
+      "personA",
+      "bodyA",
+      "personB",
+      "bodyB",
+      "angle",
+      "aspectName",
+      "orbDeg"
+    ],
+    "uncertaintyNote": "Without a birth time, the Moon moves roughly 12° to 15° across a day, so this aspect's orb or presence can change significantly.",
+    "sources": [
+      "Original wording written for natal. Draws on standard Western synastry practice; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "bond.syn.sun.conjunction.mercury",
+    "kind": "bond-syn",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "Sun conjunct Mercury",
+    "tension": "Ideas from one of you may sound like the other's own thoughts. In Western astrology, the Sun in one chart on Mercury in the other ties a person's aims to someone who can put them into words. You may finish each other's sentences. Whoever has the Mercury can end up as the spokesperson, and grow tired of it.",
+    "question": null,
+    "byContext": {
+      "romantic": "Where does this Sun–Mercury link align easily, and where do you need clear space?",
+      "friend": "Which shared habits feel natural here without crowding either person?",
+      "family": "How does this Sun–Mercury link shape regular family plans and talk?",
+      "cofounder": "How should you divide ownership so this Sun–Mercury link does not overlap?"
+    },
+    "fact": "{personA}'s {bodyA} and {personB}'s {bodyB} sit {angle}° apart ({aspectName}, {orbDeg}° orb).",
+    "evidenceSlots": [
+      "personA",
+      "bodyA",
+      "personB",
+      "bodyB",
+      "angle",
+      "aspectName",
+      "orbDeg"
+    ],
+    "uncertaintyNote": "Without a birth time, Mercury can drift up to two degrees in a day and the other body around a degree, which can noticeably shift this orb.",
+    "sources": [
+      "Original wording written for natal. Draws on standard Western synastry practice; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "bond.syn.sun.hard.mercury",
+    "kind": "bond-syn",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "Sun square or opposite Mercury",
+    "tension": "Advice can sound like criticism between the two of you. Western astrology reads the Sun at a hard angle to Mercury as pride on one side and questions on the other. One may ask a plain question about the plan, and the other may hear a doubt about them. A text message can make it worse.",
+    "question": null,
+    "byContext": {
+      "romantic": "Which plain ground rules keep this Sun–Mercury link from repeating the same friction?",
+      "friend": "Where does the contrast in this Sun–Mercury link add useful range to your views?",
+      "family": "What helps keep differences in this Sun–Mercury link calm during family decisions?",
+      "cofounder": "How do you turn the contrast in this Sun–Mercury link into clearer product calls?"
+    },
+    "fact": "{personA}'s {bodyA} and {personB}'s {bodyB} sit {angle}° apart ({aspectName}, {orbDeg}° orb).",
+    "evidenceSlots": [
+      "personA",
+      "bodyA",
+      "personB",
+      "bodyB",
+      "angle",
+      "aspectName",
+      "orbDeg"
+    ],
+    "uncertaintyNote": "Without a birth time, Mercury can drift up to two degrees in a day and the other body around a degree, which can noticeably shift this orb.",
+    "sources": [
+      "Original wording written for natal. Draws on standard Western synastry practice; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "bond.syn.sun.soft.mercury",
+    "kind": "bond-syn",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "Sun trine or sextile Mercury",
+    "tension": "Talk tends to help when one chart's Sun makes an easy angle to the other's Mercury. Western astrology links it with being listened to. A half-made plan may meet the right questions and come out better. You can discuss a thing so well that neither of you gets around to doing it.",
+    "question": null,
+    "byContext": {
+      "romantic": "Where does the ease of this Sun–Mercury link support daily trust and shared plans?",
+      "friend": "What makes teaming up or talking feel smooth around this Sun–Mercury link?",
+      "family": "Which family tasks run more smoothly because of this Sun–Mercury link?",
+      "cofounder": "Which parts of the work benefit most from the easy flow of this Sun–Mercury link?"
+    },
+    "fact": "{personA}'s {bodyA} and {personB}'s {bodyB} sit {angle}° apart ({aspectName}, {orbDeg}° orb).",
+    "evidenceSlots": [
+      "personA",
+      "bodyA",
+      "personB",
+      "bodyB",
+      "angle",
+      "aspectName",
+      "orbDeg"
+    ],
+    "uncertaintyNote": "Without a birth time, Mercury can drift up to two degrees in a day and the other body around a degree, which can noticeably shift this orb.",
+    "sources": [
+      "Original wording written for natal. Draws on standard Western synastry practice; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "bond.syn.sun.conjunction.venus",
+    "kind": "bond-syn",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "Sun conjunct Venus",
+    "tension": "Liking each other may have come before either of you had a reason. Western astrology treats the Sun on another person's Venus as a warm tie, in friendship and at work as much as in love. Simply being in the same place may be enough of a plan. It can be awkward to bring up money, or a mistake, and spoil the mood.",
+    "question": null,
+    "byContext": {
+      "romantic": "Where does this Sun–Venus link align easily, and where do you need clear space?",
+      "friend": "Which shared habits feel natural here without crowding either person?",
+      "family": "How does this Sun–Venus link shape regular family plans and talk?",
+      "cofounder": "How should you divide ownership so this Sun–Venus link does not overlap?"
+    },
+    "fact": "{personA}'s {bodyA} and {personB}'s {bodyB} sit {angle}° apart ({aspectName}, {orbDeg}° orb).",
+    "evidenceSlots": [
+      "personA",
+      "bodyA",
+      "personB",
+      "bodyB",
+      "angle",
+      "aspectName",
+      "orbDeg"
+    ],
+    "uncertaintyNote": "Without a birth time, each body drifts about a degree across a day (up to two degrees combined if both times are unknown), which can shift this orb.",
+    "sources": [
+      "Original wording written for natal. Draws on standard Western synastry practice; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "bond.syn.sun.hard.venus",
+    "kind": "bond-syn",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "Sun square or opposite Venus",
+    "tension": "A present can miss when the Sun in one chart meets Venus in the other at a hard angle. In Western astrology this is fondness with different tastes attached. A big evening may get planned for someone who would have liked a quiet one. You can care about each other and still both feel a little unappreciated.",
+    "question": null,
+    "byContext": {
+      "romantic": "Which plain ground rules keep this Sun–Venus link from repeating the same friction?",
+      "friend": "Where does the contrast in this Sun–Venus link add useful range to your views?",
+      "family": "What helps keep differences in this Sun–Venus link calm during family decisions?",
+      "cofounder": "How do you turn the contrast in this Sun–Venus link into clearer product calls?"
+    },
+    "fact": "{personA}'s {bodyA} and {personB}'s {bodyB} sit {angle}° apart ({aspectName}, {orbDeg}° orb).",
+    "evidenceSlots": [
+      "personA",
+      "bodyA",
+      "personB",
+      "bodyB",
+      "angle",
+      "aspectName",
+      "orbDeg"
+    ],
+    "uncertaintyNote": "Without a birth time, each body drifts about a degree across a day (up to two degrees combined if both times are unknown), which can shift this orb.",
+    "sources": [
+      "Original wording written for natal. Draws on standard Western synastry practice; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "bond.syn.sun.soft.venus",
+    "kind": "bond-syn",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "Sun trine or sextile Venus",
+    "tension": "Compliments may come easily in this pair, and be believed. Western astrology reads the Sun trine or sextile another person's Venus as affection that doesn't need much upkeep. The two of you may enjoy the same café, the same jokes, or the same kind of Sunday. Neither of you may be quick to leave, and other plans can run late.",
+    "question": null,
+    "byContext": {
+      "romantic": "Where does the ease of this Sun–Venus link support daily trust and shared plans?",
+      "friend": "What makes teaming up or talking feel smooth around this Sun–Venus link?",
+      "family": "Which family tasks run more smoothly because of this Sun–Venus link?",
+      "cofounder": "Which parts of the work benefit most from the easy flow of this Sun–Venus link?"
+    },
+    "fact": "{personA}'s {bodyA} and {personB}'s {bodyB} sit {angle}° apart ({aspectName}, {orbDeg}° orb).",
+    "evidenceSlots": [
+      "personA",
+      "bodyA",
+      "personB",
+      "bodyB",
+      "angle",
+      "aspectName",
+      "orbDeg"
+    ],
+    "uncertaintyNote": "Without a birth time, each body drifts about a degree across a day (up to two degrees combined if both times are unknown), which can shift this orb.",
+    "sources": [
+      "Original wording written for natal. Draws on standard Western synastry practice; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "bond.syn.sun.conjunction.mars",
+    "kind": "bond-syn",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "Sun conjunct Mars",
+    "tension": "Around each other, you may both get moving. Western astrology links the Sun on another person's Mars with heat: courage, rivalry, and a lot done before lunch. A dare may be all it takes to get you both up a hill. The same spark can turn a card game, or a question about the budget, into a contest.",
+    "question": null,
+    "byContext": {
+      "romantic": "Where does this Sun–Mars link align easily, and where do you need clear space?",
+      "friend": "Which shared habits feel natural here without crowding either person?",
+      "family": "How does this Sun–Mars link shape regular family plans and talk?",
+      "cofounder": "How should you divide ownership so this Sun–Mars link does not overlap?"
+    },
+    "fact": "{personA}'s {bodyA} and {personB}'s {bodyB} sit {angle}° apart ({aspectName}, {orbDeg}° orb).",
+    "evidenceSlots": [
+      "personA",
+      "bodyA",
+      "personB",
+      "bodyB",
+      "angle",
+      "aspectName",
+      "orbDeg"
+    ],
+    "uncertaintyNote": "Without a birth time, each body drifts about a degree across a day (up to two degrees combined if both times are unknown), which can shift this orb.",
+    "sources": [
+      "Original wording written for natal. Draws on standard Western synastry practice; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "bond.syn.sun.hard.mars",
+    "kind": "bond-syn",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "Sun square or opposite Mars",
+    "tension": "Small things may turn into a test of who gives way first. When one chart's Sun is square or opposite the other's Mars, Western astrology expects some heat. One of you may feel pushed, and the other blocked. A quarrel can clear the air quickly, though whoever gets over things slowly may still be sore on Tuesday.",
+    "question": null,
+    "byContext": {
+      "romantic": "Which plain ground rules keep this Sun–Mars link from repeating the same friction?",
+      "friend": "Where does the contrast in this Sun–Mars link add useful range to your views?",
+      "family": "What helps keep differences in this Sun–Mars link calm during family decisions?",
+      "cofounder": "How do you turn the contrast in this Sun–Mars link into clearer product calls?"
+    },
+    "fact": "{personA}'s {bodyA} and {personB}'s {bodyB} sit {angle}° apart ({aspectName}, {orbDeg}° orb).",
+    "evidenceSlots": [
+      "personA",
+      "bodyA",
+      "personB",
+      "bodyB",
+      "angle",
+      "aspectName",
+      "orbDeg"
+    ],
+    "uncertaintyNote": "Without a birth time, each body drifts about a degree across a day (up to two degrees combined if both times are unknown), which can shift this orb.",
+    "sources": [
+      "Original wording written for natal. Draws on standard Western synastry practice; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "bond.syn.sun.soft.mars",
+    "kind": "bond-syn",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "Sun trine or sextile Mars",
+    "tension": "Getting things done together may be one of the better parts of knowing each other. In Western astrology, the Sun at an easy angle to Mars joins one person's aim to the other's push. A shelf may go up, or a trip get booked. Resting can be harder for you both, since there is often one more job in sight.",
+    "question": null,
+    "byContext": {
+      "romantic": "Where does the ease of this Sun–Mars link support daily trust and shared plans?",
+      "friend": "What makes teaming up or talking feel smooth around this Sun–Mars link?",
+      "family": "Which family tasks run more smoothly because of this Sun–Mars link?",
+      "cofounder": "Which parts of the work benefit most from the easy flow of this Sun–Mars link?"
+    },
+    "fact": "{personA}'s {bodyA} and {personB}'s {bodyB} sit {angle}° apart ({aspectName}, {orbDeg}° orb).",
+    "evidenceSlots": [
+      "personA",
+      "bodyA",
+      "personB",
+      "bodyB",
+      "angle",
+      "aspectName",
+      "orbDeg"
+    ],
+    "uncertaintyNote": "Without a birth time, each body drifts about a degree across a day (up to two degrees combined if both times are unknown), which can shift this orb.",
+    "sources": [
+      "Original wording written for natal. Draws on standard Western synastry practice; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "bond.syn.sun.conjunction.saturn",
+    "kind": "bond-syn",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "Sun conjunct Saturn",
+    "tension": "There may be something of the teacher and the student between you, whatever your ages. Western astrology reads the Sun on another person's Saturn as a serious tie that can last. One of you may steady the other and hold them to their word. Praise can be slow to come, and missed more than either of you says.",
+    "question": null,
+    "byContext": {
+      "romantic": "Where does this Sun–Saturn link align easily, and where do you need clear space?",
+      "friend": "Which shared habits feel natural here without crowding either person?",
+      "family": "How does this Sun–Saturn link shape regular family plans and talk?",
+      "cofounder": "How should you divide ownership so this Sun–Saturn link does not overlap?"
+    },
+    "fact": "{personA}'s {bodyA} and {personB}'s {bodyB} sit {angle}° apart ({aspectName}, {orbDeg}° orb).",
+    "evidenceSlots": [
+      "personA",
+      "bodyA",
+      "personB",
+      "bodyB",
+      "angle",
+      "aspectName",
+      "orbDeg"
+    ],
+    "uncertaintyNote": "Without a birth time, the faster body drifts about a degree across a day while Saturn barely moves, which can nudge this aspect's orb.",
+    "sources": [
+      "Original wording written for natal. Draws on standard Western synastry practice; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "bond.syn.sun.hard.saturn",
+    "kind": "bond-syn",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "Sun square or opposite Saturn",
+    "tension": "One of you may feel judged without a word being said. Western astrology takes the Sun square or opposite Saturn as a hard lesson between two people about who decides and who approves. The Saturn person may only be worried. Under that worry the other can shrink a little, or start keeping good news to themselves.",
+    "question": null,
+    "byContext": {
+      "romantic": "Which plain ground rules keep this Sun–Saturn link from repeating the same friction?",
+      "friend": "Where does the contrast in this Sun–Saturn link add useful range to your views?",
+      "family": "What helps keep differences in this Sun–Saturn link calm during family decisions?",
+      "cofounder": "How do you turn the contrast in this Sun–Saturn link into clearer product calls?"
+    },
+    "fact": "{personA}'s {bodyA} and {personB}'s {bodyB} sit {angle}° apart ({aspectName}, {orbDeg}° orb).",
+    "evidenceSlots": [
+      "personA",
+      "bodyA",
+      "personB",
+      "bodyB",
+      "angle",
+      "aspectName",
+      "orbDeg"
+    ],
+    "uncertaintyNote": "Without a birth time, the faster body drifts about a degree across a day while Saturn barely moves, which can nudge this aspect's orb.",
+    "sources": [
+      "Original wording written for natal. Draws on standard Western synastry practice; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "bond.syn.sun.soft.saturn",
+    "kind": "bond-syn",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "Sun trine or sextile Saturn",
+    "tension": "Promises tend to be kept here. Western astrology links one person's Sun at an easy angle to the other's Saturn with trust that builds slowly. You may be the two who still meet after ten years, or who can split a bill without a calculator. From day to day it can feel more dutiful than fun.",
+    "question": null,
+    "byContext": {
+      "romantic": "Where does the ease of this Sun–Saturn link support daily trust and shared plans?",
+      "friend": "What makes teaming up or talking feel smooth around this Sun–Saturn link?",
+      "family": "Which family tasks run more smoothly because of this Sun–Saturn link?",
+      "cofounder": "Which parts of the work benefit most from the easy flow of this Sun–Saturn link?"
+    },
+    "fact": "{personA}'s {bodyA} and {personB}'s {bodyB} sit {angle}° apart ({aspectName}, {orbDeg}° orb).",
+    "evidenceSlots": [
+      "personA",
+      "bodyA",
+      "personB",
+      "bodyB",
+      "angle",
+      "aspectName",
+      "orbDeg"
+    ],
+    "uncertaintyNote": "Without a birth time, the faster body drifts about a degree across a day while Saturn barely moves, which can nudge this aspect's orb.",
+    "sources": [
+      "Original wording written for natal. Draws on standard Western synastry practice; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "bond.syn.moon.conjunction.moon",
+    "kind": "bond-syn",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "Moon conjunct Moon",
+    "tension": "The same things may make you both homesick. With your two Moons together, Western astrology expects similar moods, tastes in food, and ideas of what a home is for. You may know the other is upset from the way they say hello. When you are both low at once, there can be nobody left to do the cheering up.",
+    "question": null,
+    "byContext": {
+      "romantic": "Where does this shared Moon style align easily, and where do you need clear space?",
+      "friend": "Which shared habits feel natural here without crowding either person?",
+      "family": "How does this shared Moon style shape regular family plans and talk?",
+      "cofounder": "How should you divide ownership so this shared Moon style does not overlap?"
+    },
+    "fact": "{personA}'s {bodyA} and {personB}'s {bodyB} sit {angle}° apart ({aspectName}, {orbDeg}° orb).",
+    "evidenceSlots": [
+      "personA",
+      "bodyA",
+      "personB",
+      "bodyB",
+      "angle",
+      "aspectName",
+      "orbDeg"
+    ],
+    "uncertaintyNote": "Without a birth time, the Moon moves roughly 12° to 15° across a day, so this aspect's orb or presence can change significantly.",
+    "sources": [
+      "Original wording written for natal. Draws on standard Western synastry practice; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "bond.syn.moon.hard.moon",
+    "kind": "bond-syn",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "Moon square or opposite Moon",
+    "tension": "Comfort may look different to each of you. Western astrology reads Moon square or opposite Moon as two sets of needs that run on separate clocks. After a bad day, one may want company and the other a closed door. Offering what you would want yourself is kind, and it can be just the wrong thing.",
+    "question": null,
+    "byContext": {
+      "romantic": "Which plain ground rules keep this shared Moon style from repeating the same friction?",
+      "friend": "Where does the contrast in this shared Moon style add useful range to your views?",
+      "family": "What helps keep differences in this shared Moon style calm during family decisions?",
+      "cofounder": "How do you turn the contrast in this shared Moon style into clearer product calls?"
+    },
+    "fact": "{personA}'s {bodyA} and {personB}'s {bodyB} sit {angle}° apart ({aspectName}, {orbDeg}° orb).",
+    "evidenceSlots": [
+      "personA",
+      "bodyA",
+      "personB",
+      "bodyB",
+      "angle",
+      "aspectName",
+      "orbDeg"
+    ],
+    "uncertaintyNote": "Without a birth time, the Moon moves roughly 12° to 15° across a day, so this aspect's orb or presence can change significantly.",
+    "sources": [
+      "Original wording written for natal. Draws on standard Western synastry practice; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "bond.syn.moon.soft.moon",
+    "kind": "bond-syn",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "Moon trine or sextile Moon",
+    "tension": "Being in the same room can be restful for you both. Moon trine or sextile Moon is, in Western astrology, a sign that two people's habits and feelings fit together without much effort. You may both know when to talk and when to go home. With moods so easily read, one of you might assume when it would be better to ask.",
+    "question": null,
+    "byContext": {
+      "romantic": "Where does the ease of this shared Moon style support daily trust and shared plans?",
+      "friend": "What makes teaming up or talking feel smooth around this shared Moon style?",
+      "family": "Which family tasks run more smoothly because of this shared Moon style?",
+      "cofounder": "Which parts of the work benefit most from the easy flow of this shared Moon style?"
+    },
+    "fact": "{personA}'s {bodyA} and {personB}'s {bodyB} sit {angle}° apart ({aspectName}, {orbDeg}° orb).",
+    "evidenceSlots": [
+      "personA",
+      "bodyA",
+      "personB",
+      "bodyB",
+      "angle",
+      "aspectName",
+      "orbDeg"
+    ],
+    "uncertaintyNote": "Without a birth time, the Moon moves roughly 12° to 15° across a day, so this aspect's orb or presence can change significantly.",
+    "sources": [
+      "Original wording written for natal. Draws on standard Western synastry practice; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "bond.syn.moon.conjunction.mercury",
+    "kind": "bond-syn",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "Moon conjunct Mercury",
+    "tension": "Feelings may get talked about here, sooner or later. Western astrology takes the Moon of one chart on the Mercury of the other as a bond between mood and words. One of you may name what the other is feeling before they have worked it out. That can be a comfort, or it can feel like having your diary read aloud.",
+    "question": null,
+    "byContext": {
+      "romantic": "Where does this Moon–Mercury link align easily, and where do you need clear space?",
+      "friend": "Which shared habits feel natural here without crowding either person?",
+      "family": "How does this Moon–Mercury link shape regular family plans and talk?",
+      "cofounder": "How should you divide ownership so this Moon–Mercury link does not overlap?"
+    },
+    "fact": "{personA}'s {bodyA} and {personB}'s {bodyB} sit {angle}° apart ({aspectName}, {orbDeg}° orb).",
+    "evidenceSlots": [
+      "personA",
+      "bodyA",
+      "personB",
+      "bodyB",
+      "angle",
+      "aspectName",
+      "orbDeg"
+    ],
+    "uncertaintyNote": "Without a birth time, the Moon moves roughly 12° to 15° across a day, so this aspect's orb or presence can change significantly.",
+    "sources": [
+      "Original wording written for natal. Draws on standard Western synastry practice; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "bond.syn.moon.hard.mercury",
+    "kind": "bond-syn",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "Moon square or opposite Mercury",
+    "tension": "\"I'm fine\" can cause trouble for the two of you. Western astrology links the Moon at a hard angle to Mercury with feelings and words that miss each other. One may want to be heard while the other is already listing solutions. Both of you can walk away thinking you were the one being helpful.",
+    "question": null,
+    "byContext": {
+      "romantic": "Which plain ground rules keep this Moon–Mercury link from repeating the same friction?",
+      "friend": "Where does the contrast in this Moon–Mercury link add useful range to your views?",
+      "family": "What helps keep differences in this Moon–Mercury link calm during family decisions?",
+      "cofounder": "How do you turn the contrast in this Moon–Mercury link into clearer product calls?"
+    },
+    "fact": "{personA}'s {bodyA} and {personB}'s {bodyB} sit {angle}° apart ({aspectName}, {orbDeg}° orb).",
+    "evidenceSlots": [
+      "personA",
+      "bodyA",
+      "personB",
+      "bodyB",
+      "angle",
+      "aspectName",
+      "orbDeg"
+    ],
+    "uncertaintyNote": "Without a birth time, the Moon moves roughly 12° to 15° across a day, so this aspect's orb or presence can change significantly.",
+    "sources": [
+      "Original wording written for natal. Draws on standard Western synastry practice; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "bond.syn.moon.soft.mercury",
+    "kind": "bond-syn",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "Moon trine or sextile Mercury",
+    "tension": "Long phone calls may be a habit with you two. An easy angle between one person's Moon and the other's Mercury is read in Western astrology as talk that soothes. One of you can say something clumsy and still be understood. Some evenings you may go over the same worry again, which can be pleasant and settle nothing.",
+    "question": null,
+    "byContext": {
+      "romantic": "Where does the ease of this Moon–Mercury link support daily trust and shared plans?",
+      "friend": "What makes teaming up or talking feel smooth around this Moon–Mercury link?",
+      "family": "Which family tasks run more smoothly because of this Moon–Mercury link?",
+      "cofounder": "Which parts of the work benefit most from the easy flow of this Moon–Mercury link?"
+    },
+    "fact": "{personA}'s {bodyA} and {personB}'s {bodyB} sit {angle}° apart ({aspectName}, {orbDeg}° orb).",
+    "evidenceSlots": [
+      "personA",
+      "bodyA",
+      "personB",
+      "bodyB",
+      "angle",
+      "aspectName",
+      "orbDeg"
+    ],
+    "uncertaintyNote": "Without a birth time, the Moon moves roughly 12° to 15° across a day, so this aspect's orb or presence can change significantly.",
+    "sources": [
+      "Original wording written for natal. Draws on standard Western synastry practice; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "bond.syn.moon.conjunction.venus",
+    "kind": "bond-syn",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "Moon conjunct Venus",
+    "tension": "Kindness may come naturally between you, often with food. In Western astrology, the Moon on another person's Venus is one of the gentler ties, joining what one needs to what the other likes to give. You may each know how the other takes their coffee. A small slight can hurt more here, since neither of you expects it.",
+    "question": null,
+    "byContext": {
+      "romantic": "Where does this Moon–Venus link align easily, and where do you need clear space?",
+      "friend": "Which shared habits feel natural here without crowding either person?",
+      "family": "How does this Moon–Venus link shape regular family plans and talk?",
+      "cofounder": "How should you divide ownership so this Moon–Venus link does not overlap?"
+    },
+    "fact": "{personA}'s {bodyA} and {personB}'s {bodyB} sit {angle}° apart ({aspectName}, {orbDeg}° orb).",
+    "evidenceSlots": [
+      "personA",
+      "bodyA",
+      "personB",
+      "bodyB",
+      "angle",
+      "aspectName",
+      "orbDeg"
+    ],
+    "uncertaintyNote": "Without a birth time, the Moon moves roughly 12° to 15° across a day, so this aspect's orb or presence can change significantly.",
+    "sources": [
+      "Original wording written for natal. Draws on standard Western synastry practice; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "bond.syn.moon.hard.venus",
+    "kind": "bond-syn",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "Moon square or opposite Venus",
+    "tension": "Care can be offered in a form the other person doesn't recognize. Western astrology reads the Moon square or opposite Venus as two ideas of what is nice. One may bring a cake when the other wanted a hand with the move. You might both feel you are giving more, and be counting different things.",
+    "question": null,
+    "byContext": {
+      "romantic": "Which plain ground rules keep this Moon–Venus link from repeating the same friction?",
+      "friend": "Where does the contrast in this Moon–Venus link add useful range to your views?",
+      "family": "What helps keep differences in this Moon–Venus link calm during family decisions?",
+      "cofounder": "How do you turn the contrast in this Moon–Venus link into clearer product calls?"
+    },
+    "fact": "{personA}'s {bodyA} and {personB}'s {bodyB} sit {angle}° apart ({aspectName}, {orbDeg}° orb).",
+    "evidenceSlots": [
+      "personA",
+      "bodyA",
+      "personB",
+      "bodyB",
+      "angle",
+      "aspectName",
+      "orbDeg"
+    ],
+    "uncertaintyNote": "Without a birth time, the Moon moves roughly 12° to 15° across a day, so this aspect's orb or presence can change significantly.",
+    "sources": [
+      "Original wording written for natal. Draws on standard Western synastry practice; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "bond.syn.moon.soft.venus",
+    "kind": "bond-syn",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "Moon trine or sextile Venus",
+    "tension": "A tenderness that suits friends and relatives as well as couples is how Western astrology reads the Moon at an easy angle to Venus. Good manners and real warmth may go together when you meet. The two of you may enjoy cooking, music, or doing very little. After a gentle afternoon, the rest of the week can seem a bit rough.",
+    "question": null,
+    "byContext": {
+      "romantic": "Where does the ease of this Moon–Venus link support daily trust and shared plans?",
+      "friend": "What makes teaming up or talking feel smooth around this Moon–Venus link?",
+      "family": "Which family tasks run more smoothly because of this Moon–Venus link?",
+      "cofounder": "Which parts of the work benefit most from the easy flow of this Moon–Venus link?"
+    },
+    "fact": "{personA}'s {bodyA} and {personB}'s {bodyB} sit {angle}° apart ({aspectName}, {orbDeg}° orb).",
+    "evidenceSlots": [
+      "personA",
+      "bodyA",
+      "personB",
+      "bodyB",
+      "angle",
+      "aspectName",
+      "orbDeg"
+    ],
+    "uncertaintyNote": "Without a birth time, the Moon moves roughly 12° to 15° across a day, so this aspect's orb or presence can change significantly.",
+    "sources": [
+      "Original wording written for natal. Draws on standard Western synastry practice; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "bond.syn.moon.conjunction.mars",
+    "kind": "bond-syn",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "Moon conjunct Mars",
+    "tension": "One of you can stir the other up without trying. The Moon of one chart sits on the Mars of the other, which Western astrology reads as feeling meeting temper. It may bring fierce loyalty, the kind that drives over at midnight. It can bring sharp words too, and tears that surprise you both.",
+    "question": null,
+    "byContext": {
+      "romantic": "Where does this Moon–Mars link align easily, and where do you need clear space?",
+      "friend": "Which shared habits feel natural here without crowding either person?",
+      "family": "How does this Moon–Mars link shape regular family plans and talk?",
+      "cofounder": "How should you divide ownership so this Moon–Mars link does not overlap?"
+    },
+    "fact": "{personA}'s {bodyA} and {personB}'s {bodyB} sit {angle}° apart ({aspectName}, {orbDeg}° orb).",
+    "evidenceSlots": [
+      "personA",
+      "bodyA",
+      "personB",
+      "bodyB",
+      "angle",
+      "aspectName",
+      "orbDeg"
+    ],
+    "uncertaintyNote": "Without a birth time, the Moon moves roughly 12° to 15° across a day, so this aspect's orb or presence can change significantly.",
+    "sources": [
+      "Original wording written for natal. Draws on standard Western synastry practice; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "bond.syn.moon.hard.mars",
+    "kind": "bond-syn",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "Moon square or opposite Mars",
+    "tension": "A tired remark may start a fight that neither of you planned. Moon square or opposite Mars, in Western astrology, sets one person's sore spots near the other's impatience. One may want to fix it now while the other needs an hour. The anger often goes quickly, and the hurt can take longer.",
+    "question": null,
+    "byContext": {
+      "romantic": "Which plain ground rules keep this Moon–Mars link from repeating the same friction?",
+      "friend": "Where does the contrast in this Moon–Mars link add useful range to your views?",
+      "family": "What helps keep differences in this Moon–Mars link calm during family decisions?",
+      "cofounder": "How do you turn the contrast in this Moon–Mars link into clearer product calls?"
+    },
+    "fact": "{personA}'s {bodyA} and {personB}'s {bodyB} sit {angle}° apart ({aspectName}, {orbDeg}° orb).",
+    "evidenceSlots": [
+      "personA",
+      "bodyA",
+      "personB",
+      "bodyB",
+      "angle",
+      "aspectName",
+      "orbDeg"
+    ],
+    "uncertaintyNote": "Without a birth time, the Moon moves roughly 12° to 15° across a day, so this aspect's orb or presence can change significantly.",
+    "sources": [
+      "Original wording written for natal. Draws on standard Western synastry practice; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "bond.syn.moon.soft.mars",
+    "kind": "bond-syn",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "Moon trine or sextile Mars",
+    "tension": "Someone to lean on and someone to get you off the couch: the two of you may cover both. Western astrology reads the Moon trine or sextile Mars as feeling and action on good terms. One may sense what is needed while the other goes and does it. The one who does the work can wish someone would ask how they are.",
+    "question": null,
+    "byContext": {
+      "romantic": "Where does the ease of this Moon–Mars link support daily trust and shared plans?",
+      "friend": "What makes teaming up or talking feel smooth around this Moon–Mars link?",
+      "family": "Which family tasks run more smoothly because of this Moon–Mars link?",
+      "cofounder": "Which parts of the work benefit most from the easy flow of this Moon–Mars link?"
+    },
+    "fact": "{personA}'s {bodyA} and {personB}'s {bodyB} sit {angle}° apart ({aspectName}, {orbDeg}° orb).",
+    "evidenceSlots": [
+      "personA",
+      "bodyA",
+      "personB",
+      "bodyB",
+      "angle",
+      "aspectName",
+      "orbDeg"
+    ],
+    "uncertaintyNote": "Without a birth time, the Moon moves roughly 12° to 15° across a day, so this aspect's orb or presence can change significantly.",
+    "sources": [
+      "Original wording written for natal. Draws on standard Western synastry practice; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "bond.syn.moon.conjunction.saturn",
+    "kind": "bond-syn",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "Moon conjunct Saturn",
+    "tension": "Somebody in this pair may be the grown-up. Western astrology reads the Moon on another person's Saturn as care mixed with duty, often over many years. One of you may feel safer for the other's steadiness. On a tender day it can feel cold, and a request for comfort may get a sensible answer.",
+    "question": null,
+    "byContext": {
+      "romantic": "Where does this Moon–Saturn link align easily, and where do you need clear space?",
+      "friend": "Which shared habits feel natural here without crowding either person?",
+      "family": "How does this Moon–Saturn link shape regular family plans and talk?",
+      "cofounder": "How should you divide ownership so this Moon–Saturn link does not overlap?"
+    },
+    "fact": "{personA}'s {bodyA} and {personB}'s {bodyB} sit {angle}° apart ({aspectName}, {orbDeg}° orb).",
+    "evidenceSlots": [
+      "personA",
+      "bodyA",
+      "personB",
+      "bodyB",
+      "angle",
+      "aspectName",
+      "orbDeg"
+    ],
+    "uncertaintyNote": "Without a birth time, the Moon moves roughly 12° to 15° across a day, so this aspect's orb or presence can change significantly.",
+    "sources": [
+      "Original wording written for natal. Draws on standard Western synastry practice; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "bond.syn.moon.hard.saturn",
+    "kind": "bond-syn",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "Moon square or opposite Saturn",
+    "tension": "Asking for comfort may feel risky between the two of you. In Western astrology, the Moon square or opposite Saturn puts one person's feelings up against the other's reserve. One can seem needy and the other distant, when both are just tired. It often takes plain words to find that out, and they may be slow in coming.",
+    "question": null,
+    "byContext": {
+      "romantic": "Which plain ground rules keep this Moon–Saturn link from repeating the same friction?",
+      "friend": "Where does the contrast in this Moon–Saturn link add useful range to your views?",
+      "family": "What helps keep differences in this Moon–Saturn link calm during family decisions?",
+      "cofounder": "How do you turn the contrast in this Moon–Saturn link into clearer product calls?"
+    },
+    "fact": "{personA}'s {bodyA} and {personB}'s {bodyB} sit {angle}° apart ({aspectName}, {orbDeg}° orb).",
+    "evidenceSlots": [
+      "personA",
+      "bodyA",
+      "personB",
+      "bodyB",
+      "angle",
+      "aspectName",
+      "orbDeg"
+    ],
+    "uncertaintyNote": "Without a birth time, the Moon moves roughly 12° to 15° across a day, so this aspect's orb or presence can change significantly.",
+    "sources": [
+      "Original wording written for natal. Draws on standard Western synastry practice; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "bond.syn.moon.soft.saturn",
+    "kind": "bond-syn",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "Moon trine or sextile Saturn",
+    "tension": "Quiet loyalty is how Western astrology reads the Moon at an easy angle to another person's Saturn. You may be the two who show up with boxes on moving day and remember the date of the surgery. Neither of you may say much about it, so an outsider could think you were not close at all.",
+    "question": null,
+    "byContext": {
+      "romantic": "Where does the ease of this Moon–Saturn link support daily trust and shared plans?",
+      "friend": "What makes teaming up or talking feel smooth around this Moon–Saturn link?",
+      "family": "Which family tasks run more smoothly because of this Moon–Saturn link?",
+      "cofounder": "Which parts of the work benefit most from the easy flow of this Moon–Saturn link?"
+    },
+    "fact": "{personA}'s {bodyA} and {personB}'s {bodyB} sit {angle}° apart ({aspectName}, {orbDeg}° orb).",
+    "evidenceSlots": [
+      "personA",
+      "bodyA",
+      "personB",
+      "bodyB",
+      "angle",
+      "aspectName",
+      "orbDeg"
+    ],
+    "uncertaintyNote": "Without a birth time, the Moon moves roughly 12° to 15° across a day, so this aspect's orb or presence can change significantly.",
+    "sources": [
+      "Original wording written for natal. Draws on standard Western synastry practice; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "bond.syn.mercury.conjunction.mercury",
+    "kind": "bond-syn",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "Mercury conjunct Mercury",
+    "tension": "Jokes may need no explaining between you. With one Mercury beside the other, Western astrology expects two minds that work at about the same speed and on similar subjects. You may swap articles, gossip, and half sentences all day. Both of you can also miss the same mistake, since you tend to look in the same places.",
+    "question": null,
+    "byContext": {
+      "romantic": "Where does this shared Mercury style align easily, and where do you need clear space?",
+      "friend": "Which shared habits feel natural here without crowding either person?",
+      "family": "How does this shared Mercury style shape regular family plans and talk?",
+      "cofounder": "How should you divide ownership so this shared Mercury style does not overlap?"
+    },
+    "fact": "{personA}'s {bodyA} and {personB}'s {bodyB} sit {angle}° apart ({aspectName}, {orbDeg}° orb).",
+    "evidenceSlots": [
+      "personA",
+      "bodyA",
+      "personB",
+      "bodyB",
+      "angle",
+      "aspectName",
+      "orbDeg"
+    ],
+    "uncertaintyNote": "Without a birth time, Mercury can move up to two degrees in a day, so unknown times on both sides can shift this orb by up to four degrees.",
+    "sources": [
+      "Original wording written for natal. Draws on standard Western synastry practice; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "bond.syn.mercury.hard.mercury",
+    "kind": "bond-syn",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "Mercury square or opposite Mercury",
+    "tension": "You may use the same word and mean two things by it. Western astrology reads Mercury square or opposite Mercury as two ways of thinking that start from different places. One of you may want the headline and the other the whole story. Planning a simple trip can take three rounds, though you may catch each other's errors.",
+    "question": null,
+    "byContext": {
+      "romantic": "Which plain ground rules keep this shared Mercury style from repeating the same friction?",
+      "friend": "Where does the contrast in this shared Mercury style add useful range to your views?",
+      "family": "What helps keep differences in this shared Mercury style calm during family decisions?",
+      "cofounder": "How do you turn the contrast in this shared Mercury style into clearer product calls?"
+    },
+    "fact": "{personA}'s {bodyA} and {personB}'s {bodyB} sit {angle}° apart ({aspectName}, {orbDeg}° orb).",
+    "evidenceSlots": [
+      "personA",
+      "bodyA",
+      "personB",
+      "bodyB",
+      "angle",
+      "aspectName",
+      "orbDeg"
+    ],
+    "uncertaintyNote": "Without a birth time, Mercury can move up to two degrees in a day, so unknown times on both sides can shift this orb by up to four degrees.",
+    "sources": [
+      "Original wording written for natal. Draws on standard Western synastry practice; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "bond.syn.mercury.soft.mercury",
+    "kind": "bond-syn",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "Mercury trine or sextile Mercury",
+    "tension": "Plans can come together quickly when the two of you talk. Western astrology links one Mercury trine or sextile the other with easy conversation and a shared way of sorting facts. You may solve by text what takes others a meeting. Things that are hard to put into words can get skipped, because the rest goes so well.",
+    "question": null,
+    "byContext": {
+      "romantic": "Where does the ease of this shared Mercury style support daily trust and shared plans?",
+      "friend": "What makes teaming up or talking feel smooth around this shared Mercury style?",
+      "family": "Which family tasks run more smoothly because of this shared Mercury style?",
+      "cofounder": "Which parts of the work benefit most from the easy flow of this shared Mercury style?"
+    },
+    "fact": "{personA}'s {bodyA} and {personB}'s {bodyB} sit {angle}° apart ({aspectName}, {orbDeg}° orb).",
+    "evidenceSlots": [
+      "personA",
+      "bodyA",
+      "personB",
+      "bodyB",
+      "angle",
+      "aspectName",
+      "orbDeg"
+    ],
+    "uncertaintyNote": "Without a birth time, Mercury can move up to two degrees in a day, so unknown times on both sides can shift this orb by up to four degrees.",
+    "sources": [
+      "Original wording written for natal. Draws on standard Western synastry practice; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "bond.syn.mercury.conjunction.venus",
+    "kind": "bond-syn",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "Mercury conjunct Venus",
+    "tension": "Notes, nicknames, and small compliments may pass between you often. Western astrology reads Mercury on another person's Venus as pleasure in talk. A birthday card may be kept in a drawer for years. It can be hard to tell when a nice remark is covering for a real complaint.",
+    "question": null,
+    "byContext": {
+      "romantic": "Where does this Mercury–Venus link align easily, and where do you need clear space?",
+      "friend": "Which shared habits feel natural here without crowding either person?",
+      "family": "How does this Mercury–Venus link shape regular family plans and talk?",
+      "cofounder": "How should you divide ownership so this Mercury–Venus link does not overlap?"
+    },
+    "fact": "{personA}'s {bodyA} and {personB}'s {bodyB} sit {angle}° apart ({aspectName}, {orbDeg}° orb).",
+    "evidenceSlots": [
+      "personA",
+      "bodyA",
+      "personB",
+      "bodyB",
+      "angle",
+      "aspectName",
+      "orbDeg"
+    ],
+    "uncertaintyNote": "Without a birth time, Mercury can drift up to two degrees in a day and the other body around a degree, which can noticeably shift this orb.",
+    "sources": [
+      "Original wording written for natal. Draws on standard Western synastry practice; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "bond.syn.mercury.hard.venus",
+    "kind": "bond-syn",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "Mercury square or opposite Venus",
+    "tension": "A blunt comment about a haircut can hang around for a week. In Western astrology, Mercury square or opposite Venus sets one person's opinions against the other's taste. You may both think you are being polite. One may call it honest and the other call it rude, and picking a restaurant or a paint color may take patience.",
+    "question": null,
+    "byContext": {
+      "romantic": "Which plain ground rules keep this Mercury–Venus link from repeating the same friction?",
+      "friend": "Where does the contrast in this Mercury–Venus link add useful range to your views?",
+      "family": "What helps keep differences in this Mercury–Venus link calm during family decisions?",
+      "cofounder": "How do you turn the contrast in this Mercury–Venus link into clearer product calls?"
+    },
+    "fact": "{personA}'s {bodyA} and {personB}'s {bodyB} sit {angle}° apart ({aspectName}, {orbDeg}° orb).",
+    "evidenceSlots": [
+      "personA",
+      "bodyA",
+      "personB",
+      "bodyB",
+      "angle",
+      "aspectName",
+      "orbDeg"
+    ],
+    "uncertaintyNote": "Without a birth time, Mercury can drift up to two degrees in a day and the other body around a degree, which can noticeably shift this orb.",
+    "sources": [
+      "Original wording written for natal. Draws on standard Western synastry practice; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "bond.syn.mercury.soft.venus",
+    "kind": "bond-syn",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "Mercury trine or sextile Venus",
+    "tension": "Western astrology gives Mercury at an easy angle to Venus a light touch: good talk, shared taste, and tact. Saying something nice may come easily to you both. The two of you may write a card or plan a party well together. When the news is bad, each may wait for the other to mention it.",
+    "question": null,
+    "byContext": {
+      "romantic": "Where does the ease of this Mercury–Venus link support daily trust and shared plans?",
+      "friend": "What makes teaming up or talking feel smooth around this Mercury–Venus link?",
+      "family": "Which family tasks run more smoothly because of this Mercury–Venus link?",
+      "cofounder": "Which parts of the work benefit most from the easy flow of this Mercury–Venus link?"
+    },
+    "fact": "{personA}'s {bodyA} and {personB}'s {bodyB} sit {angle}° apart ({aspectName}, {orbDeg}° orb).",
+    "evidenceSlots": [
+      "personA",
+      "bodyA",
+      "personB",
+      "bodyB",
+      "angle",
+      "aspectName",
+      "orbDeg"
+    ],
+    "uncertaintyNote": "Without a birth time, Mercury can drift up to two degrees in a day and the other body around a degree, which can noticeably shift this orb.",
+    "sources": [
+      "Original wording written for natal. Draws on standard Western synastry practice; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "bond.syn.mercury.conjunction.mars",
+    "kind": "bond-syn",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "Mercury conjunct Mars",
+    "tension": "Debate may be a kind of sport for you two. Western astrology puts one person's Mercury on the other's Mars and expects quick, sharp talk. An idea at breakfast can be under way by noon. A joke with an edge may go a little too far, and the one who is slower to answer can feel run over.",
+    "question": null,
+    "byContext": {
+      "romantic": "Where does this Mercury–Mars link align easily, and where do you need clear space?",
+      "friend": "Which shared habits feel natural here without crowding either person?",
+      "family": "How does this Mercury–Mars link shape regular family plans and talk?",
+      "cofounder": "How should you divide ownership so this Mercury–Mars link does not overlap?"
+    },
+    "fact": "{personA}'s {bodyA} and {personB}'s {bodyB} sit {angle}° apart ({aspectName}, {orbDeg}° orb).",
+    "evidenceSlots": [
+      "personA",
+      "bodyA",
+      "personB",
+      "bodyB",
+      "angle",
+      "aspectName",
+      "orbDeg"
+    ],
+    "uncertaintyNote": "Without a birth time, Mercury can drift up to two degrees in a day and the other body around a degree, which can noticeably shift this orb.",
+    "sources": [
+      "Original wording written for natal. Draws on standard Western synastry practice; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "bond.syn.mercury.hard.mars",
+    "kind": "bond-syn",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "Mercury square or opposite Mars",
+    "tension": "Interrupting each other may be half the conversation. Western astrology reads Mercury at a hard angle to Mars as words against impatience. The answer may arrive while the question is still being asked. You can argue about how a thing was said long after you agree on the thing itself.",
+    "question": null,
+    "byContext": {
+      "romantic": "Which plain ground rules keep this Mercury–Mars link from repeating the same friction?",
+      "friend": "Where does the contrast in this Mercury–Mars link add useful range to your views?",
+      "family": "What helps keep differences in this Mercury–Mars link calm during family decisions?",
+      "cofounder": "How do you turn the contrast in this Mercury–Mars link into clearer product calls?"
+    },
+    "fact": "{personA}'s {bodyA} and {personB}'s {bodyB} sit {angle}° apart ({aspectName}, {orbDeg}° orb).",
+    "evidenceSlots": [
+      "personA",
+      "bodyA",
+      "personB",
+      "bodyB",
+      "angle",
+      "aspectName",
+      "orbDeg"
+    ],
+    "uncertaintyNote": "Without a birth time, Mercury can drift up to two degrees in a day and the other body around a degree, which can noticeably shift this orb.",
+    "sources": [
+      "Original wording written for natal. Draws on standard Western synastry practice; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "bond.syn.mercury.soft.mars",
+    "kind": "bond-syn",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "Mercury trine or sextile Mars",
+    "tension": "From talk to action can be a short trip for the two of you. In Western astrology, Mercury trine or sextile Mars joins one person's thinking to the other's drive. You may be good at fixing a bike, a contract, or a bad schedule together. Going that fast, you can leave out whoever else needed to know.",
+    "question": null,
+    "byContext": {
+      "romantic": "Where does the ease of this Mercury–Mars link support daily trust and shared plans?",
+      "friend": "What makes teaming up or talking feel smooth around this Mercury–Mars link?",
+      "family": "Which family tasks run more smoothly because of this Mercury–Mars link?",
+      "cofounder": "Which parts of the work benefit most from the easy flow of this Mercury–Mars link?"
+    },
+    "fact": "{personA}'s {bodyA} and {personB}'s {bodyB} sit {angle}° apart ({aspectName}, {orbDeg}° orb).",
+    "evidenceSlots": [
+      "personA",
+      "bodyA",
+      "personB",
+      "bodyB",
+      "angle",
+      "aspectName",
+      "orbDeg"
+    ],
+    "uncertaintyNote": "Without a birth time, Mercury can drift up to two degrees in a day and the other body around a degree, which can noticeably shift this orb.",
+    "sources": [
+      "Original wording written for natal. Draws on standard Western synastry practice; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "bond.syn.mercury.conjunction.saturn",
+    "kind": "bond-syn",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "Mercury conjunct Saturn",
+    "tension": "With one chart's Mercury on the other's Saturn, Western astrology expects careful thinking, planning, and teaching. Conversations between you may run serious. You might do well with a tax form or a ten-year plan. One of you can start to edit what they say, for fear of getting it wrong.",
+    "question": null,
+    "byContext": {
+      "romantic": "Where does this Mercury–Saturn link align easily, and where do you need clear space?",
+      "friend": "Which shared habits feel natural here without crowding either person?",
+      "family": "How does this Mercury–Saturn link shape regular family plans and talk?",
+      "cofounder": "How should you divide ownership so this Mercury–Saturn link does not overlap?"
+    },
+    "fact": "{personA}'s {bodyA} and {personB}'s {bodyB} sit {angle}° apart ({aspectName}, {orbDeg}° orb).",
+    "evidenceSlots": [
+      "personA",
+      "bodyA",
+      "personB",
+      "bodyB",
+      "angle",
+      "aspectName",
+      "orbDeg"
+    ],
+    "uncertaintyNote": "Without a birth time, Mercury can move up to two degrees across a day while Saturn barely shifts, which can widen or tighten this orb.",
+    "sources": [
+      "Original wording written for natal. Draws on standard Western synastry practice; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "bond.syn.mercury.hard.saturn",
+    "kind": "bond-syn",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "Mercury square or opposite Saturn",
+    "tension": "\"Have you thought this through?\" may be a question that stings here. Western astrology reads Mercury square or opposite Saturn as one person's ideas meeting the other's doubts. One of you may feel shut down and the other ignored. The doubts can save you from a bad purchase, or stop a good idea in its first ten minutes.",
+    "question": null,
+    "byContext": {
+      "romantic": "Which plain ground rules keep this Mercury–Saturn link from repeating the same friction?",
+      "friend": "Where does the contrast in this Mercury–Saturn link add useful range to your views?",
+      "family": "What helps keep differences in this Mercury–Saturn link calm during family decisions?",
+      "cofounder": "How do you turn the contrast in this Mercury–Saturn link into clearer product calls?"
+    },
+    "fact": "{personA}'s {bodyA} and {personB}'s {bodyB} sit {angle}° apart ({aspectName}, {orbDeg}° orb).",
+    "evidenceSlots": [
+      "personA",
+      "bodyA",
+      "personB",
+      "bodyB",
+      "angle",
+      "aspectName",
+      "orbDeg"
+    ],
+    "uncertaintyNote": "Without a birth time, Mercury can move up to two degrees across a day while Saturn barely shifts, which can widen or tighten this orb.",
+    "sources": [
+      "Original wording written for natal. Draws on standard Western synastry practice; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "bond.syn.mercury.soft.saturn",
+    "kind": "bond-syn",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "Mercury trine or sextile Saturn",
+    "tension": "What you agree on tends to stay agreed. Western astrology links Mercury at an easy angle to another person's Saturn with sound advice and clear terms. One of you may bring the ideas while the other remembers the deadlines. It can make for a good working lunch, and for a birthday call that sounds like one too.",
+    "question": null,
+    "byContext": {
+      "romantic": "Where does the ease of this Mercury–Saturn link support daily trust and shared plans?",
+      "friend": "What makes teaming up or talking feel smooth around this Mercury–Saturn link?",
+      "family": "Which family tasks run more smoothly because of this Mercury–Saturn link?",
+      "cofounder": "Which parts of the work benefit most from the easy flow of this Mercury–Saturn link?"
+    },
+    "fact": "{personA}'s {bodyA} and {personB}'s {bodyB} sit {angle}° apart ({aspectName}, {orbDeg}° orb).",
+    "evidenceSlots": [
+      "personA",
+      "bodyA",
+      "personB",
+      "bodyB",
+      "angle",
+      "aspectName",
+      "orbDeg"
+    ],
+    "uncertaintyNote": "Without a birth time, Mercury can move up to two degrees across a day while Saturn barely shifts, which can widen or tighten this orb.",
+    "sources": [
+      "Original wording written for natal. Draws on standard Western synastry practice; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "bond.syn.venus.conjunction.venus",
+    "kind": "bond-syn",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "Venus conjunct Venus",
+    "tension": "You may reach for the same thing on the menu. Two Venuses close together are read in Western astrology as shared taste and a similar way of showing fondness. Shopping, decorating, or choosing music together can be a pleasure. You may also both overspend, each waiting for the other to be the sensible one.",
+    "question": null,
+    "byContext": {
+      "romantic": "Where does this shared Venus style align easily, and where do you need clear space?",
+      "friend": "Which shared habits feel natural here without crowding either person?",
+      "family": "How does this shared Venus style shape regular family plans and talk?",
+      "cofounder": "How should you divide ownership so this shared Venus style does not overlap?"
+    },
+    "fact": "{personA}'s {bodyA} and {personB}'s {bodyB} sit {angle}° apart ({aspectName}, {orbDeg}° orb).",
+    "evidenceSlots": [
+      "personA",
+      "bodyA",
+      "personB",
+      "bodyB",
+      "angle",
+      "aspectName",
+      "orbDeg"
+    ],
+    "uncertaintyNote": "Without a birth time, each body drifts about a degree across a day (up to two degrees combined if both times are unknown), which can shift this orb.",
+    "sources": [
+      "Original wording written for natal. Draws on standard Western synastry practice; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "bond.syn.venus.hard.venus",
+    "kind": "bond-syn",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "Venus square or opposite Venus",
+    "tension": "What one of you calls cozy, the other may call clutter. Western astrology reads Venus square or opposite Venus as two different tastes, in style, in money, and in how affection is shown. Each of you can feel a bit unthanked. You may also end up liking something you would not have tried alone.",
+    "question": null,
+    "byContext": {
+      "romantic": "Which plain ground rules keep this shared Venus style from repeating the same friction?",
+      "friend": "Where does the contrast in this shared Venus style add useful range to your views?",
+      "family": "What helps keep differences in this shared Venus style calm during family decisions?",
+      "cofounder": "How do you turn the contrast in this shared Venus style into clearer product calls?"
+    },
+    "fact": "{personA}'s {bodyA} and {personB}'s {bodyB} sit {angle}° apart ({aspectName}, {orbDeg}° orb).",
+    "evidenceSlots": [
+      "personA",
+      "bodyA",
+      "personB",
+      "bodyB",
+      "angle",
+      "aspectName",
+      "orbDeg"
+    ],
+    "uncertaintyNote": "Without a birth time, each body drifts about a degree across a day (up to two degrees combined if both times are unknown), which can shift this orb.",
+    "sources": [
+      "Original wording written for natal. Draws on standard Western synastry practice; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "bond.syn.venus.soft.venus",
+    "kind": "bond-syn",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "Venus trine or sextile Venus",
+    "tension": "Getting along may take little effort. Western astrology links an easy angle between one Venus and another with friendliness, common tastes, and a knack for sharing. You may both like the same kind of evening, and be ready to leave at the same time. A third friend can feel like the odd one out, laughing a beat late.",
+    "question": null,
+    "byContext": {
+      "romantic": "Where does the ease of this shared Venus style support daily trust and shared plans?",
+      "friend": "What makes teaming up or talking feel smooth around this shared Venus style?",
+      "family": "Which family tasks run more smoothly because of this shared Venus style?",
+      "cofounder": "Which parts of the work benefit most from the easy flow of this shared Venus style?"
+    },
+    "fact": "{personA}'s {bodyA} and {personB}'s {bodyB} sit {angle}° apart ({aspectName}, {orbDeg}° orb).",
+    "evidenceSlots": [
+      "personA",
+      "bodyA",
+      "personB",
+      "bodyB",
+      "angle",
+      "aspectName",
+      "orbDeg"
+    ],
+    "uncertaintyNote": "Without a birth time, each body drifts about a degree across a day (up to two degrees combined if both times are unknown), which can shift this orb.",
+    "sources": [
+      "Original wording written for natal. Draws on standard Western synastry practice; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "bond.syn.venus.conjunction.mars",
+    "kind": "bond-syn",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "Venus conjunct Mars",
+    "tension": "There may be a spark here, and it can take many forms. Western astrology reads one person's Venus on the other's Mars as attraction, which between friends or colleagues can look like shared enthusiasm. You may get a party going that neither of you would have thrown alone. When one is keener than the other, feelings can get hurt.",
+    "question": null,
+    "byContext": {
+      "romantic": "Where does this Venus–Mars link align easily, and where do you need clear space?",
+      "friend": "Which shared habits feel natural here without crowding either person?",
+      "family": "How does this Venus–Mars link shape regular family plans and talk?",
+      "cofounder": "How should you divide ownership so this Venus–Mars link does not overlap?"
+    },
+    "fact": "{personA}'s {bodyA} and {personB}'s {bodyB} sit {angle}° apart ({aspectName}, {orbDeg}° orb).",
+    "evidenceSlots": [
+      "personA",
+      "bodyA",
+      "personB",
+      "bodyB",
+      "angle",
+      "aspectName",
+      "orbDeg"
+    ],
+    "uncertaintyNote": "Without a birth time, each body drifts about a degree across a day (up to two degrees combined if both times are unknown), which can shift this orb.",
+    "sources": [
+      "Original wording written for natal. Draws on standard Western synastry practice; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "bond.syn.venus.hard.mars",
+    "kind": "bond-syn",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "Venus square or opposite Mars",
+    "tension": "Wanting the same thing at different times is a common story here. In Western astrology, Venus square or opposite Mars sets one person's wish for ease against the other's wish to push. One may be smoothing things over while the other wants to have it out. It can be lively, and you may both need a break from it.",
+    "question": null,
+    "byContext": {
+      "romantic": "Which plain ground rules keep this Venus–Mars link from repeating the same friction?",
+      "friend": "Where does the contrast in this Venus–Mars link add useful range to your views?",
+      "family": "What helps keep differences in this Venus–Mars link calm during family decisions?",
+      "cofounder": "How do you turn the contrast in this Venus–Mars link into clearer product calls?"
+    },
+    "fact": "{personA}'s {bodyA} and {personB}'s {bodyB} sit {angle}° apart ({aspectName}, {orbDeg}° orb).",
+    "evidenceSlots": [
+      "personA",
+      "bodyA",
+      "personB",
+      "bodyB",
+      "angle",
+      "aspectName",
+      "orbDeg"
+    ],
+    "uncertaintyNote": "Without a birth time, each body drifts about a degree across a day (up to two degrees combined if both times are unknown), which can shift this orb.",
+    "sources": [
+      "Original wording written for natal. Draws on standard Western synastry practice; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "bond.syn.venus.soft.mars",
+    "kind": "bond-syn",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "Venus trine or sextile Mars",
+    "tension": "Making something together may bring out the best in you both. Western astrology reads Venus trine or sextile Mars as give and take that feels natural, in a dance, a kitchen, or a shop. There may be energy from one side and polish from the other. Because it is fun, you can put off the dull parts until they are urgent.",
+    "question": null,
+    "byContext": {
+      "romantic": "Where does the ease of this Venus–Mars link support daily trust and shared plans?",
+      "friend": "What makes teaming up or talking feel smooth around this Venus–Mars link?",
+      "family": "Which family tasks run more smoothly because of this Venus–Mars link?",
+      "cofounder": "Which parts of the work benefit most from the easy flow of this Venus–Mars link?"
+    },
+    "fact": "{personA}'s {bodyA} and {personB}'s {bodyB} sit {angle}° apart ({aspectName}, {orbDeg}° orb).",
+    "evidenceSlots": [
+      "personA",
+      "bodyA",
+      "personB",
+      "bodyB",
+      "angle",
+      "aspectName",
+      "orbDeg"
+    ],
+    "uncertaintyNote": "Without a birth time, each body drifts about a degree across a day (up to two degrees combined if both times are unknown), which can shift this orb.",
+    "sources": [
+      "Original wording written for natal. Draws on standard Western synastry practice; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "bond.syn.venus.conjunction.saturn",
+    "kind": "bond-syn",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "Venus conjunct Saturn",
+    "tension": "Fondness may show up as reliability between the two of you. With one Venus on the other's Saturn, Western astrology expects loyalty, and a certain caution about saying so. One may fix the other's gutter as a way of showing they care. The other can go a long time wishing to hear it in words.",
+    "question": null,
+    "byContext": {
+      "romantic": "Where does this Venus–Saturn link align easily, and where do you need clear space?",
+      "friend": "Which shared habits feel natural here without crowding either person?",
+      "family": "How does this Venus–Saturn link shape regular family plans and talk?",
+      "cofounder": "How should you divide ownership so this Venus–Saturn link does not overlap?"
+    },
+    "fact": "{personA}'s {bodyA} and {personB}'s {bodyB} sit {angle}° apart ({aspectName}, {orbDeg}° orb).",
+    "evidenceSlots": [
+      "personA",
+      "bodyA",
+      "personB",
+      "bodyB",
+      "angle",
+      "aspectName",
+      "orbDeg"
+    ],
+    "uncertaintyNote": "Without a birth time, the faster body drifts about a degree across a day while Saturn barely moves, which can nudge this aspect's orb.",
+    "sources": [
+      "Original wording written for natal. Draws on standard Western synastry practice; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "bond.syn.venus.hard.saturn",
+    "kind": "bond-syn",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "Venus square or opposite Saturn",
+    "tension": "Affection can feel rationed here, or like something to be earned. Western astrology reads Venus square or opposite Saturn as warmth meeting caution. One of you may hold back a compliment because it seems obvious, and the other may take the silence for a verdict. Money can go the same way, with one treating and the other counting.",
+    "question": null,
+    "byContext": {
+      "romantic": "Which plain ground rules keep this Venus–Saturn link from repeating the same friction?",
+      "friend": "Where does the contrast in this Venus–Saturn link add useful range to your views?",
+      "family": "What helps keep differences in this Venus–Saturn link calm during family decisions?",
+      "cofounder": "How do you turn the contrast in this Venus–Saturn link into clearer product calls?"
+    },
+    "fact": "{personA}'s {bodyA} and {personB}'s {bodyB} sit {angle}° apart ({aspectName}, {orbDeg}° orb).",
+    "evidenceSlots": [
+      "personA",
+      "bodyA",
+      "personB",
+      "bodyB",
+      "angle",
+      "aspectName",
+      "orbDeg"
+    ],
+    "uncertaintyNote": "Without a birth time, the faster body drifts about a degree across a day while Saturn barely moves, which can nudge this aspect's orb.",
+    "sources": [
+      "Original wording written for natal. Draws on standard Western synastry practice; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "bond.syn.venus.soft.saturn",
+    "kind": "bond-syn",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "Venus trine or sextile Saturn",
+    "tension": "Lasting affection and fair dealing are what Western astrology links with Venus at an easy angle to another person's Saturn. Time may be kind to this connection. You may lend each other money, or a car, without much worry. It can look plain from the outside, and now and then one of you may wish for a surprise.",
+    "question": null,
+    "byContext": {
+      "romantic": "Where does the ease of this Venus–Saturn link support daily trust and shared plans?",
+      "friend": "What makes teaming up or talking feel smooth around this Venus–Saturn link?",
+      "family": "Which family tasks run more smoothly because of this Venus–Saturn link?",
+      "cofounder": "Which parts of the work benefit most from the easy flow of this Venus–Saturn link?"
+    },
+    "fact": "{personA}'s {bodyA} and {personB}'s {bodyB} sit {angle}° apart ({aspectName}, {orbDeg}° orb).",
+    "evidenceSlots": [
+      "personA",
+      "bodyA",
+      "personB",
+      "bodyB",
+      "angle",
+      "aspectName",
+      "orbDeg"
+    ],
+    "uncertaintyNote": "Without a birth time, the faster body drifts about a degree across a day while Saturn barely moves, which can nudge this aspect's orb.",
+    "sources": [
+      "Original wording written for natal. Draws on standard Western synastry practice; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "bond.syn.mars.conjunction.mars",
+    "kind": "bond-syn",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "Mars conjunct Mars",
+    "tension": "You may both reach for the car keys. Western astrology reads one Mars on the other as matched drive and a similar temper. You may train, build, or campaign well side by side. When you both want to drive there can be nobody reading the map, and an argument may flare up fast.",
+    "question": null,
+    "byContext": {
+      "romantic": "Where does this shared Mars style align easily, and where do you need clear space?",
+      "friend": "Which shared habits feel natural here without crowding either person?",
+      "family": "How does this shared Mars style shape regular family plans and talk?",
+      "cofounder": "How should you divide ownership so this shared Mars style does not overlap?"
+    },
+    "fact": "{personA}'s {bodyA} and {personB}'s {bodyB} sit {angle}° apart ({aspectName}, {orbDeg}° orb).",
+    "evidenceSlots": [
+      "personA",
+      "bodyA",
+      "personB",
+      "bodyB",
+      "angle",
+      "aspectName",
+      "orbDeg"
+    ],
+    "uncertaintyNote": "Without a birth time, each body drifts about a degree across a day (up to two degrees combined if both times are unknown), which can shift this orb.",
+    "sources": [
+      "Original wording written for natal. Draws on standard Western synastry practice; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "bond.syn.mars.hard.mars",
+    "kind": "bond-syn",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "Mars square or opposite Mars",
+    "tension": "Pace may be the thing you argue about most. In Western astrology, Mars square or opposite Mars shows two people who go after things differently. The one who rushes may find the other stubborn, and be called careless in return. A shared opponent, or a hard game of squash, can turn that friction into something you both enjoy.",
+    "question": null,
+    "byContext": {
+      "romantic": "Which plain ground rules keep this shared Mars style from repeating the same friction?",
+      "friend": "Where does the contrast in this shared Mars style add useful range to your views?",
+      "family": "What helps keep differences in this shared Mars style calm during family decisions?",
+      "cofounder": "How do you turn the contrast in this shared Mars style into clearer product calls?"
+    },
+    "fact": "{personA}'s {bodyA} and {personB}'s {bodyB} sit {angle}° apart ({aspectName}, {orbDeg}° orb).",
+    "evidenceSlots": [
+      "personA",
+      "bodyA",
+      "personB",
+      "bodyB",
+      "angle",
+      "aspectName",
+      "orbDeg"
+    ],
+    "uncertaintyNote": "Without a birth time, each body drifts about a degree across a day (up to two degrees combined if both times are unknown), which can shift this orb.",
+    "sources": [
+      "Original wording written for natal. Draws on standard Western synastry practice; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "bond.syn.mars.soft.mars",
+    "kind": "bond-syn",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "Mars trine or sextile Mars",
+    "tension": "Western astrology reads Mars trine or sextile Mars as energy that runs in step, and working side by side can feel natural to the two of you. A move, a hike, or a long shift may go well. You often know who is lifting which end. With all that momentum, you might both skip lunch and blame each other later.",
+    "question": null,
+    "byContext": {
+      "romantic": "Where does the ease of this shared Mars style support daily trust and shared plans?",
+      "friend": "What makes teaming up or talking feel smooth around this shared Mars style?",
+      "family": "Which family tasks run more smoothly because of this shared Mars style?",
+      "cofounder": "Which parts of the work benefit most from the easy flow of this shared Mars style?"
+    },
+    "fact": "{personA}'s {bodyA} and {personB}'s {bodyB} sit {angle}° apart ({aspectName}, {orbDeg}° orb).",
+    "evidenceSlots": [
+      "personA",
+      "bodyA",
+      "personB",
+      "bodyB",
+      "angle",
+      "aspectName",
+      "orbDeg"
+    ],
+    "uncertaintyNote": "Without a birth time, each body drifts about a degree across a day (up to two degrees combined if both times are unknown), which can shift this orb.",
+    "sources": [
+      "Original wording written for natal. Draws on standard Western synastry practice; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "bond.syn.mars.conjunction.saturn",
+    "kind": "bond-syn",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "Mars conjunct Saturn",
+    "tension": "One of you may be ready to go while the other is still checking the list. Western astrology reads one person's Mars on the other's Saturn as effort under control, good for long and difficult work. There may be push on one side and brakes on the other. Held on too long, the brakes can start to feel personal.",
+    "question": null,
+    "byContext": {
+      "romantic": "Where does this Mars–Saturn link align easily, and where do you need clear space?",
+      "friend": "Which shared habits feel natural here without crowding either person?",
+      "family": "How does this Mars–Saturn link shape regular family plans and talk?",
+      "cofounder": "How should you divide ownership so this Mars–Saturn link does not overlap?"
+    },
+    "fact": "{personA}'s {bodyA} and {personB}'s {bodyB} sit {angle}° apart ({aspectName}, {orbDeg}° orb).",
+    "evidenceSlots": [
+      "personA",
+      "bodyA",
+      "personB",
+      "bodyB",
+      "angle",
+      "aspectName",
+      "orbDeg"
+    ],
+    "uncertaintyNote": "Without a birth time, the faster body drifts about a degree across a day while Saturn barely moves, which can nudge this aspect's orb.",
+    "sources": [
+      "Original wording written for natal. Draws on standard Western synastry practice; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "bond.syn.mars.hard.saturn",
+    "kind": "bond-syn",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "Mars square or opposite Saturn",
+    "tension": "A new plan from one of you may meet a list of reasons from the other. Western astrology reads Mars square or opposite Saturn as drive against caution, one of the rougher angles between two charts. One can feel held back, and the other run ragged. Both may be trying to keep the same thing from going wrong.",
+    "question": null,
+    "byContext": {
+      "romantic": "Which plain ground rules keep this Mars–Saturn link from repeating the same friction?",
+      "friend": "Where does the contrast in this Mars–Saturn link add useful range to your views?",
+      "family": "What helps keep differences in this Mars–Saturn link calm during family decisions?",
+      "cofounder": "How do you turn the contrast in this Mars–Saturn link into clearer product calls?"
+    },
+    "fact": "{personA}'s {bodyA} and {personB}'s {bodyB} sit {angle}° apart ({aspectName}, {orbDeg}° orb).",
+    "evidenceSlots": [
+      "personA",
+      "bodyA",
+      "personB",
+      "bodyB",
+      "angle",
+      "aspectName",
+      "orbDeg"
+    ],
+    "uncertaintyNote": "Without a birth time, the faster body drifts about a degree across a day while Saturn barely moves, which can nudge this aspect's orb.",
+    "sources": [
+      "Original wording written for natal. Draws on standard Western synastry practice; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "bond.syn.mars.soft.saturn",
+    "kind": "bond-syn",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "Mars trine or sextile Saturn",
+    "tension": "Big dull jobs may suit you as a pair. Western astrology links Mars at an easy angle to another person's Saturn with stamina and good timing. What you two start may get finished, and even paid for. You might look up one day and find that the job is all you talk about.",
+    "question": null,
+    "byContext": {
+      "romantic": "Where does the ease of this Mars–Saturn link support daily trust and shared plans?",
+      "friend": "What makes teaming up or talking feel smooth around this Mars–Saturn link?",
+      "family": "Which family tasks run more smoothly because of this Mars–Saturn link?",
+      "cofounder": "Which parts of the work benefit most from the easy flow of this Mars–Saturn link?"
+    },
+    "fact": "{personA}'s {bodyA} and {personB}'s {bodyB} sit {angle}° apart ({aspectName}, {orbDeg}° orb).",
+    "evidenceSlots": [
+      "personA",
+      "bodyA",
+      "personB",
+      "bodyB",
+      "angle",
+      "aspectName",
+      "orbDeg"
+    ],
+    "uncertaintyNote": "Without a birth time, the faster body drifts about a degree across a day while Saturn barely moves, which can nudge this aspect's orb.",
+    "sources": [
+      "Original wording written for natal. Draws on standard Western synastry practice; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "bond.syn.saturn.conjunction.saturn",
+    "kind": "bond-syn",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "Saturn conjunct Saturn",
+    "tension": "You may be close in age, or about twenty-nine years apart, since that is how long Saturn takes to come around. Western astrology expects the two of you to meet times of duty together. You may compare notes on bosses, backaches, and bills. Both being tired in the same year can be the hard part.",
+    "question": null,
+    "byContext": {
+      "romantic": "Where does this shared Saturn style align easily, and where do you need clear space?",
+      "friend": "Which shared habits feel natural here without crowding either person?",
+      "family": "How does this shared Saturn style shape regular family plans and talk?",
+      "cofounder": "How should you divide ownership so this shared Saturn style does not overlap?"
+    },
+    "fact": "{personA}'s {bodyA} and {personB}'s {bodyB} sit {angle}° apart ({aspectName}, {orbDeg}° orb).",
+    "evidenceSlots": [
+      "personA",
+      "bodyA",
+      "personB",
+      "bodyB",
+      "angle",
+      "aspectName",
+      "orbDeg"
+    ],
+    "uncertaintyNote": "Without a birth time, Saturn barely moves across a single day, so this aspect's orb remains virtually unchanged.",
+    "sources": [
+      "Original wording written for natal. Draws on standard Western synastry practice; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "bond.syn.saturn.hard.saturn",
+    "kind": "bond-syn",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "Saturn square or opposite Saturn",
+    "tension": "Roughly seven, fifteen, or twenty-two years often separate two people whose Saturns stand at a hard angle. Western astrology reads it as two rulebooks. You may have learned different things about money, work, and how late is late. Each of you can take the other's rule for a flaw in their character.",
+    "question": null,
+    "byContext": {
+      "romantic": "Which plain ground rules keep this shared Saturn style from repeating the same friction?",
+      "friend": "Where does the contrast in this shared Saturn style add useful range to your views?",
+      "family": "What helps keep differences in this shared Saturn style calm during family decisions?",
+      "cofounder": "How do you turn the contrast in this shared Saturn style into clearer product calls?"
+    },
+    "fact": "{personA}'s {bodyA} and {personB}'s {bodyB} sit {angle}° apart ({aspectName}, {orbDeg}° orb).",
+    "evidenceSlots": [
+      "personA",
+      "bodyA",
+      "personB",
+      "bodyB",
+      "angle",
+      "aspectName",
+      "orbDeg"
+    ],
+    "uncertaintyNote": "Without a birth time, Saturn barely moves across a single day, so this aspect's orb remains virtually unchanged.",
+    "sources": [
+      "Original wording written for natal. Draws on standard Western synastry practice; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "bond.syn.saturn.soft.saturn",
+    "kind": "bond-syn",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "Saturn trine or sextile Saturn",
+    "tension": "About five or ten years often lie between two people with this angle, and sometimes twenty or more. Western astrology reads Saturn trine or sextile Saturn as a shared sense of what is fair and what can wait. The two of you may agree on rules without discussing them. A pair this sensible can forget to be silly.",
+    "question": null,
+    "byContext": {
+      "romantic": "Where does the ease of this shared Saturn style support daily trust and shared plans?",
+      "friend": "What makes teaming up or talking feel smooth around this shared Saturn style?",
+      "family": "Which family tasks run more smoothly because of this shared Saturn style?",
+      "cofounder": "Which parts of the work benefit most from the easy flow of this shared Saturn style?"
+    },
+    "fact": "{personA}'s {bodyA} and {personB}'s {bodyB} sit {angle}° apart ({aspectName}, {orbDeg}° orb).",
+    "evidenceSlots": [
+      "personA",
+      "bodyA",
+      "personB",
+      "bodyB",
+      "angle",
+      "aspectName",
+      "orbDeg"
+    ],
+    "uncertaintyNote": "Without a birth time, Saturn barely moves across a single day, so this aspect's orb remains virtually unchanged.",
+    "sources": [
+      "Original wording written for natal. Draws on standard Western synastry practice; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  }
+]

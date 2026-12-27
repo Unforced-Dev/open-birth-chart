@@ -1,0 +1,661 @@
+[
+  {
+    "id": "transit.saturn.conjunction.sun",
+    "kind": "transit",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "Saturn conjunct natal Sun",
+    "tension": "About every 29 years Saturn passes over your birth Sun, and Western astrology reads it as a time of weight and responsibility. You may be handed more to carry, or notice how much you already had. Progress can feel slow and praise can be thin. Work done now often still counts years later.",
+    "question": null,
+    "fact": "{transitBody} is crossing your birth {natalPoint} ({orbDeg}° from exact, {direction}).",
+    "evidenceSlots": [
+      "transitBody",
+      "natalPoint",
+      "orbDeg",
+      "direction",
+      "startDate",
+      "endDate",
+      "peakDates"
+    ],
+    "uncertaintyNote": "Without a birth time, your birth Sun can sit up to half a degree either way, which can move these dates by a week or two, since Saturn moves slowly.",
+    "sources": [
+      "Original wording written for natal. Draws on standard Western astrological transit practice; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "transit.saturn.soft.sun",
+    "kind": "transit",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "Saturn trine or sextile natal Sun",
+    "tension": "Getting up, doing the work, and stopping on time may all come a little easier. Western astrology reads Saturn in an easy angle to your Sun as a steady stretch. You may feel that nothing much is happening. That can be the very reason things get finished.",
+    "question": null,
+    "fact": "{transitBody} is {angle}° from your birth {natalPoint} ({orbDeg}° from exact, {direction}).",
+    "evidenceSlots": [
+      "transitBody",
+      "angle",
+      "natalPoint",
+      "orbDeg",
+      "direction",
+      "startDate",
+      "endDate",
+      "peakDates"
+    ],
+    "uncertaintyNote": "Without a birth time, your birth Sun can sit up to half a degree either way, which can move these dates by a week or two, since Saturn moves slowly.",
+    "sources": [
+      "Original wording written for natal. Draws on standard Western astrological transit practice; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "transit.saturn.conjunction.moon",
+    "kind": "transit",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "Saturn conjunct natal Moon",
+    "tension": "Home can feel quieter with Saturn on your Moon. In Western astrology this is a sober time for feelings, when you may notice what you need and who turns up. You might keep more to yourself than usual. Small habits, like a proper dinner or a regular phone call, often do more than they seem to.",
+    "question": null,
+    "fact": "{transitBody} is crossing your birth {natalPoint} ({orbDeg}° from exact, {direction}).",
+    "evidenceSlots": [
+      "transitBody",
+      "natalPoint",
+      "orbDeg",
+      "direction",
+      "startDate",
+      "endDate",
+      "peakDates"
+    ],
+    "uncertaintyNote": "Your birth Moon moves about half a degree an hour, so this chapter needs a birth time. With an approximate time, it shows only when its dates hold to within two weeks.",
+    "sources": [
+      "Original wording written for natal. Draws on standard Western astrological transit practice; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "transit.saturn.hard.moon",
+    "kind": "transit",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "Saturn square or opposite natal Moon",
+    "tension": "You may feel you have to hold it together for everyone. Western astrology describes Saturn square or opposite your Moon as a pull between duty and feeling. A low mood can make a normal week look long. Telling one person how you are doing may be harder than it sounds, and it often helps.",
+    "question": null,
+    "fact": "{transitBody} is {angle}° from your birth {natalPoint} ({orbDeg}° from exact, {direction}).",
+    "evidenceSlots": [
+      "transitBody",
+      "angle",
+      "natalPoint",
+      "orbDeg",
+      "direction",
+      "startDate",
+      "endDate",
+      "peakDates"
+    ],
+    "uncertaintyNote": "Your birth Moon moves about half a degree an hour, so this chapter needs a birth time. With an approximate time, it shows only when its dates hold to within two weeks.",
+    "sources": [
+      "Original wording written for natal. Draws on standard Western astrological transit practice; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "transit.saturn.soft.moon",
+    "kind": "transit",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "Saturn trine or sextile natal Moon",
+    "tension": "Calm at home is what Western astrology links with this easy angle from Saturn to your Moon. You may finally sort the closet, sign the lease, or settle into a bedtime. An older relative or an old friend can be good company. From outside it may look dull, and to you it can feel like a rest.",
+    "question": null,
+    "fact": "{transitBody} is {angle}° from your birth {natalPoint} ({orbDeg}° from exact, {direction}).",
+    "evidenceSlots": [
+      "transitBody",
+      "angle",
+      "natalPoint",
+      "orbDeg",
+      "direction",
+      "startDate",
+      "endDate",
+      "peakDates"
+    ],
+    "uncertaintyNote": "Your birth Moon moves about half a degree an hour, so this chapter needs a birth time. With an approximate time, it shows only when its dates hold to within two weeks.",
+    "sources": [
+      "Original wording written for natal. Draws on standard Western astrological transit practice; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "transit.saturn.conjunction.mercury",
+    "kind": "transit",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "Saturn conjunct natal Mercury",
+    "tension": "Words can come out slower and land heavier. Saturn meeting your Mercury is, in Western astrology, a time for serious thinking, contracts, and long study. You may read a message four times before you send it. Doubt can keep you quiet in meetings, though work you check twice often holds up.",
+    "question": null,
+    "fact": "{transitBody} is crossing your birth {natalPoint} ({orbDeg}° from exact, {direction}).",
+    "evidenceSlots": [
+      "transitBody",
+      "natalPoint",
+      "orbDeg",
+      "direction",
+      "startDate",
+      "endDate",
+      "peakDates"
+    ],
+    "uncertaintyNote": "Without a birth time, your birth Mercury can sit up to about a degree either way, which can move these dates by a few weeks.",
+    "sources": [
+      "Original wording written for natal. Draws on standard Western astrological transit practice; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "transit.saturn.hard.mercury",
+    "kind": "transit",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "Saturn square or opposite natal Mercury",
+    "tension": "An email you keep putting off can stay on your mind all day. Western astrology links Saturn square or opposite your Mercury with friction around words, paperwork, and decisions. You may hear a no, or be asked for your reasons. A slow, careful answer can be tiring to write and still save a second round.",
+    "question": null,
+    "fact": "{transitBody} is {angle}° from your birth {natalPoint} ({orbDeg}° from exact, {direction}).",
+    "evidenceSlots": [
+      "transitBody",
+      "angle",
+      "natalPoint",
+      "orbDeg",
+      "direction",
+      "startDate",
+      "endDate",
+      "peakDates"
+    ],
+    "uncertaintyNote": "Without a birth time, your birth Mercury can sit up to about a degree either way, which can move these dates by a few weeks.",
+    "sources": [
+      "Original wording written for natal. Draws on standard Western astrological transit practice; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "transit.saturn.soft.mercury",
+    "kind": "transit",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "Saturn trine or sextile natal Mercury",
+    "tension": "Long reading and dull forms may go down more easily. You might explain a hard thing in a few plain words, and Western astrology counts this easy angle from Saturn to your Mercury as good for study and planning. Jokes and daydreams can get less room.",
+    "question": null,
+    "fact": "{transitBody} is {angle}° from your birth {natalPoint} ({orbDeg}° from exact, {direction}).",
+    "evidenceSlots": [
+      "transitBody",
+      "angle",
+      "natalPoint",
+      "orbDeg",
+      "direction",
+      "startDate",
+      "endDate",
+      "peakDates"
+    ],
+    "uncertaintyNote": "Without a birth time, your birth Mercury can sit up to about a degree either way, which can move these dates by a few weeks.",
+    "sources": [
+      "Original wording written for natal. Draws on standard Western astrological transit practice; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "transit.saturn.conjunction.venus",
+    "kind": "transit",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "Saturn conjunct natal Venus",
+    "tension": "Western astrology reads Saturn on your Venus as a time when love and money get a plain look. You may ask which friendships go both ways. An evening alone can feel lonelier than it used to, or more like a rest. The people and things you still choose often tell you what you value.",
+    "question": null,
+    "fact": "{transitBody} is crossing your birth {natalPoint} ({orbDeg}° from exact, {direction}).",
+    "evidenceSlots": [
+      "transitBody",
+      "natalPoint",
+      "orbDeg",
+      "direction",
+      "startDate",
+      "endDate",
+      "peakDates"
+    ],
+    "uncertaintyNote": "Without a birth time, your birth Venus can sit up to half a degree or so either way, which can move these dates by two or three weeks.",
+    "sources": [
+      "Original wording written for natal. Draws on standard Western astrological transit practice; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "transit.saturn.hard.venus",
+    "kind": "transit",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "Saturn square or opposite natal Venus",
+    "tension": "Affection may be harder to come by for a while, or harder to show. In Western astrology, Saturn square or opposite your Venus is read as a strain between wanting and owing. You may find yourself counting costs, in money or in effort. Even a small favor can start to feel like something to keep track of.",
+    "question": null,
+    "fact": "{transitBody} is {angle}° from your birth {natalPoint} ({orbDeg}° from exact, {direction}).",
+    "evidenceSlots": [
+      "transitBody",
+      "angle",
+      "natalPoint",
+      "orbDeg",
+      "direction",
+      "startDate",
+      "endDate",
+      "peakDates"
+    ],
+    "uncertaintyNote": "Without a birth time, your birth Venus can sit up to half a degree or so either way, which can move these dates by two or three weeks.",
+    "sources": [
+      "Original wording written for natal. Draws on standard Western astrological transit practice; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "transit.saturn.soft.venus",
+    "kind": "transit",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "Saturn trine or sextile natal Venus",
+    "tension": "Old friends can do you good under this easy angle. Western astrology connects Saturn and your Venus here with loyalty and ties that last. You may care less about impressing people. A quiet dinner with someone who knows you can beat a big night out, though newer friends might wonder where you went.",
+    "question": null,
+    "fact": "{transitBody} is {angle}° from your birth {natalPoint} ({orbDeg}° from exact, {direction}).",
+    "evidenceSlots": [
+      "transitBody",
+      "angle",
+      "natalPoint",
+      "orbDeg",
+      "direction",
+      "startDate",
+      "endDate",
+      "peakDates"
+    ],
+    "uncertaintyNote": "Without a birth time, your birth Venus can sit up to half a degree or so either way, which can move these dates by two or three weeks.",
+    "sources": [
+      "Original wording written for natal. Draws on standard Western astrological transit practice; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "transit.saturn.conjunction.mars",
+    "kind": "transit",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "Saturn conjunct natal Mars",
+    "tension": "This can feel like driving with the parking brake on. You may want to move and be told to wait, and Western astrology reads Saturn on your Mars as effort that meets resistance. That is often frustrating, and it can teach you to pace yourself on a job that takes months.",
+    "question": null,
+    "fact": "{transitBody} is crossing your birth {natalPoint} ({orbDeg}° from exact, {direction}).",
+    "evidenceSlots": [
+      "transitBody",
+      "natalPoint",
+      "orbDeg",
+      "direction",
+      "startDate",
+      "endDate",
+      "peakDates"
+    ],
+    "uncertaintyNote": "Without a birth time, your birth Mars can sit a little under half a degree either way, which can move these dates by a week or two.",
+    "sources": [
+      "Original wording written for natal. Draws on standard Western astrological transit practice; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "transit.saturn.hard.mars",
+    "kind": "transit",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "Saturn square or opposite natal Mars",
+    "tension": "A firm no may meet your best push. Western astrology treats Saturn square or opposite your Mars as a clash between wanting to act and having to wait. Anger can go cold and come out later at the wrong person. You may get further in short, regular efforts than in one big shove.",
+    "question": null,
+    "fact": "{transitBody} is {angle}° from your birth {natalPoint} ({orbDeg}° from exact, {direction}).",
+    "evidenceSlots": [
+      "transitBody",
+      "angle",
+      "natalPoint",
+      "orbDeg",
+      "direction",
+      "startDate",
+      "endDate",
+      "peakDates"
+    ],
+    "uncertaintyNote": "Without a birth time, your birth Mars can sit a little under half a degree either way, which can move these dates by a week or two.",
+    "sources": [
+      "Original wording written for natal. Draws on standard Western astrological transit practice; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "transit.saturn.soft.mars",
+    "kind": "transit",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "Saturn trine or sextile natal Mars",
+    "tension": "Hard jobs may start to look doable. In Western astrology, Saturn trine or sextile your Mars stands for strength you can measure out. You might train, build, or clear a backlog a bit at a time. The pace can look slow to other people until they see how much is done.",
+    "question": null,
+    "fact": "{transitBody} is {angle}° from your birth {natalPoint} ({orbDeg}° from exact, {direction}).",
+    "evidenceSlots": [
+      "transitBody",
+      "angle",
+      "natalPoint",
+      "orbDeg",
+      "direction",
+      "startDate",
+      "endDate",
+      "peakDates"
+    ],
+    "uncertaintyNote": "Without a birth time, your birth Mars can sit a little under half a degree either way, which can move these dates by a week or two.",
+    "sources": [
+      "Original wording written for natal. Draws on standard Western astrological transit practice; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "transit.saturn.conjunction.jupiter",
+    "kind": "transit",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "Saturn conjunct natal Jupiter",
+    "tension": "Big plans tend to get a budget with Saturn on your Jupiter. Western astrology describes it as hope measured against time and means. You may drop one dream and get more serious about another. Your faith in things, or in people, can feel thinner while you do the math.",
+    "question": null,
+    "fact": "{transitBody} is crossing your birth {natalPoint} ({orbDeg}° from exact, {direction}).",
+    "evidenceSlots": [
+      "transitBody",
+      "natalPoint",
+      "orbDeg",
+      "direction",
+      "startDate",
+      "endDate",
+      "peakDates"
+    ],
+    "uncertaintyNote": "Birth time barely moves your birth Jupiter, up to about an eighth of a degree, but Saturn is slow enough that this can still move the dates by a few days.",
+    "sources": [
+      "Original wording written for natal. Draws on standard Western astrological transit practice; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "transit.saturn.hard.jupiter",
+    "kind": "transit",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "Saturn square or opposite natal Jupiter",
+    "tension": "You may have said yes to too much. Western astrology reads Saturn square or opposite your Jupiter as growth against limits. A trip, a course, or a promise can turn out to need more time than you gave it. Cutting back may feel like giving up, though often it is only a smaller plan.",
+    "question": null,
+    "fact": "{transitBody} is {angle}° from your birth {natalPoint} ({orbDeg}° from exact, {direction}).",
+    "evidenceSlots": [
+      "transitBody",
+      "angle",
+      "natalPoint",
+      "orbDeg",
+      "direction",
+      "startDate",
+      "endDate",
+      "peakDates"
+    ],
+    "uncertaintyNote": "Birth time barely moves your birth Jupiter, up to about an eighth of a degree, but Saturn is slow enough that this can still move the dates by a few days.",
+    "sources": [
+      "Original wording written for natal. Draws on standard Western astrological transit practice; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "transit.saturn.soft.jupiter",
+    "kind": "transit",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "Saturn trine or sextile natal Jupiter",
+    "tension": "Growth at a sensible pace is how Western astrology reads this easy angle from Saturn to your Jupiter. You may have enough hope to begin something and enough patience to plan it. A teacher or someone with more experience can be useful. With no rush, the start date can slide.",
+    "question": null,
+    "fact": "{transitBody} is {angle}° from your birth {natalPoint} ({orbDeg}° from exact, {direction}).",
+    "evidenceSlots": [
+      "transitBody",
+      "angle",
+      "natalPoint",
+      "orbDeg",
+      "direction",
+      "startDate",
+      "endDate",
+      "peakDates"
+    ],
+    "uncertaintyNote": "Birth time barely moves your birth Jupiter, up to about an eighth of a degree, but Saturn is slow enough that this can still move the dates by a few days.",
+    "sources": [
+      "Original wording written for natal. Draws on standard Western astrological transit practice; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "transit.saturn.conjunction.ascendant",
+    "kind": "transit",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "Saturn conjunct natal Ascendant",
+    "tension": "People may start to treat you as the responsible one. The Ascendant is how you meet the world, and Western astrology reads Saturn there as a more serious face. You may speak, dress, or spend your time with less fuss. It can feel lonely at first, and also more like yourself.",
+    "question": null,
+    "fact": "{transitBody} is crossing your birth {natalPoint} ({orbDeg}° from exact, {direction}).",
+    "evidenceSlots": [
+      "transitBody",
+      "natalPoint",
+      "orbDeg",
+      "direction",
+      "startDate",
+      "endDate",
+      "peakDates"
+    ],
+    "uncertaintyNote": "Your rising degree moves about a degree every four minutes, so this chapter needs a birth time. With an approximate time, it shows only if the rising sign narrows to one or two and the dates stay within two weeks.",
+    "sources": [
+      "Original wording written for natal. Draws on standard Western astrological transit practice; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "transit.saturn.hard.ascendant",
+    "kind": "transit",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "Saturn square or opposite natal Ascendant",
+    "tension": "How you want to live and what others expect can rub against each other. That is the Western astrology reading of Saturn square or opposite your Ascendant. A partner, a boss, or a parent may want an answer. You might need longer to give one than they would like.",
+    "question": null,
+    "fact": "{transitBody} is {angle}° from your birth {natalPoint} ({orbDeg}° from exact, {direction}).",
+    "evidenceSlots": [
+      "transitBody",
+      "angle",
+      "natalPoint",
+      "orbDeg",
+      "direction",
+      "startDate",
+      "endDate",
+      "peakDates"
+    ],
+    "uncertaintyNote": "Your rising degree moves about a degree every four minutes, so this chapter needs a birth time. With an approximate time, it shows only if the rising sign narrows to one or two and the dates stay within two weeks.",
+    "sources": [
+      "Original wording written for natal. Draws on standard Western astrological transit practice; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "transit.saturn.soft.ascendant",
+    "kind": "transit",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "Saturn trine or sextile natal Ascendant",
+    "tension": "You might be the one people count on. Western astrology ties this easy angle from Saturn to your Ascendant with a settled manner and routines that stick. It can be pleasant to know what your week looks like. Being the reliable one may also bring you a few extra jobs.",
+    "question": null,
+    "fact": "{transitBody} is {angle}° from your birth {natalPoint} ({orbDeg}° from exact, {direction}).",
+    "evidenceSlots": [
+      "transitBody",
+      "angle",
+      "natalPoint",
+      "orbDeg",
+      "direction",
+      "startDate",
+      "endDate",
+      "peakDates"
+    ],
+    "uncertaintyNote": "Your rising degree moves about a degree every four minutes, so this chapter needs a birth time. With an approximate time, it shows only if the rising sign narrows to one or two and the dates stay within two weeks.",
+    "sources": [
+      "Original wording written for natal. Draws on standard Western astrological transit practice; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "transit.saturn.conjunction.midheaven",
+    "kind": "transit",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "Saturn conjunct natal Midheaven",
+    "tension": "The Midheaven is the top of your chart, the part Western astrology ties to work and reputation. With Saturn there, responsibility tends to be at its height. You may get the title, the workload, or both. More people can see what you do, which may be welcome one day and tiring the next.",
+    "question": null,
+    "fact": "{transitBody} is crossing your birth {natalPoint} ({orbDeg}° from exact, {direction}).",
+    "evidenceSlots": [
+      "transitBody",
+      "natalPoint",
+      "orbDeg",
+      "direction",
+      "startDate",
+      "endDate",
+      "peakDates"
+    ],
+    "uncertaintyNote": "Your Midheaven moves about a degree every four minutes, so this chapter needs a birth time. With an approximate time, it shows only if its sign narrows to one or two and the dates stay within two weeks.",
+    "sources": [
+      "Original wording written for natal. Draws on standard Western astrological transit practice; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "transit.saturn.hard.midheaven",
+    "kind": "transit",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "Saturn square or opposite natal Midheaven",
+    "tension": "Work may want one thing and home another. In Western astrology, Saturn square or opposite your Midheaven puts some strain on your public role. You may wonder if the job still fits, or feel judged by someone above you. Answers can come slowly here, and a slow answer can still be a good one.",
+    "question": null,
+    "fact": "{transitBody} is {angle}° from your birth {natalPoint} ({orbDeg}° from exact, {direction}).",
+    "evidenceSlots": [
+      "transitBody",
+      "angle",
+      "natalPoint",
+      "orbDeg",
+      "direction",
+      "startDate",
+      "endDate",
+      "peakDates"
+    ],
+    "uncertaintyNote": "Your Midheaven moves about a degree every four minutes, so this chapter needs a birth time. With an approximate time, it shows only if its sign narrows to one or two and the dates stay within two weeks.",
+    "sources": [
+      "Original wording written for natal. Draws on standard Western astrological transit practice; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "transit.saturn.soft.midheaven",
+    "kind": "transit",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "Saturn trine or sextile natal Midheaven",
+    "tension": "Steady work can get noticed without much noise from you. Western astrology links Saturn trine or sextile your Midheaven with skill, trust, and slow progress in a job. Someone senior may rely on you more. The days can look much alike, and you may want a change of pace before the work is done.",
+    "question": null,
+    "fact": "{transitBody} is {angle}° from your birth {natalPoint} ({orbDeg}° from exact, {direction}).",
+    "evidenceSlots": [
+      "transitBody",
+      "angle",
+      "natalPoint",
+      "orbDeg",
+      "direction",
+      "startDate",
+      "endDate",
+      "peakDates"
+    ],
+    "uncertaintyNote": "Your Midheaven moves about a degree every four minutes, so this chapter needs a birth time. With an approximate time, it shows only if its sign narrows to one or two and the dates stay within two weeks.",
+    "sources": [
+      "Original wording written for natal. Draws on standard Western astrological transit practice; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  }
+]

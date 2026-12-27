@@ -1,0 +1,776 @@
+[
+  {
+    "id": "transit.pluto.conjunction.sun",
+    "kind": "transit",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "Pluto conjunct natal Sun",
+    "tension": "Pluto takes about 248 years to go around the zodiac, so most people never have it cross their Sun. Western astrology reads this as a gradual shift in what you want from life. You may lose interest in a role you played well. It can be uncomfortable for a time, and you may know yourself better for it.",
+    "question": null,
+    "fact": "{transitBody} is crossing your birth {natalPoint} ({orbDeg}° from exact, {direction}).",
+    "evidenceSlots": [
+      "transitBody",
+      "natalPoint",
+      "orbDeg",
+      "direction",
+      "startDate",
+      "endDate",
+      "peakDates"
+    ],
+    "uncertaintyNote": "Without a birth time, your birth Sun can sit up to half a degree either way, which can move these dates by several months, since Pluto moves slowly.",
+    "sources": [
+      "Original wording written for natal. Draws on standard Western astrological transit practice; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "transit.pluto.hard.sun",
+    "kind": "transit",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "Pluto square or opposite natal Sun",
+    "tension": "Who gets to decide can become a live question. In Western astrology, Pluto square or opposite your Sun is a long tug over power and pride. You may run into someone who wants to run things, or notice how much you want to. Dropping one fight can leave you more energy for the rest.",
+    "question": null,
+    "fact": "{transitBody} is {angle}° from your birth {natalPoint} ({orbDeg}° from exact, {direction}).",
+    "evidenceSlots": [
+      "transitBody",
+      "angle",
+      "natalPoint",
+      "orbDeg",
+      "direction",
+      "startDate",
+      "endDate",
+      "peakDates"
+    ],
+    "uncertaintyNote": "Without a birth time, your birth Sun can sit up to half a degree either way, which can move these dates by several months, since Pluto moves slowly.",
+    "sources": [
+      "Original wording written for natal. Draws on standard Western astrological transit practice; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "transit.pluto.soft.sun",
+    "kind": "transit",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "Pluto trine or sextile natal Sun",
+    "tension": "You may have a clearer sense of what matters and what can go. Western astrology connects Pluto trine or sextile your Sun with quiet strength. It can suit you to clear out a garage, a habit, or a project that stalled. This kind of change is often private, so others may be late to notice.",
+    "question": null,
+    "fact": "{transitBody} is {angle}° from your birth {natalPoint} ({orbDeg}° from exact, {direction}).",
+    "evidenceSlots": [
+      "transitBody",
+      "angle",
+      "natalPoint",
+      "orbDeg",
+      "direction",
+      "startDate",
+      "endDate",
+      "peakDates"
+    ],
+    "uncertaintyNote": "Without a birth time, your birth Sun can sit up to half a degree either way, which can move these dates by several months, since Pluto moves slowly.",
+    "sources": [
+      "Original wording written for natal. Draws on standard Western astrological transit practice; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "transit.pluto.conjunction.moon",
+    "kind": "transit",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "Pluto conjunct natal Moon",
+    "tension": "Something from childhood may come back to mind. Western astrology reads Pluto on your Moon as a slow, deep change in feelings, home, and family ties. You may want fewer people around you and more honesty from them. Some days can be heavy, and a good friend may help more than advice does.",
+    "question": null,
+    "fact": "{transitBody} is crossing your birth {natalPoint} ({orbDeg}° from exact, {direction}).",
+    "evidenceSlots": [
+      "transitBody",
+      "natalPoint",
+      "orbDeg",
+      "direction",
+      "startDate",
+      "endDate",
+      "peakDates"
+    ],
+    "uncertaintyNote": "Your birth Moon moves about half a degree an hour, so this chapter needs a birth time. With an approximate time, it shows only when its dates hold to within two weeks.",
+    "sources": [
+      "Original wording written for natal. Draws on standard Western astrological transit practice; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "transit.pluto.hard.moon",
+    "kind": "transit",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "Pluto square or opposite natal Moon",
+    "tension": "A small remark can land on an old bruise. Western astrology describes Pluto square or opposite your Moon as strong feeling about home, family, and who needs whom. You may hold on tight, or go silent. The feeling is often older than the argument, and seeing that can take some heat out of it.",
+    "question": null,
+    "fact": "{transitBody} is {angle}° from your birth {natalPoint} ({orbDeg}° from exact, {direction}).",
+    "evidenceSlots": [
+      "transitBody",
+      "angle",
+      "natalPoint",
+      "orbDeg",
+      "direction",
+      "startDate",
+      "endDate",
+      "peakDates"
+    ],
+    "uncertaintyNote": "Your birth Moon moves about half a degree an hour, so this chapter needs a birth time. With an approximate time, it shows only when its dates hold to within two weeks.",
+    "sources": [
+      "Original wording written for natal. Draws on standard Western astrological transit practice; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "transit.pluto.soft.moon",
+    "kind": "transit",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "Pluto trine or sextile natal Moon",
+    "tension": "You may be ready to talk about something you used to avoid. In Western astrology, this easy angle from Pluto to your Moon goes with deep feeling that stays steady. A family story can make more sense than it did. Small talk may seem a bit thin for a while.",
+    "question": null,
+    "fact": "{transitBody} is {angle}° from your birth {natalPoint} ({orbDeg}° from exact, {direction}).",
+    "evidenceSlots": [
+      "transitBody",
+      "angle",
+      "natalPoint",
+      "orbDeg",
+      "direction",
+      "startDate",
+      "endDate",
+      "peakDates"
+    ],
+    "uncertaintyNote": "Your birth Moon moves about half a degree an hour, so this chapter needs a birth time. With an approximate time, it shows only when its dates hold to within two weeks.",
+    "sources": [
+      "Original wording written for natal. Draws on standard Western astrological transit practice; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "transit.pluto.conjunction.mercury",
+    "kind": "transit",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "Pluto conjunct natal Mercury",
+    "tension": "One question may hold your attention for weeks. Western astrology reads Pluto meeting your Mercury as a mind that digs. You may read everything on a subject, or ask the thing nobody else has asked. It can be hard to stop at bedtime, and hard to let a small point go.",
+    "question": null,
+    "fact": "{transitBody} is crossing your birth {natalPoint} ({orbDeg}° from exact, {direction}).",
+    "evidenceSlots": [
+      "transitBody",
+      "natalPoint",
+      "orbDeg",
+      "direction",
+      "startDate",
+      "endDate",
+      "peakDates"
+    ],
+    "uncertaintyNote": "Without a birth time, your birth Mercury can sit up to about a degree either way, which can move these dates by most of a year.",
+    "sources": [
+      "Original wording written for natal. Draws on standard Western astrological transit practice; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "transit.pluto.hard.mercury",
+    "kind": "transit",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "Pluto square or opposite natal Mercury",
+    "tension": "Being right can start to matter a lot. Western astrology links Pluto square or opposite your Mercury with sharp words and fixed ideas. You may go over one conversation again and again. It can be tiring for you, and for whoever thought it was over.",
+    "question": null,
+    "fact": "{transitBody} is {angle}° from your birth {natalPoint} ({orbDeg}° from exact, {direction}).",
+    "evidenceSlots": [
+      "transitBody",
+      "angle",
+      "natalPoint",
+      "orbDeg",
+      "direction",
+      "startDate",
+      "endDate",
+      "peakDates"
+    ],
+    "uncertaintyNote": "Without a birth time, your birth Mercury can sit up to about a degree either way, which can move these dates by most of a year.",
+    "sources": [
+      "Original wording written for natal. Draws on standard Western astrological transit practice; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "transit.pluto.soft.mercury",
+    "kind": "transit",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "Pluto trine or sextile natal Mercury",
+    "tension": "Research may suit you, and so may straight talk. Western astrology ties Pluto trine or sextile your Mercury to focus and a wish to understand. You might say a hard thing calmly and be heard. A subject that holds you can make everything else seem like an interruption.",
+    "question": null,
+    "fact": "{transitBody} is {angle}° from your birth {natalPoint} ({orbDeg}° from exact, {direction}).",
+    "evidenceSlots": [
+      "transitBody",
+      "angle",
+      "natalPoint",
+      "orbDeg",
+      "direction",
+      "startDate",
+      "endDate",
+      "peakDates"
+    ],
+    "uncertaintyNote": "Without a birth time, your birth Mercury can sit up to about a degree either way, which can move these dates by most of a year.",
+    "sources": [
+      "Original wording written for natal. Draws on standard Western astrological transit practice; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "transit.pluto.conjunction.venus",
+    "kind": "transit",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "Pluto conjunct natal Venus",
+    "tension": "Love may matter more, and so may honesty about it. In Western astrology, Pluto on your Venus is a slow change in who and what you value. You may feel strongly drawn to someone, or see an old tie more clearly. Jealousy can visit, and it often points to something you have not said.",
+    "question": null,
+    "fact": "{transitBody} is crossing your birth {natalPoint} ({orbDeg}° from exact, {direction}).",
+    "evidenceSlots": [
+      "transitBody",
+      "natalPoint",
+      "orbDeg",
+      "direction",
+      "startDate",
+      "endDate",
+      "peakDates"
+    ],
+    "uncertaintyNote": "Without a birth time, your birth Venus can sit up to half a degree or so either way, which can move these dates by several months.",
+    "sources": [
+      "Original wording written for natal. Draws on standard Western astrological transit practice; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "transit.pluto.hard.venus",
+    "kind": "transit",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "Pluto square or opposite natal Venus",
+    "tension": "Wanting someone, or something, can fill a whole day. Western astrology reads Pluto square or opposite your Venus as strong feeling around love, money, and control. You may test a person without telling them there is a test. The other person may only notice that something feels tense.",
+    "question": null,
+    "fact": "{transitBody} is {angle}° from your birth {natalPoint} ({orbDeg}° from exact, {direction}).",
+    "evidenceSlots": [
+      "transitBody",
+      "angle",
+      "natalPoint",
+      "orbDeg",
+      "direction",
+      "startDate",
+      "endDate",
+      "peakDates"
+    ],
+    "uncertaintyNote": "Without a birth time, your birth Venus can sit up to half a degree or so either way, which can move these dates by several months.",
+    "sources": [
+      "Original wording written for natal. Draws on standard Western astrological transit practice; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "transit.pluto.soft.venus",
+    "kind": "transit",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "Pluto trine or sextile natal Venus",
+    "tension": "A few close ties may mean more to you than a full address book. Pluto in an easy angle to your Venus stands for loyalty and deep affection in Western astrology. You may get closer to someone by telling them one true thing. Lighter friendships can get less of your time.",
+    "question": null,
+    "fact": "{transitBody} is {angle}° from your birth {natalPoint} ({orbDeg}° from exact, {direction}).",
+    "evidenceSlots": [
+      "transitBody",
+      "angle",
+      "natalPoint",
+      "orbDeg",
+      "direction",
+      "startDate",
+      "endDate",
+      "peakDates"
+    ],
+    "uncertaintyNote": "Without a birth time, your birth Venus can sit up to half a degree or so either way, which can move these dates by several months.",
+    "sources": [
+      "Original wording written for natal. Draws on standard Western astrological transit practice; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "transit.pluto.conjunction.mars",
+    "kind": "transit",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "Pluto conjunct natal Mars",
+    "tension": "Stubborn is one word for it, and determined is another. Western astrology reads Pluto on your Mars as drive that gathers around one goal. You may work at it with a force that surprises you. Rest, and other people's pace, can be easy to forget.",
+    "question": null,
+    "fact": "{transitBody} is crossing your birth {natalPoint} ({orbDeg}° from exact, {direction}).",
+    "evidenceSlots": [
+      "transitBody",
+      "natalPoint",
+      "orbDeg",
+      "direction",
+      "startDate",
+      "endDate",
+      "peakDates"
+    ],
+    "uncertaintyNote": "Without a birth time, your birth Mars can sit a little under half a degree either way, which can move these dates by a few months.",
+    "sources": [
+      "Original wording written for natal. Draws on standard Western astrological transit practice; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "transit.pluto.hard.mars",
+    "kind": "transit",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "Pluto square or opposite natal Mars",
+    "tension": "You may hate to back down, even over a parking space. In Western astrology, Pluto square or opposite your Mars is a strong push that meets a strong push back. Some battles can look bigger than they are. A hard walk or an hour in the garden may help you see what you wanted.",
+    "question": null,
+    "fact": "{transitBody} is {angle}° from your birth {natalPoint} ({orbDeg}° from exact, {direction}).",
+    "evidenceSlots": [
+      "transitBody",
+      "angle",
+      "natalPoint",
+      "orbDeg",
+      "direction",
+      "startDate",
+      "endDate",
+      "peakDates"
+    ],
+    "uncertaintyNote": "Without a birth time, your birth Mars can sit a little under half a degree either way, which can move these dates by a few months.",
+    "sources": [
+      "Original wording written for natal. Draws on standard Western astrological transit practice; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "transit.pluto.soft.mars",
+    "kind": "transit",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "Pluto trine or sextile natal Mars",
+    "tension": "Staying power may come more easily than usual. Western astrology describes Pluto trine or sextile your Mars as steady force. A heavy job or a long campaign can suit you. If the strain doesn't show, other people may hand you their share too.",
+    "question": null,
+    "fact": "{transitBody} is {angle}° from your birth {natalPoint} ({orbDeg}° from exact, {direction}).",
+    "evidenceSlots": [
+      "transitBody",
+      "angle",
+      "natalPoint",
+      "orbDeg",
+      "direction",
+      "startDate",
+      "endDate",
+      "peakDates"
+    ],
+    "uncertaintyNote": "Without a birth time, your birth Mars can sit a little under half a degree either way, which can move these dates by a few months.",
+    "sources": [
+      "Original wording written for natal. Draws on standard Western astrological transit practice; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "transit.pluto.conjunction.jupiter",
+    "kind": "transit",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "Pluto conjunct natal Jupiter",
+    "tension": "A belief you have held for years may grow stronger, or you may let it go. Western astrology reads Pluto on your Jupiter as a slow change in faith, learning, and ambition. You may want a great deal and work hard for it. Small pleasures can get lost behind a big aim.",
+    "question": null,
+    "fact": "{transitBody} is crossing your birth {natalPoint} ({orbDeg}° from exact, {direction}).",
+    "evidenceSlots": [
+      "transitBody",
+      "natalPoint",
+      "orbDeg",
+      "direction",
+      "startDate",
+      "endDate",
+      "peakDates"
+    ],
+    "uncertaintyNote": "Birth time barely moves your birth Jupiter, up to about an eighth of a degree, but Pluto is slow enough that this can still move the dates by about a month.",
+    "sources": [
+      "Original wording written for natal. Draws on standard Western astrological transit practice; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "transit.pluto.hard.jupiter",
+    "kind": "transit",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "Pluto square or opposite natal Jupiter",
+    "tension": "How much is enough can become a real question. In Western astrology, Pluto square or opposite your Jupiter puts some strain on ambition and belief. You may push for more, or clash with someone who is very sure of their views. Winning the argument can cost you more than it was worth.",
+    "question": null,
+    "fact": "{transitBody} is {angle}° from your birth {natalPoint} ({orbDeg}° from exact, {direction}).",
+    "evidenceSlots": [
+      "transitBody",
+      "angle",
+      "natalPoint",
+      "orbDeg",
+      "direction",
+      "startDate",
+      "endDate",
+      "peakDates"
+    ],
+    "uncertaintyNote": "Birth time barely moves your birth Jupiter, up to about an eighth of a degree, but Pluto is slow enough that this can still move the dates by about a month.",
+    "sources": [
+      "Original wording written for natal. Draws on standard Western astrological transit practice; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "transit.pluto.soft.jupiter",
+    "kind": "transit",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "Pluto trine or sextile natal Jupiter",
+    "tension": "Slow growth with deep roots is the Western astrology picture of this easy angle from Pluto to your Jupiter. You may study one thing properly, or put real effort behind something you believe in. Others may come to you for help with it. It can be tempting to think your way would suit everyone.",
+    "question": null,
+    "fact": "{transitBody} is {angle}° from your birth {natalPoint} ({orbDeg}° from exact, {direction}).",
+    "evidenceSlots": [
+      "transitBody",
+      "angle",
+      "natalPoint",
+      "orbDeg",
+      "direction",
+      "startDate",
+      "endDate",
+      "peakDates"
+    ],
+    "uncertaintyNote": "Birth time barely moves your birth Jupiter, up to about an eighth of a degree, but Pluto is slow enough that this can still move the dates by about a month.",
+    "sources": [
+      "Original wording written for natal. Draws on standard Western astrological transit practice; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "transit.pluto.conjunction.saturn",
+    "kind": "transit",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "Pluto conjunct natal Saturn",
+    "tension": "Some duties may have run their course. Western astrology reads Pluto crossing your Saturn as a long, slow rebuild of work and responsibility. You might take apart a routine you have leaned on and keep only the parts that still work. It can be tiring, and it often goes one piece at a time.",
+    "question": null,
+    "fact": "{transitBody} is crossing your birth {natalPoint} ({orbDeg}° from exact, {direction}).",
+    "evidenceSlots": [
+      "transitBody",
+      "natalPoint",
+      "orbDeg",
+      "direction",
+      "startDate",
+      "endDate",
+      "peakDates"
+    ],
+    "uncertaintyNote": "Birth time barely moves your birth Saturn, well under a tenth of a degree, so these dates usually hold to within two weeks or so.",
+    "sources": [
+      "Original wording written for natal. Draws on standard Western astrological transit practice; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "transit.pluto.hard.saturn",
+    "kind": "transit",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "Pluto square or opposite natal Saturn",
+    "tension": "A strict boss or a strict rule may get under your skin, and now and then the strict one may be you. Western astrology links Pluto square or opposite your Saturn with pressure on things that have stood a long time. Doing less can feel like losing. It may simply be good sense.",
+    "question": null,
+    "fact": "{transitBody} is {angle}° from your birth {natalPoint} ({orbDeg}° from exact, {direction}).",
+    "evidenceSlots": [
+      "transitBody",
+      "angle",
+      "natalPoint",
+      "orbDeg",
+      "direction",
+      "startDate",
+      "endDate",
+      "peakDates"
+    ],
+    "uncertaintyNote": "Birth time barely moves your birth Saturn, well under a tenth of a degree, so these dates usually hold to within two weeks or so.",
+    "sources": [
+      "Original wording written for natal. Draws on standard Western astrological transit practice; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "transit.pluto.soft.saturn",
+    "kind": "transit",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "Pluto trine or sextile natal Saturn",
+    "tension": "Patient repair can suit you here. In Western astrology, Pluto trine or sextile your Saturn goes with endurance and lasting reform. You may fix something at its root, such as a messy filing system, a broken step, or a way of working. Thanks can be slow to come, since good repairs are hard to see.",
+    "question": null,
+    "fact": "{transitBody} is {angle}° from your birth {natalPoint} ({orbDeg}° from exact, {direction}).",
+    "evidenceSlots": [
+      "transitBody",
+      "angle",
+      "natalPoint",
+      "orbDeg",
+      "direction",
+      "startDate",
+      "endDate",
+      "peakDates"
+    ],
+    "uncertaintyNote": "Birth time barely moves your birth Saturn, well under a tenth of a degree, so these dates usually hold to within two weeks or so.",
+    "sources": [
+      "Original wording written for natal. Draws on standard Western astrological transit practice; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "transit.pluto.conjunction.ascendant",
+    "kind": "transit",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "Pluto conjunct natal Ascendant",
+    "tension": "Other people may find you more intense than you feel. The Ascendant is how you meet the world, and Western astrology reads Pluto there as a slow change in the way you carry yourself. Some people can be drawn in, and others may step back. Being polite about things that matter may get harder.",
+    "question": null,
+    "fact": "{transitBody} is crossing your birth {natalPoint} ({orbDeg}° from exact, {direction}).",
+    "evidenceSlots": [
+      "transitBody",
+      "natalPoint",
+      "orbDeg",
+      "direction",
+      "startDate",
+      "endDate",
+      "peakDates"
+    ],
+    "uncertaintyNote": "Your rising degree moves about a degree every four minutes, so this chapter needs a birth time. With an approximate time, it shows only if the rising sign narrows to one or two and the dates stay within two weeks.",
+    "sources": [
+      "Original wording written for natal. Draws on standard Western astrological transit practice; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "transit.pluto.hard.ascendant",
+    "kind": "transit",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "Pluto square or opposite natal Ascendant",
+    "tension": "One relationship may take up a lot of your attention. Western astrology reads Pluto square or opposite your Ascendant as a question of power between you and someone close. You may feel pushed, or notice that you are pushing. Small choices, like where to eat, can start to feel like a contest.",
+    "question": null,
+    "fact": "{transitBody} is {angle}° from your birth {natalPoint} ({orbDeg}° from exact, {direction}).",
+    "evidenceSlots": [
+      "transitBody",
+      "angle",
+      "natalPoint",
+      "orbDeg",
+      "direction",
+      "startDate",
+      "endDate",
+      "peakDates"
+    ],
+    "uncertaintyNote": "Your rising degree moves about a degree every four minutes, so this chapter needs a birth time. With an approximate time, it shows only if the rising sign narrows to one or two and the dates stay within two weeks.",
+    "sources": [
+      "Original wording written for natal. Draws on standard Western astrological transit practice; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "transit.pluto.soft.ascendant",
+    "kind": "transit",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "Pluto trine or sextile natal Ascendant",
+    "tension": "People may listen when you speak quietly. Western astrology connects this easy angle from Pluto to your Ascendant with calm confidence. You may change something about yourself without announcing it. That calm can be hard to read, and some people may take it for distance.",
+    "question": null,
+    "fact": "{transitBody} is {angle}° from your birth {natalPoint} ({orbDeg}° from exact, {direction}).",
+    "evidenceSlots": [
+      "transitBody",
+      "angle",
+      "natalPoint",
+      "orbDeg",
+      "direction",
+      "startDate",
+      "endDate",
+      "peakDates"
+    ],
+    "uncertaintyNote": "Your rising degree moves about a degree every four minutes, so this chapter needs a birth time. With an approximate time, it shows only if the rising sign narrows to one or two and the dates stay within two weeks.",
+    "sources": [
+      "Original wording written for natal. Draws on standard Western astrological transit practice; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "transit.pluto.conjunction.midheaven",
+    "kind": "transit",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "Pluto conjunct natal Midheaven",
+    "tension": "What you do all day may start to matter in a new way. In Western astrology the Midheaven is the career point, and Pluto there is a slow change of direction or standing. You may gain influence, or lose interest in work that once meant a lot. Either can take longer than you would like.",
+    "question": null,
+    "fact": "{transitBody} is crossing your birth {natalPoint} ({orbDeg}° from exact, {direction}).",
+    "evidenceSlots": [
+      "transitBody",
+      "natalPoint",
+      "orbDeg",
+      "direction",
+      "startDate",
+      "endDate",
+      "peakDates"
+    ],
+    "uncertaintyNote": "Your Midheaven moves about a degree every four minutes, so this chapter needs a birth time. With an approximate time, it shows only if its sign narrows to one or two and the dates stay within two weeks.",
+    "sources": [
+      "Original wording written for natal. Draws on standard Western astrological transit practice; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "transit.pluto.hard.midheaven",
+    "kind": "transit",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "Pluto square or opposite natal Midheaven",
+    "tension": "Office politics can be harder to ignore. Western astrology describes Pluto square or opposite your Midheaven as a strain over power, at work or in the family. You may clash with someone in charge, or be the one in charge and feel watched. Choosing what not to fight about can take real effort.",
+    "question": null,
+    "fact": "{transitBody} is {angle}° from your birth {natalPoint} ({orbDeg}° from exact, {direction}).",
+    "evidenceSlots": [
+      "transitBody",
+      "angle",
+      "natalPoint",
+      "orbDeg",
+      "direction",
+      "startDate",
+      "endDate",
+      "peakDates"
+    ],
+    "uncertaintyNote": "Your Midheaven moves about a degree every four minutes, so this chapter needs a birth time. With an approximate time, it shows only if its sign narrows to one or two and the dates stay within two weeks.",
+    "sources": [
+      "Original wording written for natal. Draws on standard Western astrological transit practice; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "transit.pluto.soft.midheaven",
+    "kind": "transit",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "Pluto trine or sextile natal Midheaven",
+    "tension": "Your word may carry more weight at work than your title suggests. Western astrology links Pluto trine or sextile your Midheaven with influence that builds slowly. Someone may trust you with a hard problem and give you room to solve it. It can get absorbing, and people at home might notice before you do.",
+    "question": null,
+    "fact": "{transitBody} is {angle}° from your birth {natalPoint} ({orbDeg}° from exact, {direction}).",
+    "evidenceSlots": [
+      "transitBody",
+      "angle",
+      "natalPoint",
+      "orbDeg",
+      "direction",
+      "startDate",
+      "endDate",
+      "peakDates"
+    ],
+    "uncertaintyNote": "Your Midheaven moves about a degree every four minutes, so this chapter needs a birth time. With an approximate time, it shows only if its sign narrows to one or two and the dates stay within two weeks.",
+    "sources": [
+      "Original wording written for natal. Draws on standard Western astrological transit practice; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  }
+]

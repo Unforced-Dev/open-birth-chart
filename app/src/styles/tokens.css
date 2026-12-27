@@ -1,0 +1,184 @@
+/* ==========================================================================
+   Open Birth Chart — Editorial Design Tokens
+   Warm paper light theme + tuned dark theme ([data-theme="dark"]).
+   Matches packages/plates/tokens.js.
+   ========================================================================== */
+
+:root,
+[data-theme="light"] {
+  color-scheme: light;
+
+  /* Surface */
+  --paper: #FAF8F4;
+  --plate: #FFFFFF;
+  --sunken: #F3EFE7;
+  --sunken-deep: #EAE4D8;
+  --rule: #E5DFD3;
+  --rule-soft: #EFEAE0;
+  --rule-strong: #C9C0B2;
+  --control-border: #8C8478; /* WCAG SC 1.4.11 >= 3.2:1 on --plate, --paper, --sunken */
+  --header-bg: rgba(250, 248, 244, 0.92);
+
+  /* Ink (WCAG AA >= 4.5:1 on --paper and --plate) */
+  --ink: #1C1A17;
+  --ink-2: #5A544B;
+  --ink-3: #6B6359;
+
+  /* Ochre — Planetary Chord lighting, interactive accents & primary CTA */
+  --ochre: #B87333;
+  --ochre-strong: #8B4F1B;
+  --ochre-text: #8B4F1B;
+  --ochre-hover: #734014;
+  --ochre-soft: #F5E6D0;
+  --ochre-wash: rgba(184, 115, 51, 0.12);
+  --ochre-glow: rgba(184, 115, 51, 0.75);
+  --ochre-ring: #9A5518;
+
+  /* System accents */
+  --personality: #2D2D2D;
+  --design: #C0392B;
+  --both: #6B4423;
+  --undefined: #C8C0B8;
+  --transit: #19767B;
+  --transit-text: #135D61;
+  --transit-soft: #E4F1EF;
+  --transit-contrast: #16130F;
+
+  /* HD circuits & bond connection palette */
+  --circuit-individual: #8E44AD;
+  --circuit-individual-soft: #F0E6F6;
+  --circuit-tribal: #C0392B;
+  --circuit-tribal-soft: #FCE4E4;
+  --circuit-collective: #2980B9;
+  --circuit-collective-soft: #E4F0FC;
+  --circuit-integration: #27AE60;
+  --circuit-integration-soft: #E4F6EC;
+  --who-a: #2A9D8F;
+  --who-b: #C85A3F;
+  --who-bridged: #D4A23A;
+
+  /* Sidereal frame badge */
+  --sidereal-bg: #EEF0F6;
+  --sidereal-ink: #33406B;
+  --sidereal-rule: #C9CFE2;
+
+  /* Uncertainty */
+  --uncertain: #8A8378;
+  --uncertain-bg: #F5F2EC;
+  --uncertain-stripe: #EEEAE1;
+  --uncertain-rule: #CFC7BA;
+
+  /* Status */
+  --danger: #A6362A;
+  --danger-bg: #FBEEEC;
+  --ok: #2D6641;
+  --ok-bg: #EAF3EC;
+
+  /* Typography */
+  --font-read: 'Crimson Pro', 'Newsreader', Georgia, 'Times New Roman', serif;
+  --font-ui: 'Inter', 'Noto Sans Symbols 2', 'DejaVu Sans', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  --font-glyph: 'Noto Sans Symbols 2', 'Noto Sans Symbols', 'DejaVu Sans', 'Segoe UI Symbol', 'Apple Symbols', sans-serif;
+
+  /* Scale */
+  --t-label: 12px;
+  --t-small: 13.5px;
+  --t-body: 16px;
+  --t-read: 19px;
+  --t-head: 28px;
+  --t-head-lg: 34px;
+
+  /* Space */
+  --s1: 4px;
+  --s2: 8px;
+  --s3: 12px;
+  --s4: 16px;
+  --s5: 24px;
+  --s6: 32px;
+  --s7: 48px;
+
+  /* Shape & Elevation */
+  --r-sm: 6px;
+  --r: 10px;
+  --r-lg: 14px;
+  --stroke: 1.25px;
+  --stroke-lit: 2.5px;
+  --stroke-lit-ring: 5px;
+  --shadow-sm: 0 1px 3px rgba(28, 26, 23, 0.05);
+  --shadow: 0 4px 16px rgba(28, 26, 23, 0.08);
+  --shadow-lg: 0 16px 40px rgba(28, 26, 23, 0.14);
+  --shadow-dp: -8px 0 32px rgba(0, 0, 0, 0.14);
+  --backdrop: rgba(28, 26, 23, 0.42);
+  --max: 1120px;
+  --header-h: 56px;
+  --tabbar-h: 62px;
+  --motion: 160ms;
+}
+
+/* Full Dark Mode ([data-theme="dark"]) — tuned to Open HD dark palette */
+/* Screen only: print and PDF use the light tokens above (theme.js also re-draws plates light on beforeprint). */
+@media screen {
+  [data-theme="dark"] {
+    color-scheme: dark;
+
+    --paper: #141210;
+    --plate: #1E1C18;
+    --sunken: #0C0B09;
+    --sunken-deep: #25221D;
+    --rule: #2A2620;
+    --rule-soft: #221F1A;
+    --rule-strong: #3E3830;
+    --control-border: #766F63; /* WCAG SC 1.4.11 >= 3.4:1 on --plate, --paper, --sunken */
+    --header-bg: rgba(20, 18, 16, 0.92);
+
+    --ink: #E8E4DE;
+    --ink-2: #ADA69C;
+    --ink-3: #9E968A; /* >= 5.8:1 AA on #1E1C18 and >= 6.4:1 on #141210 */
+
+    --ochre: #D4943A;
+    --ochre-strong: #9A5E1B; /* >= 5.2:1 with #FFFFFF and >= 3.2:1 border vs #1E1C18 / #141210 */
+    --ochre-text: #E2A54D; /* >= 7.6:1 AA on dark surfaces for links & accents */
+    --ochre-hover: #A3631D;
+    --ochre-soft: #2A2115;
+    --ochre-wash: rgba(212, 148, 58, 0.16);
+    --ochre-glow: rgba(230, 169, 79, 0.85);
+    --ochre-ring: #F2B449;
+
+    --personality: #E8E4DE;
+    --design: #F06050;
+    --both: #D4943A;
+    --undefined: #3A3630;
+    --transit: #66C7CC;
+    --transit-text: #66C7CC;
+    --transit-soft: #1A2726;
+    --transit-contrast: #16130F;
+
+    --sidereal-bg: #1B2030;
+    --sidereal-ink: #A8B7E0;
+    --sidereal-rule: #2E3752;
+
+    --uncertain: #8F887D;
+    --uncertain-bg: #1A1815;
+    --uncertain-stripe: #221F1B;
+    --uncertain-rule: #3E3830;
+
+    --danger: #E07A68;
+    --danger-bg: #2B1715;
+    --ok: #4DB87A;
+    --ok-bg: #17281E;
+
+    --circuit-individual-soft: #2A1D32;
+    --circuit-tribal-soft: #2A1515;
+    --circuit-collective-soft: #152030;
+    --circuit-integration-soft: #152A1D;
+    --who-a: #3DB5A5;
+    --who-b: #E8927A;
+    --who-bridged: #CDA64A;
+
+    --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.25);
+    --shadow: 0 4px 16px rgba(0, 0, 0, 0.35);
+    --shadow-lg: 0 12px 32px rgba(0, 0, 0, 0.48);
+    --shadow-dp: -8px 0 36px rgba(0, 0, 0, 0.45);
+    --backdrop: rgba(0, 0, 0, 0.62);
+  }
+}

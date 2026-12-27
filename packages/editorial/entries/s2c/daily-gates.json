@@ -1,0 +1,1474 @@
+[
+  {
+    "id": "daily.gate.1",
+    "kind": "daily-gate",
+    "tradition": "human-design",
+    "status": "reviewed",
+    "headline": "Hexagram 1, Qian",
+    "tension": "You may ice a cake in a way nobody asked for; Human Design ties Gate 1 to making things your own way, and it can look odd.",
+    "question": null,
+    "fact": "Today's {body} passes through gate {gate}.{line}.",
+    "evidenceSlots": [
+      "body",
+      "gate",
+      "line"
+    ],
+    "sources": [
+      "Original wording written for natal. Draws on standard Human Design practice for Gate 1; no external keynotes copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "daily.gate.2",
+    "kind": "daily-gate",
+    "tradition": "human-design",
+    "status": "reviewed",
+    "headline": "Hexagram 2, Kun",
+    "tension": "You may turn the right way today with no idea why; Human Design ties Gate 2 to direction, though the map may not agree.",
+    "question": null,
+    "fact": "Today's {body} passes through gate {gate}.{line}.",
+    "evidenceSlots": [
+      "body",
+      "gate",
+      "line"
+    ],
+    "sources": [
+      "Original wording written for natal. Draws on standard Human Design practice for Gate 2; no external keynotes copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "daily.gate.3",
+    "kind": "daily-gate",
+    "tradition": "human-design",
+    "status": "reviewed",
+    "headline": "Hexagram 3, Zhun",
+    "tension": "You may sort one drawer and leave the floor worse than before; Human Design ties Gate 3 to making order, which can take a while.",
+    "question": null,
+    "fact": "Today's {body} passes through gate {gate}.{line}.",
+    "evidenceSlots": [
+      "body",
+      "gate",
+      "line"
+    ],
+    "sources": [
+      "Original wording written for natal. Draws on standard Human Design practice for Gate 3; no external keynotes copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "daily.gate.4",
+    "kind": "daily-gate",
+    "tradition": "human-design",
+    "status": "reviewed",
+    "headline": "Hexagram 4, Meng",
+    "tension": "An answer may come to you fast under Gate 4, Human Design's gate for working things out, and still fit the wrong question.",
+    "question": null,
+    "fact": "Today's {body} passes through gate {gate}.{line}.",
+    "evidenceSlots": [
+      "body",
+      "gate",
+      "line"
+    ],
+    "sources": [
+      "Original wording written for natal. Draws on standard Human Design practice for Gate 4; no external keynotes copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "daily.gate.5",
+    "kind": "daily-gate",
+    "tradition": "human-design",
+    "status": "reviewed",
+    "headline": "Hexagram 5, Xu",
+    "tension": "Human Design links Gate 5 with fixed habits, so a late breakfast or a moved meeting may throw you more than you like.",
+    "question": null,
+    "fact": "Today's {body} passes through gate {gate}.{line}.",
+    "evidenceSlots": [
+      "body",
+      "gate",
+      "line"
+    ],
+    "sources": [
+      "Original wording written for natal. Draws on standard Human Design practice for Gate 5; no external keynotes copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "daily.gate.6",
+    "kind": "daily-gate",
+    "tradition": "human-design",
+    "status": "reviewed",
+    "headline": "Hexagram 6, Song",
+    "tension": "You may snap over the dishes, then laugh; Human Design ties Gate 6 to the rub that comes before two people get close.",
+    "question": null,
+    "fact": "Today's {body} passes through gate {gate}.{line}.",
+    "evidenceSlots": [
+      "body",
+      "gate",
+      "line"
+    ],
+    "sources": [
+      "Original wording written for natal. Draws on standard Human Design practice for Gate 6; no external keynotes copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "daily.gate.7",
+    "kind": "daily-gate",
+    "tradition": "human-design",
+    "status": "reviewed",
+    "headline": "Hexagram 7, Shi",
+    "tension": "Friends may let you pick the road, since Human Design ties Gate 7 to leading, and the wrong turns can be yours too.",
+    "question": null,
+    "fact": "Today's {body} passes through gate {gate}.{line}.",
+    "evidenceSlots": [
+      "body",
+      "gate",
+      "line"
+    ],
+    "sources": [
+      "Original wording written for natal. Draws on standard Human Design practice for Gate 7; no external keynotes copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "daily.gate.8",
+    "kind": "daily-gate",
+    "tradition": "human-design",
+    "status": "reviewed",
+    "headline": "Hexagram 8, Bi",
+    "tension": "Your part of a shared job may stand out; Human Design has Gate 8 add a touch of its own, and people may spot your slips too.",
+    "question": null,
+    "fact": "Today's {body} passes through gate {gate}.{line}.",
+    "evidenceSlots": [
+      "body",
+      "gate",
+      "line"
+    ],
+    "sources": [
+      "Original wording written for natal. Draws on standard Human Design practice for Gate 8; no external keynotes copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "daily.gate.9",
+    "kind": "daily-gate",
+    "tradition": "human-design",
+    "status": "reviewed",
+    "headline": "Hexagram 9, Xiao Chu",
+    "tension": "You may pick each small stone off the path and miss the rain on its way; Human Design links Gate 9 with a close eye for detail.",
+    "question": null,
+    "fact": "Today's {body} passes through gate {gate}.{line}.",
+    "evidenceSlots": [
+      "body",
+      "gate",
+      "line"
+    ],
+    "sources": [
+      "Original wording written for natal. Draws on standard Human Design practice for Gate 9; no external keynotes copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "daily.gate.10",
+    "kind": "daily-gate",
+    "tradition": "human-design",
+    "status": "reviewed",
+    "headline": "Hexagram 10, Lu",
+    "tension": "You may turn up in the wrong clothes and not mind; Human Design links Gate 10 with acting as yourself, but the host might mind.",
+    "question": null,
+    "fact": "Today's {body} passes through gate {gate}.{line}.",
+    "evidenceSlots": [
+      "body",
+      "gate",
+      "line"
+    ],
+    "sources": [
+      "Original wording written for natal. Draws on standard Human Design practice for Gate 10; no external keynotes copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "daily.gate.11",
+    "kind": "daily-gate",
+    "tradition": "human-design",
+    "status": "reviewed",
+    "headline": "Hexagram 11, Tai",
+    "tension": "Human Design gives Gate 11 to ideas, so you may have more than you can write down, and by Friday few may look as good.",
+    "question": null,
+    "fact": "Today's {body} passes through gate {gate}.{line}.",
+    "evidenceSlots": [
+      "body",
+      "gate",
+      "line"
+    ],
+    "sources": [
+      "Original wording written for natal. Draws on standard Human Design practice for Gate 11; no external keynotes copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "daily.gate.12",
+    "kind": "daily-gate",
+    "tradition": "human-design",
+    "status": "reviewed",
+    "headline": "Hexagram 12, Pi",
+    "tension": "A kind word may stay in your mouth all day; Human Design has Gate 12 wait for the right mood, and your friend may have gone home.",
+    "question": null,
+    "fact": "Today's {body} passes through gate {gate}.{line}.",
+    "evidenceSlots": [
+      "body",
+      "gate",
+      "line"
+    ],
+    "sources": [
+      "Original wording written for natal. Draws on standard Human Design practice for Gate 12; no external keynotes copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "daily.gate.13",
+    "kind": "daily-gate",
+    "tradition": "human-design",
+    "status": "reviewed",
+    "headline": "Hexagram 13, Tong Ren",
+    "tension": "Human Design calls Gate 13 the listener, so you may hear all about a neighbor's knee and get home late for your own dinner.",
+    "question": null,
+    "fact": "Today's {body} passes through gate {gate}.{line}.",
+    "evidenceSlots": [
+      "body",
+      "gate",
+      "line"
+    ],
+    "sources": [
+      "Original wording written for natal. Draws on standard Human Design practice for Gate 13; no external keynotes copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "daily.gate.14",
+    "kind": "daily-gate",
+    "tradition": "human-design",
+    "status": "reviewed",
+    "headline": "Hexagram 14, Da You",
+    "tension": "Human Design links Gate 14 with the drive to earn, so work you like may carry you past lunch, while dull work can drag.",
+    "question": null,
+    "fact": "Today's {body} passes through gate {gate}.{line}.",
+    "evidenceSlots": [
+      "body",
+      "gate",
+      "line"
+    ],
+    "sources": [
+      "Original wording written for natal. Draws on standard Human Design practice for Gate 14; no external keynotes copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "daily.gate.15",
+    "kind": "daily-gate",
+    "tradition": "human-design",
+    "status": "reviewed",
+    "headline": "Hexagram 15, Qian",
+    "tension": "Sleep till ten, then clean the whole house: you may swing like that under Gate 15, which Human Design ties to extremes.",
+    "question": null,
+    "fact": "Today's {body} passes through gate {gate}.{line}.",
+    "evidenceSlots": [
+      "body",
+      "gate",
+      "line"
+    ],
+    "sources": [
+      "Original wording written for natal. Draws on standard Human Design practice for Gate 15; no external keynotes copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "daily.gate.16",
+    "kind": "daily-gate",
+    "tradition": "human-design",
+    "status": "reviewed",
+    "headline": "Hexagram 16, Yu",
+    "tension": "You may play one tune ten times and enjoy it under Gate 16, Human Design's gate of skill, though the people next door may not.",
+    "question": null,
+    "fact": "Today's {body} passes through gate {gate}.{line}.",
+    "evidenceSlots": [
+      "body",
+      "gate",
+      "line"
+    ],
+    "sources": [
+      "Original wording written for natal. Draws on standard Human Design practice for Gate 16; no external keynotes copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "daily.gate.17",
+    "kind": "daily-gate",
+    "tradition": "human-design",
+    "status": "reviewed",
+    "headline": "Hexagram 17, Sui",
+    "tension": "You may know just how today should run, since Human Design ties Gate 17 to having views, though it may be that no one asked.",
+    "question": null,
+    "fact": "Today's {body} passes through gate {gate}.{line}.",
+    "evidenceSlots": [
+      "body",
+      "gate",
+      "line"
+    ],
+    "sources": [
+      "Original wording written for natal. Draws on standard Human Design practice for Gate 17; no external keynotes copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "daily.gate.18",
+    "kind": "daily-gate",
+    "tradition": "human-design",
+    "status": "reviewed",
+    "headline": "Hexagram 18, Gu",
+    "tension": "A typo on the menu may spoil your lunch a little, since Human Design links Gate 18 with putting things right.",
+    "question": null,
+    "fact": "Today's {body} passes through gate {gate}.{line}.",
+    "evidenceSlots": [
+      "body",
+      "gate",
+      "line"
+    ],
+    "sources": [
+      "Original wording written for natal. Draws on standard Human Design practice for Gate 18; no external keynotes copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "daily.gate.19",
+    "kind": "daily-gate",
+    "tradition": "human-design",
+    "status": "reviewed",
+    "headline": "Hexagram 19, Lin",
+    "tension": "Human Design ties Gate 19 to what people need, so you may fill every glass at the table and feel hurt when yours stays dry.",
+    "question": null,
+    "fact": "Today's {body} passes through gate {gate}.{line}.",
+    "evidenceSlots": [
+      "body",
+      "gate",
+      "line"
+    ],
+    "sources": [
+      "Original wording written for natal. Draws on standard Human Design practice for Gate 19; no external keynotes copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "daily.gate.20",
+    "kind": "daily-gate",
+    "tradition": "human-design",
+    "status": "reviewed",
+    "headline": "Hexagram 20, Guan",
+    "tension": "You may say a thing the moment you think it, as Human Design has Gate 20 live in the now, and then regret it on the stairs.",
+    "question": null,
+    "fact": "Today's {body} passes through gate {gate}.{line}.",
+    "evidenceSlots": [
+      "body",
+      "gate",
+      "line"
+    ],
+    "sources": [
+      "Original wording written for natal. Draws on standard Human Design practice for Gate 20; no external keynotes copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "daily.gate.21",
+    "kind": "daily-gate",
+    "tradition": "human-design",
+    "status": "reviewed",
+    "headline": "Hexagram 21, Shi He",
+    "tension": "The map and the money may feel safer in your hands; Human Design links Gate 21 with taking charge, and others can chafe at it.",
+    "question": null,
+    "fact": "Today's {body} passes through gate {gate}.{line}.",
+    "evidenceSlots": [
+      "body",
+      "gate",
+      "line"
+    ],
+    "sources": [
+      "Original wording written for natal. Draws on standard Human Design practice for Gate 21; no external keynotes copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "daily.gate.22",
+    "kind": "daily-gate",
+    "tradition": "human-design",
+    "status": "reviewed",
+    "headline": "Hexagram 22, Bi",
+    "tension": "Charm may come to you at lunch and be gone by dinner, for Human Design sees Gate 22 as open or shut with the mood.",
+    "question": null,
+    "fact": "Today's {body} passes through gate {gate}.{line}.",
+    "evidenceSlots": [
+      "body",
+      "gate",
+      "line"
+    ],
+    "sources": [
+      "Original wording written for natal. Draws on standard Human Design practice for Gate 22; no external keynotes copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "daily.gate.23",
+    "kind": "daily-gate",
+    "tradition": "human-design",
+    "status": "reviewed",
+    "headline": "Hexagram 23, Bo",
+    "tension": "What seems plain to you may baffle the table under Gate 23, where Human Design has a strange thought look for words.",
+    "question": null,
+    "fact": "Today's {body} passes through gate {gate}.{line}.",
+    "evidenceSlots": [
+      "body",
+      "gate",
+      "line"
+    ],
+    "sources": [
+      "Original wording written for natal. Draws on standard Human Design practice for Gate 23; no external keynotes copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "daily.gate.24",
+    "kind": "daily-gate",
+    "tradition": "human-design",
+    "status": "reviewed",
+    "headline": "Hexagram 24, Fu",
+    "tension": "The same thought may come round while you fold the wash, since Human Design has Gate 24 turn things over until they make sense.",
+    "question": null,
+    "fact": "Today's {body} passes through gate {gate}.{line}.",
+    "evidenceSlots": [
+      "body",
+      "gate",
+      "line"
+    ],
+    "sources": [
+      "Original wording written for natal. Draws on standard Human Design practice for Gate 24; no external keynotes copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "daily.gate.25",
+    "kind": "daily-gate",
+    "tradition": "human-design",
+    "status": "reviewed",
+    "headline": "Hexagram 25, Wu Wang",
+    "tension": "You may greet a stray dog as warmly as your best friend; Human Design has Gate 25 love all alike, and the friend may mind.",
+    "question": null,
+    "fact": "Today's {body} passes through gate {gate}.{line}.",
+    "evidenceSlots": [
+      "body",
+      "gate",
+      "line"
+    ],
+    "sources": [
+      "Original wording written for natal. Draws on standard Human Design practice for Gate 25; no external keynotes copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "daily.gate.26",
+    "kind": "daily-gate",
+    "tradition": "human-design",
+    "status": "reviewed",
+    "headline": "Hexagram 26, Da Chu",
+    "tension": "You may tell your weekend a bit better than it went; Human Design hears a salesman in Gate 26, and so may your friends.",
+    "question": null,
+    "fact": "Today's {body} passes through gate {gate}.{line}.",
+    "evidenceSlots": [
+      "body",
+      "gate",
+      "line"
+    ],
+    "sources": [
+      "Original wording written for natal. Draws on standard Human Design practice for Gate 26; no external keynotes copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "daily.gate.27",
+    "kind": "daily-gate",
+    "tradition": "human-design",
+    "status": "reviewed",
+    "headline": "Hexagram 27, Yi",
+    "tension": "Human Design gives Gate 27 to caring for others, so you may sit up all night with a friend's sick cat and be no use at work.",
+    "question": null,
+    "fact": "Today's {body} passes through gate {gate}.{line}.",
+    "evidenceSlots": [
+      "body",
+      "gate",
+      "line"
+    ],
+    "sources": [
+      "Original wording written for natal. Draws on standard Human Design practice for Gate 27; no external keynotes copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "daily.gate.28",
+    "kind": "daily-gate",
+    "tradition": "human-design",
+    "status": "reviewed",
+    "headline": "Hexagram 28, Da Guo",
+    "tension": "You may stop halfway through a dull task and ask if it is worth it; Human Design links Gate 28 with risk and a search for the point.",
+    "question": null,
+    "fact": "Today's {body} passes through gate {gate}.{line}.",
+    "evidenceSlots": [
+      "body",
+      "gate",
+      "line"
+    ],
+    "sources": [
+      "Original wording written for natal. Draws on standard Human Design practice for Gate 28; no external keynotes copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "daily.gate.29",
+    "kind": "daily-gate",
+    "tradition": "human-design",
+    "status": "reviewed",
+    "headline": "Hexagram 29, Kan",
+    "tension": "You may say yes before you check the date, since Human Design ties Gate 29 to saying it, and then your Saturday can be gone.",
+    "question": null,
+    "fact": "Today's {body} passes through gate {gate}.{line}.",
+    "evidenceSlots": [
+      "body",
+      "gate",
+      "line"
+    ],
+    "sources": [
+      "Original wording written for natal. Draws on standard Human Design practice for Gate 29; no external keynotes copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "daily.gate.30",
+    "kind": "daily-gate",
+    "tradition": "human-design",
+    "status": "reviewed",
+    "headline": "Hexagram 30, Li",
+    "tension": "The meal you dream of may beat the one you get under Gate 30, which Human Design gives to longing.",
+    "question": null,
+    "fact": "Today's {body} passes through gate {gate}.{line}.",
+    "evidenceSlots": [
+      "body",
+      "gate",
+      "line"
+    ],
+    "sources": [
+      "Original wording written for natal. Draws on standard Human Design practice for Gate 30; no external keynotes copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "daily.gate.31",
+    "kind": "daily-gate",
+    "tradition": "human-design",
+    "status": "reviewed",
+    "headline": "Hexagram 31, Xian",
+    "tension": "One stray remark may make you the leader of the plan; Human Design hears in Gate 31 a voice that others like to follow.",
+    "question": null,
+    "fact": "Today's {body} passes through gate {gate}.{line}.",
+    "evidenceSlots": [
+      "body",
+      "gate",
+      "line"
+    ],
+    "sources": [
+      "Original wording written for natal. Draws on standard Human Design practice for Gate 31; no external keynotes copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "daily.gate.32",
+    "kind": "daily-gate",
+    "tradition": "human-design",
+    "status": "reviewed",
+    "headline": "Hexagram 32, Heng",
+    "tension": "You may ask if the old car has one more year in it; Human Design ties Gate 32 to what lasts, and the asking can keep you up.",
+    "question": null,
+    "fact": "Today's {body} passes through gate {gate}.{line}.",
+    "evidenceSlots": [
+      "body",
+      "gate",
+      "line"
+    ],
+    "sources": [
+      "Original wording written for natal. Draws on standard Human Design practice for Gate 32; no external keynotes copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "daily.gate.33",
+    "kind": "daily-gate",
+    "tradition": "human-design",
+    "status": "reviewed",
+    "headline": "Hexagram 33, Dun",
+    "tension": "You may say little tonight when asked how it went; Human Design has Gate 33 hold things back at first, and friends may fear the worst.",
+    "question": null,
+    "fact": "Today's {body} passes through gate {gate}.{line}.",
+    "evidenceSlots": [
+      "body",
+      "gate",
+      "line"
+    ],
+    "sources": [
+      "Original wording written for natal. Draws on standard Human Design practice for Gate 33; no external keynotes copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "daily.gate.34",
+    "kind": "daily-gate",
+    "tradition": "human-design",
+    "status": "reviewed",
+    "headline": "Hexagram 34, Da Zhuang",
+    "tension": "Human Design sees raw power in Gate 34, so you may shift the sofa by yourself and hear too late that help was on its way.",
+    "question": null,
+    "fact": "Today's {body} passes through gate {gate}.{line}.",
+    "evidenceSlots": [
+      "body",
+      "gate",
+      "line"
+    ],
+    "sources": [
+      "Original wording written for natal. Draws on standard Human Design practice for Gate 34; no external keynotes copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "daily.gate.35",
+    "kind": "daily-gate",
+    "tradition": "human-design",
+    "status": "reviewed",
+    "headline": "Hexagram 35, Jin",
+    "tension": "New food in a new street may tempt you under Gate 35, which Human Design ties to trying things once, and one bite can be enough.",
+    "question": null,
+    "fact": "Today's {body} passes through gate {gate}.{line}.",
+    "evidenceSlots": [
+      "body",
+      "gate",
+      "line"
+    ],
+    "sources": [
+      "Original wording written for natal. Draws on standard Human Design practice for Gate 35; no external keynotes copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "daily.gate.36",
+    "kind": "daily-gate",
+    "tradition": "human-design",
+    "status": "reviewed",
+    "headline": "Hexagram 36, Ming Yi",
+    "tension": "Your first day in a new place may leave you shaky; Human Design gives Gate 36 to the big feelings that come with the unknown.",
+    "question": null,
+    "fact": "Today's {body} passes through gate {gate}.{line}.",
+    "evidenceSlots": [
+      "body",
+      "gate",
+      "line"
+    ],
+    "sources": [
+      "Original wording written for natal. Draws on standard Human Design practice for Gate 36; no external keynotes copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "daily.gate.37",
+    "kind": "daily-gate",
+    "tradition": "human-design",
+    "status": "reviewed",
+    "headline": "Hexagram 37, Jia Ren",
+    "tension": "You may lend a cousin your car and count on a lift back; Human Design ties Gate 37 to kin and their small deals, and yours may forget.",
+    "question": null,
+    "fact": "Today's {body} passes through gate {gate}.{line}.",
+    "evidenceSlots": [
+      "body",
+      "gate",
+      "line"
+    ],
+    "sources": [
+      "Original wording written for natal. Draws on standard Human Design practice for Gate 37; no external keynotes copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "daily.gate.38",
+    "kind": "daily-gate",
+    "tradition": "human-design",
+    "status": "reviewed",
+    "headline": "Hexagram 38, Kui",
+    "tension": "A silly rule may be worth a fight to you under Gate 38, where Human Design has people dig in, and it can eat your whole day.",
+    "question": null,
+    "fact": "Today's {body} passes through gate {gate}.{line}.",
+    "evidenceSlots": [
+      "body",
+      "gate",
+      "line"
+    ],
+    "sources": [
+      "Original wording written for natal. Draws on standard Human Design practice for Gate 38; no external keynotes copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "daily.gate.39",
+    "kind": "daily-gate",
+    "tradition": "human-design",
+    "status": "reviewed",
+    "headline": "Hexagram 39, Jian",
+    "tension": "You may tease someone for a laugh and get a sulk; Human Design has Gate 39 stir up moods, and it may not be the one you wanted.",
+    "question": null,
+    "fact": "Today's {body} passes through gate {gate}.{line}.",
+    "evidenceSlots": [
+      "body",
+      "gate",
+      "line"
+    ],
+    "sources": [
+      "Original wording written for natal. Draws on standard Human Design practice for Gate 39; no external keynotes copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "daily.gate.40",
+    "kind": "daily-gate",
+    "tradition": "human-design",
+    "status": "reviewed",
+    "headline": "Hexagram 40, Xie",
+    "tension": "You may want the house to yourself once the work is done; Human Design links Gate 40 with rest, and your family can take it to heart.",
+    "question": null,
+    "fact": "Today's {body} passes through gate {gate}.{line}.",
+    "evidenceSlots": [
+      "body",
+      "gate",
+      "line"
+    ],
+    "sources": [
+      "Original wording written for natal. Draws on standard Human Design practice for Gate 40; no external keynotes copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "daily.gate.41",
+    "kind": "daily-gate",
+    "tradition": "human-design",
+    "status": "reviewed",
+    "headline": "Hexagram 41, Sun",
+    "tension": "A daydream may start on the bus under Gate 41, which Human Design ties to the first stir of a wish, and you can miss your stop.",
+    "question": null,
+    "fact": "Today's {body} passes through gate {gate}.{line}.",
+    "evidenceSlots": [
+      "body",
+      "gate",
+      "line"
+    ],
+    "sources": [
+      "Original wording written for natal. Draws on standard Human Design practice for Gate 41; no external keynotes copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "daily.gate.42",
+    "kind": "daily-gate",
+    "tradition": "human-design",
+    "status": "reviewed",
+    "headline": "Hexagram 42, Yi",
+    "tension": "Human Design links Gate 42 with seeing things through, so you may read the last dull part of a book just to close it.",
+    "question": null,
+    "fact": "Today's {body} passes through gate {gate}.{line}.",
+    "evidenceSlots": [
+      "body",
+      "gate",
+      "line"
+    ],
+    "sources": [
+      "Original wording written for natal. Draws on standard Human Design practice for Gate 42; no external keynotes copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "daily.gate.43",
+    "kind": "daily-gate",
+    "tradition": "human-design",
+    "status": "reviewed",
+    "headline": "Hexagram 43, Guai",
+    "tension": "Something may click for you out of the blue, as Human Design says of Gate 43, while the room is still on the last point.",
+    "question": null,
+    "fact": "Today's {body} passes through gate {gate}.{line}.",
+    "evidenceSlots": [
+      "body",
+      "gate",
+      "line"
+    ],
+    "sources": [
+      "Original wording written for natal. Draws on standard Human Design practice for Gate 43; no external keynotes copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "daily.gate.44",
+    "kind": "daily-gate",
+    "tradition": "human-design",
+    "status": "reviewed",
+    "headline": "Hexagram 44, Gou",
+    "tension": "You may turn down a good job since the last one like it went bad; Human Design ties Gate 44 to memory, and this one might have been fine.",
+    "question": null,
+    "fact": "Today's {body} passes through gate {gate}.{line}.",
+    "evidenceSlots": [
+      "body",
+      "gate",
+      "line"
+    ],
+    "sources": [
+      "Original wording written for natal. Draws on standard Human Design practice for Gate 44; no external keynotes copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "daily.gate.45",
+    "kind": "daily-gate",
+    "tradition": "human-design",
+    "status": "reviewed",
+    "headline": "Hexagram 45, Cui",
+    "tension": "You may hold the money for the whole team; Human Design has Gate 45 gather in and share out, and someone can say a share was short.",
+    "question": null,
+    "fact": "Today's {body} passes through gate {gate}.{line}.",
+    "evidenceSlots": [
+      "body",
+      "gate",
+      "line"
+    ],
+    "sources": [
+      "Original wording written for natal. Draws on standard Human Design practice for Gate 45; no external keynotes copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "daily.gate.46",
+    "kind": "daily-gate",
+    "tradition": "human-design",
+    "status": "reviewed",
+    "headline": "Hexagram 46, Sheng",
+    "tension": "Clean sheets may be the best part of your day under Gate 46, which Human Design links with life in the body, aches and all.",
+    "question": null,
+    "fact": "Today's {body} passes through gate {gate}.{line}.",
+    "evidenceSlots": [
+      "body",
+      "gate",
+      "line"
+    ],
+    "sources": [
+      "Original wording written for natal. Draws on standard Human Design practice for Gate 46; no external keynotes copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "daily.gate.47",
+    "kind": "daily-gate",
+    "tradition": "human-design",
+    "status": "reviewed",
+    "headline": "Hexagram 47, Kun",
+    "tension": "You may read an old email again to see what it meant, since Human Design has Gate 47 make sense of the past at its own pace.",
+    "question": null,
+    "fact": "Today's {body} passes through gate {gate}.{line}.",
+    "evidenceSlots": [
+      "body",
+      "gate",
+      "line"
+    ],
+    "sources": [
+      "Original wording written for natal. Draws on standard Human Design practice for Gate 47; no external keynotes copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "daily.gate.48",
+    "kind": "daily-gate",
+    "tradition": "human-design",
+    "status": "reviewed",
+    "headline": "Hexagram 48, Jing",
+    "tension": "Six guides may seem too few before you boil an egg; Human Design links Gate 48 with depth, and with the fear of not knowing enough.",
+    "question": null,
+    "fact": "Today's {body} passes through gate {gate}.{line}.",
+    "evidenceSlots": [
+      "body",
+      "gate",
+      "line"
+    ],
+    "sources": [
+      "Original wording written for natal. Draws on standard Human Design practice for Gate 48; no external keynotes copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "daily.gate.49",
+    "kind": "daily-gate",
+    "tradition": "human-design",
+    "status": "reviewed",
+    "headline": "Hexagram 49, Ge",
+    "tension": "A broken promise may have you halfway out the door, for Human Design gives Gate 49 firm rules on what is fair.",
+    "question": null,
+    "fact": "Today's {body} passes through gate {gate}.{line}.",
+    "evidenceSlots": [
+      "body",
+      "gate",
+      "line"
+    ],
+    "sources": [
+      "Original wording written for natal. Draws on standard Human Design practice for Gate 49; no external keynotes copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "daily.gate.50",
+    "kind": "daily-gate",
+    "tradition": "human-design",
+    "status": "reviewed",
+    "headline": "Hexagram 50, Ding",
+    "tension": "You may be the one who reads the rules of the club; Human Design ties Gate 50 to care for a group, and few may thank you.",
+    "question": null,
+    "fact": "Today's {body} passes through gate {gate}.{line}.",
+    "evidenceSlots": [
+      "body",
+      "gate",
+      "line"
+    ],
+    "sources": [
+      "Original wording written for natal. Draws on standard Human Design practice for Gate 50; no external keynotes copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "daily.gate.51",
+    "kind": "daily-gate",
+    "tradition": "human-design",
+    "status": "reviewed",
+    "headline": "Hexagram 51, Zhen",
+    "tension": "Your train may be called off and you walk home, cross and a bit proud; Human Design gives Gate 51 to shock and what you do next.",
+    "question": null,
+    "fact": "Today's {body} passes through gate {gate}.{line}.",
+    "evidenceSlots": [
+      "body",
+      "gate",
+      "line"
+    ],
+    "sources": [
+      "Original wording written for natal. Draws on standard Human Design practice for Gate 51; no external keynotes copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "daily.gate.52",
+    "kind": "daily-gate",
+    "tradition": "human-design",
+    "status": "reviewed",
+    "headline": "Hexagram 52, Gen",
+    "tension": "One chair and one page may hold you all night, since Human Design links Gate 52 with sitting still, and your tea can go cold.",
+    "question": null,
+    "fact": "Today's {body} passes through gate {gate}.{line}.",
+    "evidenceSlots": [
+      "body",
+      "gate",
+      "line"
+    ],
+    "sources": [
+      "Original wording written for natal. Draws on standard Human Design practice for Gate 52; no external keynotes copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "daily.gate.53",
+    "kind": "daily-gate",
+    "tradition": "human-design",
+    "status": "reviewed",
+    "headline": "Hexagram 53, Jian",
+    "tension": "Seed packets may cover your table by dusk, since Human Design gives Gate 53 to starts, and the digging can wait and wait.",
+    "question": null,
+    "fact": "Today's {body} passes through gate {gate}.{line}.",
+    "evidenceSlots": [
+      "body",
+      "gate",
+      "line"
+    ],
+    "sources": [
+      "Original wording written for natal. Draws on standard Human Design practice for Gate 53; no external keynotes copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "daily.gate.54",
+    "kind": "daily-gate",
+    "tradition": "human-design",
+    "status": "reviewed",
+    "headline": "Hexagram 54, Gui Mei",
+    "tension": "You may know each name on the top floor, since Human Design ties Gate 54 to the drive to get on, and go blank on the one at the next desk.",
+    "question": null,
+    "fact": "Today's {body} passes through gate {gate}.{line}.",
+    "evidenceSlots": [
+      "body",
+      "gate",
+      "line"
+    ],
+    "sources": [
+      "Original wording written for natal. Draws on standard Human Design practice for Gate 54; no external keynotes copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "daily.gate.55",
+    "kind": "daily-gate",
+    "tradition": "human-design",
+    "status": "reviewed",
+    "headline": "Hexagram 55, Feng",
+    "tension": "A song in a shop may bring you to tears, and you may not know why; Human Design has moods come and go in Gate 55.",
+    "question": null,
+    "fact": "Today's {body} passes through gate {gate}.{line}.",
+    "evidenceSlots": [
+      "body",
+      "gate",
+      "line"
+    ],
+    "sources": [
+      "Original wording written for natal. Draws on standard Human Design practice for Gate 55; no external keynotes copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "daily.gate.56",
+    "kind": "daily-gate",
+    "tradition": "human-design",
+    "status": "reviewed",
+    "headline": "Hexagram 56, Lu",
+    "tension": "A trip for milk may turn into a tale when you tell it; Human Design links Gate 56 with stories, and you may have come home with no milk.",
+    "question": null,
+    "fact": "Today's {body} passes through gate {gate}.{line}.",
+    "evidenceSlots": [
+      "body",
+      "gate",
+      "line"
+    ],
+    "sources": [
+      "Original wording written for natal. Draws on standard Human Design practice for Gate 56; no external keynotes copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "daily.gate.57",
+    "kind": "daily-gate",
+    "tradition": "human-design",
+    "status": "reviewed",
+    "headline": "Hexagram 57, Xun",
+    "tension": "A hunch may prick the back of your neck, as Human Design says of Gate 57, and be gone before you act on it.",
+    "question": null,
+    "fact": "Today's {body} passes through gate {gate}.{line}.",
+    "evidenceSlots": [
+      "body",
+      "gate",
+      "line"
+    ],
+    "sources": [
+      "Original wording written for natal. Draws on standard Human Design practice for Gate 57; no external keynotes copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "daily.gate.58",
+    "kind": "daily-gate",
+    "tradition": "human-design",
+    "status": "reviewed",
+    "headline": "Hexagram 58, Dui",
+    "tension": "Human Design hears joy in Gate 58, the joy of making good things better, though the cook may have hoped you would just say thanks.",
+    "question": null,
+    "fact": "Today's {body} passes through gate {gate}.{line}.",
+    "evidenceSlots": [
+      "body",
+      "gate",
+      "line"
+    ],
+    "sources": [
+      "Original wording written for natal. Draws on standard Human Design practice for Gate 58; no external keynotes copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "daily.gate.59",
+    "kind": "daily-gate",
+    "tradition": "human-design",
+    "status": "reviewed",
+    "headline": "Hexagram 59, Huan",
+    "tension": "Small talk may get close sooner than you planned under Gate 59, where Human Design has walls come down, and it can feel like a lot.",
+    "question": null,
+    "fact": "Today's {body} passes through gate {gate}.{line}.",
+    "evidenceSlots": [
+      "body",
+      "gate",
+      "line"
+    ],
+    "sources": [
+      "Original wording written for natal. Draws on standard Human Design practice for Gate 59; no external keynotes copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "daily.gate.60",
+    "kind": "daily-gate",
+    "tradition": "human-design",
+    "status": "reviewed",
+    "headline": "Hexagram 60, Jie",
+    "tension": "You may make a fair supper from a bare shelf, and grumble all the while; Human Design has Gate 60 work within limits.",
+    "question": null,
+    "fact": "Today's {body} passes through gate {gate}.{line}.",
+    "evidenceSlots": [
+      "body",
+      "gate",
+      "line"
+    ],
+    "sources": [
+      "Original wording written for natal. Draws on standard Human Design practice for Gate 60; no external keynotes copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "daily.gate.61",
+    "kind": "daily-gate",
+    "tradition": "human-design",
+    "status": "reviewed",
+    "headline": "Hexagram 61, Zhong Fu",
+    "tension": "The tap may run cold on your hands while you wonder why we are here, since Human Design puts such questions in Gate 61.",
+    "question": null,
+    "fact": "Today's {body} passes through gate {gate}.{line}.",
+    "evidenceSlots": [
+      "body",
+      "gate",
+      "line"
+    ],
+    "sources": [
+      "Original wording written for natal. Draws on standard Human Design practice for Gate 61; no external keynotes copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "daily.gate.62",
+    "kind": "daily-gate",
+    "tradition": "human-design",
+    "status": "reviewed",
+    "headline": "Hexagram 62, Xiao Guo",
+    "tension": "Names, dates, and sizes may count for a lot with you; Human Design links Gate 62 with detail, though a friend may want the gist.",
+    "question": null,
+    "fact": "Today's {body} passes through gate {gate}.{line}.",
+    "evidenceSlots": [
+      "body",
+      "gate",
+      "line"
+    ],
+    "sources": [
+      "Original wording written for natal. Draws on standard Human Design practice for Gate 62; no external keynotes copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "daily.gate.63",
+    "kind": "daily-gate",
+    "tradition": "human-design",
+    "status": "reviewed",
+    "headline": "Hexagram 63, Ji Ji",
+    "tension": "You may read the small print twice today, for Human Design ties Gate 63 to checking, and a quick yes can take hours.",
+    "question": null,
+    "fact": "Today's {body} passes through gate {gate}.{line}.",
+    "evidenceSlots": [
+      "body",
+      "gate",
+      "line"
+    ],
+    "sources": [
+      "Original wording written for natal. Draws on standard Human Design practice for Gate 63; no external keynotes copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "daily.gate.64",
+    "kind": "daily-gate",
+    "tradition": "human-design",
+    "status": "reviewed",
+    "headline": "Hexagram 64, Wei Ji",
+    "tension": "Scenes from last year may wake you at three, out of order, since Human Design fills Gate 64 with pictures that don't yet add up.",
+    "question": null,
+    "fact": "Today's {body} passes through gate {gate}.{line}.",
+    "evidenceSlots": [
+      "body",
+      "gate",
+      "line"
+    ],
+    "sources": [
+      "Original wording written for natal. Draws on standard Human Design practice for Gate 64; no external keynotes copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  }
+]

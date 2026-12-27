@@ -1,0 +1,1118 @@
+[
+  {
+    "id": "hd.channel.1-8.em",
+    "kind": "hd-channel",
+    "tradition": "human-design",
+    "status": "reviewed",
+    "headline": "Channel 1–8",
+    "tension": "Your own way of doing things may get more of an audience when Channel 1–8 is complete. Human Design connects it with creative style that leads by example. Someone might ask where you found that coat, or want your eye on a poster. Being the one with taste can be flattering for an hour and a chore by evening.",
+    "question": null,
+    "byContext": {
+      "romantic": "How does Channel 1–8 (G Center–Throat Center) show up in daily routines between you?",
+      "friend": "Where does Channel 1–8 make shared plans or talks click easily?",
+      "family": "How does Channel 1–8 shape roles or habits inside the family?",
+      "cofounder": "Which part of the team's work fits Channel 1–8 best?"
+    },
+    "fact": "Channel 1-8 links the G Center and Throat when gate {gateA} ({sourceA}) meets gate {gateB} ({sourceB}).",
+    "evidenceSlots": [
+      "gateA",
+      "sourceA",
+      "gateB",
+      "sourceB"
+    ],
+    "uncertaintyNote": "When a birth time is unknown and a gate sits near a boundary, this channel link is marked time-sensitive and may shift across the day.",
+    "sources": [
+      "Original wording written for natal describing paired center connections; no external keynotes copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "hd.channel.2-14.em",
+    "kind": "hd-channel",
+    "tradition": "human-design",
+    "status": "reviewed",
+    "headline": "Channel 2–14",
+    "tension": "Human Design ties Channel 2–14 to energy that knows its direction before anyone can explain it. Help may turn up when the channel comes together: a ride, a loan, a spare pair of hands. The work itself can carry you along. A good offer that points the wrong way may be hard to turn down, and harder to explain.",
+    "question": null,
+    "byContext": {
+      "romantic": "How does Channel 2–14 (G Center–Sacral Center) show up in daily routines between you?",
+      "friend": "Where does Channel 2–14 make shared plans or talks click easily?",
+      "family": "How does Channel 2–14 shape roles or habits inside the family?",
+      "cofounder": "Which part of the team's work fits Channel 2–14 best?"
+    },
+    "fact": "Channel 2-14 links the G Center and Sacral when gate {gateA} ({sourceA}) meets gate {gateB} ({sourceB}).",
+    "evidenceSlots": [
+      "gateA",
+      "sourceA",
+      "gateB",
+      "sourceB"
+    ],
+    "uncertaintyNote": "When a birth time is unknown and a gate sits near a boundary, this channel link is marked time-sensitive and may shift across the day.",
+    "sources": [
+      "Original wording written for natal describing paired center connections; no external keynotes copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "hd.channel.3-60.em",
+    "kind": "hd-channel",
+    "tradition": "human-design",
+    "status": "reviewed",
+    "headline": "Channel 3–60",
+    "tension": "Something stuck may come loose around Channel 3–60. In Human Design it stands for change that arrives in jumps, after a stretch when nothing seems to move. An old room, or an old rule, may turn out to have a new use. Waiting for the jump can make you short-tempered, and pushing rarely hurries it.",
+    "question": null,
+    "byContext": {
+      "romantic": "How does Channel 3–60 (Sacral Center–Root Center) show up in daily routines between you?",
+      "friend": "Where does Channel 3–60 make shared plans or talks click easily?",
+      "family": "How does Channel 3–60 shape roles or habits inside the family?",
+      "cofounder": "Which part of the team's work fits Channel 3–60 best?"
+    },
+    "fact": "Channel 3-60 links the Sacral and Root when gate {gateA} ({sourceA}) meets gate {gateB} ({sourceB}).",
+    "evidenceSlots": [
+      "gateA",
+      "sourceA",
+      "gateB",
+      "sourceB"
+    ],
+    "uncertaintyNote": "When a birth time is unknown and a gate sits near a boundary, this channel link is marked time-sensitive and may shift across the day.",
+    "sources": [
+      "Original wording written for natal describing paired center connections; no external keynotes copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "hd.channel.4-63.em",
+    "kind": "hd-channel",
+    "tradition": "human-design",
+    "status": "reviewed",
+    "headline": "Channel 4–63",
+    "tension": "\"But how do we know\" may come up a lot with Channel 4–63 active. Human Design links it with doubt, and with the logic that tries to answer it. A claim may get checked, prices compared, or a theory taken apart over dinner. Useful as that can be, anyone who wanted a simple yes from you may feel cross-examined.",
+    "question": null,
+    "byContext": {
+      "romantic": "How does Channel 4–63 (Ajna Center–Head Center) show up in daily routines between you?",
+      "friend": "Where does Channel 4–63 make shared plans or talks click easily?",
+      "family": "How does Channel 4–63 shape roles or habits inside the family?",
+      "cofounder": "Which part of the team's work fits Channel 4–63 best?"
+    },
+    "fact": "Channel 4-63 links the Ajna and Head when gate {gateA} ({sourceA}) meets gate {gateB} ({sourceB}).",
+    "evidenceSlots": [
+      "gateA",
+      "sourceA",
+      "gateB",
+      "sourceB"
+    ],
+    "uncertaintyNote": "When a birth time is unknown and a gate sits near a boundary, this channel link is marked time-sensitive and may shift across the day.",
+    "sources": [
+      "Original wording written for natal describing paired center connections; no external keynotes copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "hd.channel.5-15.em",
+    "kind": "hd-channel",
+    "tradition": "human-design",
+    "status": "reviewed",
+    "headline": "Channel 5–15",
+    "tension": "Daily timing is the business of Channel 5–15, which Human Design links with routine on one side and a love of variety on the other. Mealtimes, bedtimes, and who is late may matter more to you. A day can find its rhythm and carry you along. When the beats don't match, you may feel rushed by someone who feels kept waiting.",
+    "question": null,
+    "byContext": {
+      "romantic": "How does Channel 5–15 (Sacral Center–G Center) show up in daily routines between you?",
+      "friend": "Where does Channel 5–15 make shared plans or talks click easily?",
+      "family": "How does Channel 5–15 shape roles or habits inside the family?",
+      "cofounder": "Which part of the team's work fits Channel 5–15 best?"
+    },
+    "fact": "Channel 5-15 links the Sacral and G Center when gate {gateA} ({sourceA}) meets gate {gateB} ({sourceB}).",
+    "evidenceSlots": [
+      "gateA",
+      "sourceA",
+      "gateB",
+      "sourceB"
+    ],
+    "uncertaintyNote": "When a birth time is unknown and a gate sits near a boundary, this channel link is marked time-sensitive and may shift across the day.",
+    "sources": [
+      "Original wording written for natal describing paired center connections; no external keynotes copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "hd.channel.6-59.em",
+    "kind": "hd-channel",
+    "tradition": "human-design",
+    "status": "reviewed",
+    "headline": "Channel 6–59",
+    "tension": "Human Design calls Channel 6–59 the channel of closeness, and ties it to starting things with other people, from families to firms. Distance can shrink quickly where it is at work. You may find yourself telling a near stranger about your childhood. Mood sets the timing here, so the same openness can be gone by morning.",
+    "question": null,
+    "byContext": {
+      "romantic": "How does Channel 6–59 (Solar Plexus–Sacral Center) show up in daily routines between you?",
+      "friend": "Where does Channel 6–59 make shared plans or talks click easily?",
+      "family": "How does Channel 6–59 shape roles or habits inside the family?",
+      "cofounder": "Which part of the team's work fits Channel 6–59 best?"
+    },
+    "fact": "Channel 6-59 links the Solar Plexus and Sacral when gate {gateA} ({sourceA}) meets gate {gateB} ({sourceB}).",
+    "evidenceSlots": [
+      "gateA",
+      "sourceA",
+      "gateB",
+      "sourceB"
+    ],
+    "uncertaintyNote": "When a birth time is unknown and a gate sits near a boundary, this channel link is marked time-sensitive and may shift across the day.",
+    "sources": [
+      "Original wording written for natal describing paired center connections; no external keynotes copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "hd.channel.7-31.em",
+    "kind": "hd-channel",
+    "tradition": "human-design",
+    "status": "reviewed",
+    "headline": "Channel 7–31",
+    "tension": "Which way to go is the question Channel 7–31 may raise, and people may look around for someone to answer it. Human Design links it with leading by consent, for as long as others want it. You may be handed the map, or find you trust the person holding it. Without that trust, a suggestion can sound like an order.",
+    "question": null,
+    "byContext": {
+      "romantic": "How does Channel 7–31 (G Center–Throat Center) show up in daily routines between you?",
+      "friend": "Where does Channel 7–31 make shared plans or talks click easily?",
+      "family": "How does Channel 7–31 shape roles or habits inside the family?",
+      "cofounder": "Which part of the team's work fits Channel 7–31 best?"
+    },
+    "fact": "Channel 7-31 links the G Center and Throat when gate {gateA} ({sourceA}) meets gate {gateB} ({sourceB}).",
+    "evidenceSlots": [
+      "gateA",
+      "sourceA",
+      "gateB",
+      "sourceB"
+    ],
+    "uncertaintyNote": "When a birth time is unknown and a gate sits near a boundary, this channel link is marked time-sensitive and may shift across the day.",
+    "sources": [
+      "Original wording written for natal describing paired center connections; no external keynotes copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "hd.channel.9-52.em",
+    "kind": "hd-channel",
+    "tradition": "human-design",
+    "status": "reviewed",
+    "headline": "Channel 9–52",
+    "tension": "Sitting still may come easier with Channel 9–52 complete. Human Design reads it as concentration, the kind that sorts a jar of screws by size. You might finish a form, a puzzle, or a long chapter in one go. The details can take over, too, and a whole day may go to the smallest part of the job.",
+    "question": null,
+    "byContext": {
+      "romantic": "How does Channel 9–52 (Sacral Center–Root Center) show up in daily routines between you?",
+      "friend": "Where does Channel 9–52 make shared plans or talks click easily?",
+      "family": "How does Channel 9–52 shape roles or habits inside the family?",
+      "cofounder": "Which part of the team's work fits Channel 9–52 best?"
+    },
+    "fact": "Channel 9-52 links the Sacral and Root when gate {gateA} ({sourceA}) meets gate {gateB} ({sourceB}).",
+    "evidenceSlots": [
+      "gateA",
+      "sourceA",
+      "gateB",
+      "sourceB"
+    ],
+    "uncertaintyNote": "When a birth time is unknown and a gate sits near a boundary, this channel link is marked time-sensitive and may shift across the day.",
+    "sources": [
+      "Original wording written for natal describing paired center connections; no external keynotes copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "hd.channel.10-20.em",
+    "kind": "hd-channel",
+    "tradition": "human-design",
+    "status": "reviewed",
+    "headline": "Channel 10–20",
+    "tension": "Acting like yourself, now and without rehearsal, is the theme Human Design gives Channel 10–20. With it complete, you may speak up sooner and explain yourself less. Others can find that refreshing. It may also mean a frank remark at a funeral lunch, because it felt true and you hadn't looked around the room.",
+    "question": null,
+    "byContext": {
+      "romantic": "How does Channel 10–20 (G Center–Throat Center) show up in daily routines between you?",
+      "friend": "Where does Channel 10–20 make shared plans or talks click easily?",
+      "family": "How does Channel 10–20 shape roles or habits inside the family?",
+      "cofounder": "Which part of the team's work fits Channel 10–20 best?"
+    },
+    "fact": "Channel 10-20 links the G Center and Throat when gate {gateA} ({sourceA}) meets gate {gateB} ({sourceB}).",
+    "evidenceSlots": [
+      "gateA",
+      "sourceA",
+      "gateB",
+      "sourceB"
+    ],
+    "uncertaintyNote": "When a birth time is unknown and a gate sits near a boundary, this channel link is marked time-sensitive and may shift across the day.",
+    "sources": [
+      "Original wording written for natal describing paired center connections; no external keynotes copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "hd.channel.10-34.em",
+    "kind": "hd-channel",
+    "tradition": "human-design",
+    "status": "reviewed",
+    "headline": "Channel 10–34",
+    "tension": "Independence runs high in Channel 10–34. Human Design links it with going your own way, and with the energy to keep at it. You may drop a plan that no longer feels like yours, and do more in an afternoon than you did all week. Anyone who was counting on the old plan can feel left on the platform.",
+    "question": null,
+    "byContext": {
+      "romantic": "How does Channel 10–34 (G Center–Sacral Center) show up in daily routines between you?",
+      "friend": "Where does Channel 10–34 make shared plans or talks click easily?",
+      "family": "How does Channel 10–34 shape roles or habits inside the family?",
+      "cofounder": "Which part of the team's work fits Channel 10–34 best?"
+    },
+    "fact": "Channel 10-34 links the G Center and Sacral when gate {gateA} ({sourceA}) meets gate {gateB} ({sourceB}).",
+    "evidenceSlots": [
+      "gateA",
+      "sourceA",
+      "gateB",
+      "sourceB"
+    ],
+    "uncertaintyNote": "When a birth time is unknown and a gate sits near a boundary, this channel link is marked time-sensitive and may shift across the day.",
+    "sources": [
+      "Original wording written for natal describing paired center connections; no external keynotes copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "hd.channel.10-57.em",
+    "kind": "hd-channel",
+    "tradition": "human-design",
+    "status": "reviewed",
+    "headline": "Channel 10–57",
+    "tension": "Small comforts may stand out around Channel 10–57: the safer seat, the softer light, the better way home. In Human Design, it joins instinct to how you carry yourself. You may know at once whether a place suits you. Explaining that to whoever booked the hotel can be awkward, since the feeling seldom comes with reasons.",
+    "question": null,
+    "byContext": {
+      "romantic": "How does Channel 10–57 (G Center–Spleen Center) show up in daily routines between you?",
+      "friend": "Where does Channel 10–57 make shared plans or talks click easily?",
+      "family": "How does Channel 10–57 shape roles or habits inside the family?",
+      "cofounder": "Which part of the team's work fits Channel 10–57 best?"
+    },
+    "fact": "Channel 10-57 links the G Center and Spleen when gate {gateA} ({sourceA}) meets gate {gateB} ({sourceB}).",
+    "evidenceSlots": [
+      "gateA",
+      "sourceA",
+      "gateB",
+      "sourceB"
+    ],
+    "uncertaintyNote": "When a birth time is unknown and a gate sits near a boundary, this channel link is marked time-sensitive and may shift across the day.",
+    "sources": [
+      "Original wording written for natal describing paired center connections; no external keynotes copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "hd.channel.11-56.em",
+    "kind": "hd-channel",
+    "tradition": "human-design",
+    "status": "reviewed",
+    "headline": "Channel 11–56",
+    "tension": "Stories tend to come out when Channel 11–56 is complete. Human Design links it with ideas, images, and a taste for telling them. You may start with one memory and still be going when the plates are cold. Facts can improve a little in the telling, and a listener who wanted the short version may start looking at the clock.",
+    "question": null,
+    "byContext": {
+      "romantic": "How does Channel 11–56 (Ajna Center–Throat Center) show up in daily routines between you?",
+      "friend": "Where does Channel 11–56 make shared plans or talks click easily?",
+      "family": "How does Channel 11–56 shape roles or habits inside the family?",
+      "cofounder": "Which part of the team's work fits Channel 11–56 best?"
+    },
+    "fact": "Channel 11-56 links the Ajna and Throat when gate {gateA} ({sourceA}) meets gate {gateB} ({sourceB}).",
+    "evidenceSlots": [
+      "gateA",
+      "sourceA",
+      "gateB",
+      "sourceB"
+    ],
+    "uncertaintyNote": "When a birth time is unknown and a gate sits near a boundary, this channel link is marked time-sensitive and may shift across the day.",
+    "sources": [
+      "Original wording written for natal describing paired center connections; no external keynotes copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "hd.channel.12-22.em",
+    "kind": "hd-channel",
+    "tradition": "human-design",
+    "status": "reviewed",
+    "headline": "Channel 12–22",
+    "tension": "Charm may come and go with Channel 12–22. Human Design ties it to speech that waits on mood. You may hear a song and have to tell someone, or find the words for a thank-you note that has waited for months. When the mood moves on, a call you promised to make can feel like heavy lifting.",
+    "question": null,
+    "byContext": {
+      "romantic": "How does Channel 12–22 (Throat Center–Solar Plexus) show up in daily routines between you?",
+      "friend": "Where does Channel 12–22 make shared plans or talks click easily?",
+      "family": "How does Channel 12–22 shape roles or habits inside the family?",
+      "cofounder": "Which part of the team's work fits Channel 12–22 best?"
+    },
+    "fact": "Channel 12-22 links the Throat and Solar Plexus when gate {gateA} ({sourceA}) meets gate {gateB} ({sourceB}).",
+    "evidenceSlots": [
+      "gateA",
+      "sourceA",
+      "gateB",
+      "sourceB"
+    ],
+    "uncertaintyNote": "When a birth time is unknown and a gate sits near a boundary, this channel link is marked time-sensitive and may shift across the day.",
+    "sources": [
+      "Original wording written for natal describing paired center connections; no external keynotes copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "hd.channel.13-33.em",
+    "kind": "hd-channel",
+    "tradition": "human-design",
+    "status": "reviewed",
+    "headline": "Channel 13–33",
+    "tension": "Listening, keeping, and later sharing what the past has taught: that is Channel 13–33 in Human Design. \"Remember when\" may start a good many talks. You may hear a family story that is new to you, or tell one at last. Something told in confidence can weigh on you afterward, with no one to pass it to.",
+    "question": null,
+    "byContext": {
+      "romantic": "How does Channel 13–33 (G Center–Throat Center) show up in daily routines between you?",
+      "friend": "Where does Channel 13–33 make shared plans or talks click easily?",
+      "family": "How does Channel 13–33 shape roles or habits inside the family?",
+      "cofounder": "Which part of the team's work fits Channel 13–33 best?"
+    },
+    "fact": "Channel 13-33 links the G Center and Throat when gate {gateA} ({sourceA}) meets gate {gateB} ({sourceB}).",
+    "evidenceSlots": [
+      "gateA",
+      "sourceA",
+      "gateB",
+      "sourceB"
+    ],
+    "uncertaintyNote": "When a birth time is unknown and a gate sits near a boundary, this channel link is marked time-sensitive and may shift across the day.",
+    "sources": [
+      "Original wording written for natal describing paired center connections; no external keynotes copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "hd.channel.16-48.em",
+    "kind": "hd-channel",
+    "tradition": "human-design",
+    "status": "reviewed",
+    "headline": "Channel 16–48",
+    "tension": "Rehearsal can be a pleasure with Channel 16–48 in play. Human Design joins depth to skill here, and says talent grows by going over the same ground. You may run through a song or a sales pitch eleven times and enjoy the tenth. Someone who thought it was good the first time can lose patience.",
+    "question": null,
+    "byContext": {
+      "romantic": "How does Channel 16–48 (Throat Center–Spleen Center) show up in daily routines between you?",
+      "friend": "Where does Channel 16–48 make shared plans or talks click easily?",
+      "family": "How does Channel 16–48 shape roles or habits inside the family?",
+      "cofounder": "Which part of the team's work fits Channel 16–48 best?"
+    },
+    "fact": "Channel 16-48 links the Throat and Spleen when gate {gateA} ({sourceA}) meets gate {gateB} ({sourceB}).",
+    "evidenceSlots": [
+      "gateA",
+      "sourceA",
+      "gateB",
+      "sourceB"
+    ],
+    "uncertaintyNote": "When a birth time is unknown and a gate sits near a boundary, this channel link is marked time-sensitive and may shift across the day.",
+    "sources": [
+      "Original wording written for natal describing paired center connections; no external keynotes copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "hd.channel.17-62.em",
+    "kind": "hd-channel",
+    "tradition": "human-design",
+    "status": "reviewed",
+    "headline": "Channel 17–62",
+    "tension": "Opinions may arrive with footnotes around Channel 17–62. Human Design links it with a view of how things fit, and with the details to defend it. A route may get planned to the minute, or a tax rule explained so that it finally makes sense to you. All those facts can make a simple chat feel like a meeting.",
+    "question": null,
+    "byContext": {
+      "romantic": "How does Channel 17–62 (Ajna Center–Throat Center) show up in daily routines between you?",
+      "friend": "Where does Channel 17–62 make shared plans or talks click easily?",
+      "family": "How does Channel 17–62 shape roles or habits inside the family?",
+      "cofounder": "Which part of the team's work fits Channel 17–62 best?"
+    },
+    "fact": "Channel 17-62 links the Ajna and Throat when gate {gateA} ({sourceA}) meets gate {gateB} ({sourceB}).",
+    "evidenceSlots": [
+      "gateA",
+      "sourceA",
+      "gateB",
+      "sourceB"
+    ],
+    "uncertaintyNote": "When a birth time is unknown and a gate sits near a boundary, this channel link is marked time-sensitive and may shift across the day.",
+    "sources": [
+      "Original wording written for natal describing paired center connections; no external keynotes copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "hd.channel.18-58.em",
+    "kind": "hd-channel",
+    "tradition": "human-design",
+    "status": "reviewed",
+    "headline": "Channel 18–58",
+    "tension": "What could be better tends to catch your eye when Channel 18–58 is complete. Human Design ties it to a love of improving things, and says the joy is in the work itself. A bicycle, a budget, or a speech may come out better for it. Turned on a person, the same attention can hurt, however good the advice is.",
+    "question": null,
+    "byContext": {
+      "romantic": "How does Channel 18–58 (Spleen Center–Root Center) show up in daily routines between you?",
+      "friend": "Where does Channel 18–58 make shared plans or talks click easily?",
+      "family": "How does Channel 18–58 shape roles or habits inside the family?",
+      "cofounder": "Which part of the team's work fits Channel 18–58 best?"
+    },
+    "fact": "Channel 18-58 links the Spleen and Root when gate {gateA} ({sourceA}) meets gate {gateB} ({sourceB}).",
+    "evidenceSlots": [
+      "gateA",
+      "sourceA",
+      "gateB",
+      "sourceB"
+    ],
+    "uncertaintyNote": "When a birth time is unknown and a gate sits near a boundary, this channel link is marked time-sensitive and may shift across the day.",
+    "sources": [
+      "Original wording written for natal describing paired center connections; no external keynotes copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "hd.channel.19-49.em",
+    "kind": "hd-channel",
+    "tradition": "human-design",
+    "status": "reviewed",
+    "headline": "Channel 19–49",
+    "tension": "Who is in and who is out may feel important under Channel 19–49. Human Design connects it with need, loyalty, and the terms on which people stay together. You may bring up a fairer way to split the bill, or ask for something you usually go without. Being left off one email can feel much larger than it looks on paper.",
+    "question": null,
+    "byContext": {
+      "romantic": "How does Channel 19–49 (Root Center–Solar Plexus) show up in daily routines between you?",
+      "friend": "Where does Channel 19–49 make shared plans or talks click easily?",
+      "family": "How does Channel 19–49 shape roles or habits inside the family?",
+      "cofounder": "Which part of the team's work fits Channel 19–49 best?"
+    },
+    "fact": "Channel 19-49 links the Root and Solar Plexus when gate {gateA} ({sourceA}) meets gate {gateB} ({sourceB}).",
+    "evidenceSlots": [
+      "gateA",
+      "sourceA",
+      "gateB",
+      "sourceB"
+    ],
+    "uncertaintyNote": "When a birth time is unknown and a gate sits near a boundary, this channel link is marked time-sensitive and may shift across the day.",
+    "sources": [
+      "Original wording written for natal describing paired center connections; no external keynotes copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "hd.channel.20-34.em",
+    "kind": "hd-channel",
+    "tradition": "human-design",
+    "status": "reviewed",
+    "headline": "Channel 20–34",
+    "tension": "Hands may be busy before there is a plan. Human Design describes Channel 20–34 as energy turned straight into doing. You may clear a garage, cook for twelve, or answer every email in an hour. It can be a good kind of busy, though a friend who came over to talk may end up holding one end of a sofa.",
+    "question": null,
+    "byContext": {
+      "romantic": "How does Channel 20–34 (Throat Center–Sacral Center) show up in daily routines between you?",
+      "friend": "Where does Channel 20–34 make shared plans or talks click easily?",
+      "family": "How does Channel 20–34 shape roles or habits inside the family?",
+      "cofounder": "Which part of the team's work fits Channel 20–34 best?"
+    },
+    "fact": "Channel 20-34 links the Throat and Sacral when gate {gateA} ({sourceA}) meets gate {gateB} ({sourceB}).",
+    "evidenceSlots": [
+      "gateA",
+      "sourceA",
+      "gateB",
+      "sourceB"
+    ],
+    "uncertaintyNote": "When a birth time is unknown and a gate sits near a boundary, this channel link is marked time-sensitive and may shift across the day.",
+    "sources": [
+      "Original wording written for natal describing paired center connections; no external keynotes copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "hd.channel.20-57.em",
+    "kind": "hd-channel",
+    "tradition": "human-design",
+    "status": "reviewed",
+    "headline": "Channel 20–57",
+    "tension": "Quick knowing is what Human Design gives Channel 20–57, where a hunch goes straight into words. With it complete, you may say no before you have heard the whole offer. Often the body seems to notice first. A snap answer can cut someone off mid-sentence, and it may sound surer than you feel an hour later.",
+    "question": null,
+    "byContext": {
+      "romantic": "How does Channel 20–57 (Throat Center–Spleen Center) show up in daily routines between you?",
+      "friend": "Where does Channel 20–57 make shared plans or talks click easily?",
+      "family": "How does Channel 20–57 shape roles or habits inside the family?",
+      "cofounder": "Which part of the team's work fits Channel 20–57 best?"
+    },
+    "fact": "Channel 20-57 links the Throat and Spleen when gate {gateA} ({sourceA}) meets gate {gateB} ({sourceB}).",
+    "evidenceSlots": [
+      "gateA",
+      "sourceA",
+      "gateB",
+      "sourceB"
+    ],
+    "uncertaintyNote": "When a birth time is unknown and a gate sits near a boundary, this channel link is marked time-sensitive and may shift across the day.",
+    "sources": [
+      "Original wording written for natal describing paired center connections; no external keynotes copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "hd.channel.21-45.em",
+    "kind": "hd-channel",
+    "tradition": "human-design",
+    "status": "reviewed",
+    "headline": "Channel 21–45",
+    "tension": "Sooner or later, Channel 21–45 may bring up the question of who pays. Human Design links it with money, property, and who looks after them. You may sort out a budget, or take charge of a family sale. Two firm grips on one wallet can make for a long evening, and having no say at all may make for a longer one.",
+    "question": null,
+    "byContext": {
+      "romantic": "How does Channel 21–45 (Heart Center–Throat Center) show up in daily routines between you?",
+      "friend": "Where does Channel 21–45 make shared plans or talks click easily?",
+      "family": "How does Channel 21–45 shape roles or habits inside the family?",
+      "cofounder": "Which part of the team's work fits Channel 21–45 best?"
+    },
+    "fact": "Channel 21-45 links the Heart and Throat when gate {gateA} ({sourceA}) meets gate {gateB} ({sourceB}).",
+    "evidenceSlots": [
+      "gateA",
+      "sourceA",
+      "gateB",
+      "sourceB"
+    ],
+    "uncertaintyNote": "When a birth time is unknown and a gate sits near a boundary, this channel link is marked time-sensitive and may shift across the day.",
+    "sources": [
+      "Original wording written for natal describing paired center connections; no external keynotes copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "hd.channel.23-43.em",
+    "kind": "hd-channel",
+    "tradition": "human-design",
+    "status": "reviewed",
+    "headline": "Channel 23–43",
+    "tension": "New thoughts may come out sideways when Channel 23–43 is active. Human Design ties it to private insight looking for plain words. You might explain an idea that makes perfect sense to you and watch someone frown. A week later they may repeat it back as if it were obvious, which can sting a little.",
+    "question": null,
+    "byContext": {
+      "romantic": "How does Channel 23–43 (Throat Center–Ajna Center) show up in daily routines between you?",
+      "friend": "Where does Channel 23–43 make shared plans or talks click easily?",
+      "family": "How does Channel 23–43 shape roles or habits inside the family?",
+      "cofounder": "Which part of the team's work fits Channel 23–43 best?"
+    },
+    "fact": "Channel 23-43 links the Throat and Ajna when gate {gateA} ({sourceA}) meets gate {gateB} ({sourceB}).",
+    "evidenceSlots": [
+      "gateA",
+      "sourceA",
+      "gateB",
+      "sourceB"
+    ],
+    "uncertaintyNote": "When a birth time is unknown and a gate sits near a boundary, this channel link is marked time-sensitive and may shift across the day.",
+    "sources": [
+      "Original wording written for natal describing paired center connections; no external keynotes copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "hd.channel.24-61.em",
+    "kind": "hd-channel",
+    "tradition": "human-design",
+    "status": "reviewed",
+    "headline": "Channel 24–61",
+    "tension": "Mysteries can take up a good deal of room around Channel 24–61. Human Design describes it as a mind going back to the same unknown until something gives. You may talk half the night about where the soul goes, or why an uncle left. Rest can be hard to come by while the question is still open.",
+    "question": null,
+    "byContext": {
+      "romantic": "How does Channel 24–61 (Ajna Center–Head Center) show up in daily routines between you?",
+      "friend": "Where does Channel 24–61 make shared plans or talks click easily?",
+      "family": "How does Channel 24–61 shape roles or habits inside the family?",
+      "cofounder": "Which part of the team's work fits Channel 24–61 best?"
+    },
+    "fact": "Channel 24-61 links the Ajna and Head when gate {gateA} ({sourceA}) meets gate {gateB} ({sourceB}).",
+    "evidenceSlots": [
+      "gateA",
+      "sourceA",
+      "gateB",
+      "sourceB"
+    ],
+    "uncertaintyNote": "When a birth time is unknown and a gate sits near a boundary, this channel link is marked time-sensitive and may shift across the day.",
+    "sources": [
+      "Original wording written for natal describing paired center connections; no external keynotes copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "hd.channel.25-51.em",
+    "kind": "hd-channel",
+    "tradition": "human-design",
+    "status": "reviewed",
+    "headline": "Channel 25–51",
+    "tension": "A dare may be harder to refuse with Channel 25–51 complete. In Human Design it joins willpower to the sense of self, and tells of people changed by a shock. You may enter a race on a whim, or bid against a stranger at an auction. The rush can pass quickly and leave you with a lamp you didn't need.",
+    "question": null,
+    "byContext": {
+      "romantic": "How does Channel 25–51 (G Center–Heart Center) show up in daily routines between you?",
+      "friend": "Where does Channel 25–51 make shared plans or talks click easily?",
+      "family": "How does Channel 25–51 shape roles or habits inside the family?",
+      "cofounder": "Which part of the team's work fits Channel 25–51 best?"
+    },
+    "fact": "Channel 25-51 links the G Center and Heart when gate {gateA} ({sourceA}) meets gate {gateB} ({sourceB}).",
+    "evidenceSlots": [
+      "gateA",
+      "sourceA",
+      "gateB",
+      "sourceB"
+    ],
+    "uncertaintyNote": "When a birth time is unknown and a gate sits near a boundary, this channel link is marked time-sensitive and may shift across the day.",
+    "sources": [
+      "Original wording written for natal describing paired center connections; no external keynotes copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "hd.channel.26-44.em",
+    "kind": "hd-channel",
+    "tradition": "human-design",
+    "status": "reviewed",
+    "headline": "Channel 26–44",
+    "tension": "The right pitch at the right time belongs to Channel 26–44. Human Design ties it to memory, persuasion, and a sense of what someone may want before they ask. You may sell the old car by lunch, or talk a relative into a checkup. It can be awkward to find out afterward that you were the one being sold to.",
+    "question": null,
+    "byContext": {
+      "romantic": "How does Channel 26–44 (Heart Center–Spleen Center) show up in daily routines between you?",
+      "friend": "Where does Channel 26–44 make shared plans or talks click easily?",
+      "family": "How does Channel 26–44 shape roles or habits inside the family?",
+      "cofounder": "Which part of the team's work fits Channel 26–44 best?"
+    },
+    "fact": "Channel 26-44 links the Heart and Spleen when gate {gateA} ({sourceA}) meets gate {gateB} ({sourceB}).",
+    "evidenceSlots": [
+      "gateA",
+      "sourceA",
+      "gateB",
+      "sourceB"
+    ],
+    "uncertaintyNote": "When a birth time is unknown and a gate sits near a boundary, this channel link is marked time-sensitive and may shift across the day.",
+    "sources": [
+      "Original wording written for natal describing paired center connections; no external keynotes copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "hd.channel.27-50.em",
+    "kind": "hd-channel",
+    "tradition": "human-design",
+    "status": "reviewed",
+    "headline": "Channel 27–50",
+    "tension": "Someone may need looking after, and under Channel 27–50 you may be quick to see who. Human Design links it with nourishment, and with the values a household runs on. Soup may appear, and homework get checked. Care can turn into rules without anyone noticing, and a grown adult may not want to be told to wear a hat.",
+    "question": null,
+    "byContext": {
+      "romantic": "How does Channel 27–50 (Sacral Center–Spleen Center) show up in daily routines between you?",
+      "friend": "Where does Channel 27–50 make shared plans or talks click easily?",
+      "family": "How does Channel 27–50 shape roles or habits inside the family?",
+      "cofounder": "Which part of the team's work fits Channel 27–50 best?"
+    },
+    "fact": "Channel 27-50 links the Sacral and Spleen when gate {gateA} ({sourceA}) meets gate {gateB} ({sourceB}).",
+    "evidenceSlots": [
+      "gateA",
+      "sourceA",
+      "gateB",
+      "sourceB"
+    ],
+    "uncertaintyNote": "When a birth time is unknown and a gate sits near a boundary, this channel link is marked time-sensitive and may shift across the day.",
+    "sources": [
+      "Original wording written for natal describing paired center connections; no external keynotes copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "hd.channel.28-38.em",
+    "kind": "hd-channel",
+    "tradition": "human-design",
+    "status": "reviewed",
+    "headline": "Channel 28–38",
+    "tension": "Stubbornness can have a purpose in Channel 28–38. Human Design reads it as a willingness to fight for whatever makes life worth the trouble. You may back a lost cause, or find an ally who argues as hard as you do. With no cause around, the fight can land on the nearest person, or on how to load the dishwasher.",
+    "question": null,
+    "byContext": {
+      "romantic": "How does Channel 28–38 (Spleen Center–Root Center) show up in daily routines between you?",
+      "friend": "Where does Channel 28–38 make shared plans or talks click easily?",
+      "family": "How does Channel 28–38 shape roles or habits inside the family?",
+      "cofounder": "Which part of the team's work fits Channel 28–38 best?"
+    },
+    "fact": "Channel 28-38 links the Spleen and Root when gate {gateA} ({sourceA}) meets gate {gateB} ({sourceB}).",
+    "evidenceSlots": [
+      "gateA",
+      "sourceA",
+      "gateB",
+      "sourceB"
+    ],
+    "uncertaintyNote": "When a birth time is unknown and a gate sits near a boundary, this channel link is marked time-sensitive and may shift across the day.",
+    "sources": [
+      "Original wording written for natal describing paired center connections; no external keynotes copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "hd.channel.29-46.em",
+    "kind": "hd-channel",
+    "tradition": "human-design",
+    "status": "reviewed",
+    "headline": "Channel 29–46",
+    "tension": "Saying yes and then finding out what you agreed to is a fair picture of Channel 29–46. Human Design links it with throwing your whole self in, body first. You may stay late to help, or find yourself on a committee by dessert. Some of it can be wonderful, and some of it you may be too tired to judge.",
+    "question": null,
+    "byContext": {
+      "romantic": "How does Channel 29–46 (Sacral Center–G Center) show up in daily routines between you?",
+      "friend": "Where does Channel 29–46 make shared plans or talks click easily?",
+      "family": "How does Channel 29–46 shape roles or habits inside the family?",
+      "cofounder": "Which part of the team's work fits Channel 29–46 best?"
+    },
+    "fact": "Channel 29-46 links the Sacral and G Center when gate {gateA} ({sourceA}) meets gate {gateB} ({sourceB}).",
+    "evidenceSlots": [
+      "gateA",
+      "sourceA",
+      "gateB",
+      "sourceB"
+    ],
+    "uncertaintyNote": "When a birth time is unknown and a gate sits near a boundary, this channel link is marked time-sensitive and may shift across the day.",
+    "sources": [
+      "Original wording written for natal describing paired center connections; no external keynotes copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "hd.channel.30-41.em",
+    "kind": "hd-channel",
+    "tradition": "human-design",
+    "status": "reviewed",
+    "headline": "Channel 30–41",
+    "tension": "Daydreams may get louder around Channel 30–41. Human Design gives it to desire and the start of new experiences. You may find yourself pricing boats, or picturing a life in another town by the second drink. The wish can be so strong that it seems like a decision, and by morning it may only be a wish.",
+    "question": null,
+    "byContext": {
+      "romantic": "How does Channel 30–41 (Solar Plexus–Root Center) show up in daily routines between you?",
+      "friend": "Where does Channel 30–41 make shared plans or talks click easily?",
+      "family": "How does Channel 30–41 shape roles or habits inside the family?",
+      "cofounder": "Which part of the team's work fits Channel 30–41 best?"
+    },
+    "fact": "Channel 30-41 links the Solar Plexus and Root when gate {gateA} ({sourceA}) meets gate {gateB} ({sourceB}).",
+    "evidenceSlots": [
+      "gateA",
+      "sourceA",
+      "gateB",
+      "sourceB"
+    ],
+    "uncertaintyNote": "When a birth time is unknown and a gate sits near a boundary, this channel link is marked time-sensitive and may shift across the day.",
+    "sources": [
+      "Original wording written for natal describing paired center connections; no external keynotes copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "hd.channel.32-54.em",
+    "kind": "hd-channel",
+    "tradition": "human-design",
+    "status": "reviewed",
+    "headline": "Channel 32–54",
+    "tension": "Human Design links Channel 32–54 with the drive to rise and a nose for what can last. Ambition may find a backer while the channel is complete. A useful introduction can come over coffee, or you may start to see a living in a hobby. Worry about failing often rides along, and a pleasant lunch can turn into a business review.",
+    "question": null,
+    "byContext": {
+      "romantic": "How does Channel 32–54 (Spleen Center–Root Center) show up in daily routines between you?",
+      "friend": "Where does Channel 32–54 make shared plans or talks click easily?",
+      "family": "How does Channel 32–54 shape roles or habits inside the family?",
+      "cofounder": "Which part of the team's work fits Channel 32–54 best?"
+    },
+    "fact": "Channel 32-54 links the Spleen and Root when gate {gateA} ({sourceA}) meets gate {gateB} ({sourceB}).",
+    "evidenceSlots": [
+      "gateA",
+      "sourceA",
+      "gateB",
+      "sourceB"
+    ],
+    "uncertaintyNote": "When a birth time is unknown and a gate sits near a boundary, this channel link is marked time-sensitive and may shift across the day.",
+    "sources": [
+      "Original wording written for natal describing paired center connections; no external keynotes copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "hd.channel.34-57.em",
+    "kind": "hd-channel",
+    "tradition": "human-design",
+    "status": "reviewed",
+    "headline": "Channel 34–57",
+    "tension": "Reflexes are the strong suit of Channel 34–57. Human Design describes it as power guided by instinct, moment to moment. You may step back from a bad deal or a fast car before you have thought about it. People who like to talk things over first can feel you have left without them.",
+    "question": null,
+    "byContext": {
+      "romantic": "How does Channel 34–57 (Sacral Center–Spleen Center) show up in daily routines between you?",
+      "friend": "Where does Channel 34–57 make shared plans or talks click easily?",
+      "family": "How does Channel 34–57 shape roles or habits inside the family?",
+      "cofounder": "Which part of the team's work fits Channel 34–57 best?"
+    },
+    "fact": "Channel 34-57 links the Sacral and Spleen when gate {gateA} ({sourceA}) meets gate {gateB} ({sourceB}).",
+    "evidenceSlots": [
+      "gateA",
+      "sourceA",
+      "gateB",
+      "sourceB"
+    ],
+    "uncertaintyNote": "When a birth time is unknown and a gate sits near a boundary, this channel link is marked time-sensitive and may shift across the day.",
+    "sources": [
+      "Original wording written for natal describing paired center connections; no external keynotes copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "hd.channel.35-36.em",
+    "kind": "hd-channel",
+    "tradition": "human-design",
+    "status": "reviewed",
+    "headline": "Channel 35–36",
+    "tension": "\"Let's just go and see\" may be the motto when Channel 35–36 is complete. Human Design links it with a hunger for experience and the feelings that come with it. You may end up at a festival, a protest, or a very strange restaurant. The night can make a great story later, and be a little much while you are in it.",
+    "question": null,
+    "byContext": {
+      "romantic": "How does Channel 35–36 (Throat Center–Solar Plexus) show up in daily routines between you?",
+      "friend": "Where does Channel 35–36 make shared plans or talks click easily?",
+      "family": "How does Channel 35–36 shape roles or habits inside the family?",
+      "cofounder": "Which part of the team's work fits Channel 35–36 best?"
+    },
+    "fact": "Channel 35-36 links the Throat and Solar Plexus when gate {gateA} ({sourceA}) meets gate {gateB} ({sourceB}).",
+    "evidenceSlots": [
+      "gateA",
+      "sourceA",
+      "gateB",
+      "sourceB"
+    ],
+    "uncertaintyNote": "When a birth time is unknown and a gate sits near a boundary, this channel link is marked time-sensitive and may shift across the day.",
+    "sources": [
+      "Original wording written for natal describing paired center connections; no external keynotes copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "hd.channel.37-40.em",
+    "kind": "hd-channel",
+    "tradition": "human-design",
+    "status": "reviewed",
+    "headline": "Channel 37–40",
+    "tension": "Who does what for whom may need saying out loud under Channel 37–40. In Human Design it stands for the bargain that holds a family or a team together, work on one side and belonging on the other. You may settle a chore list over a good meal. If score gets kept, a gift can start to feel like a bill.",
+    "question": null,
+    "byContext": {
+      "romantic": "How does Channel 37–40 (Solar Plexus–Heart Center) show up in daily routines between you?",
+      "friend": "Where does Channel 37–40 make shared plans or talks click easily?",
+      "family": "How does Channel 37–40 shape roles or habits inside the family?",
+      "cofounder": "Which part of the team's work fits Channel 37–40 best?"
+    },
+    "fact": "Channel 37-40 links the Solar Plexus and Heart when gate {gateA} ({sourceA}) meets gate {gateB} ({sourceB}).",
+    "evidenceSlots": [
+      "gateA",
+      "sourceA",
+      "gateB",
+      "sourceB"
+    ],
+    "uncertaintyNote": "When a birth time is unknown and a gate sits near a boundary, this channel link is marked time-sensitive and may shift across the day.",
+    "sources": [
+      "Original wording written for natal describing paired center connections; no external keynotes copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "hd.channel.39-55.em",
+    "kind": "hd-channel",
+    "tradition": "human-design",
+    "status": "reviewed",
+    "headline": "Channel 39–55",
+    "tension": "Buttons can get pushed around Channel 39–55, sometimes on purpose. Human Design ties it to moods, and to poking at a feeling until it moves. You may be teased out of a sulk, or into one. Music, food, or an hour alone can change everything, though nobody may be able to say what the trouble was.",
+    "question": null,
+    "byContext": {
+      "romantic": "How does Channel 39–55 (Root Center–Solar Plexus) show up in daily routines between you?",
+      "friend": "Where does Channel 39–55 make shared plans or talks click easily?",
+      "family": "How does Channel 39–55 shape roles or habits inside the family?",
+      "cofounder": "Which part of the team's work fits Channel 39–55 best?"
+    },
+    "fact": "Channel 39-55 links the Root and Solar Plexus when gate {gateA} ({sourceA}) meets gate {gateB} ({sourceB}).",
+    "evidenceSlots": [
+      "gateA",
+      "sourceA",
+      "gateB",
+      "sourceB"
+    ],
+    "uncertaintyNote": "When a birth time is unknown and a gate sits near a boundary, this channel link is marked time-sensitive and may shift across the day.",
+    "sources": [
+      "Original wording written for natal describing paired center connections; no external keynotes copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "hd.channel.42-53.em",
+    "kind": "hd-channel",
+    "tradition": "human-design",
+    "status": "reviewed",
+    "headline": "Channel 42–53",
+    "tension": "Growth in cycles, each with a start, a middle, and a close, is how Human Design describes Channel 42–53. New chapters may open easily while it is complete, and old ones may want finishing. You may sign up for a course, or at last return a borrowed ladder. Interest can sag in the middle, with the end still out of sight.",
+    "question": null,
+    "byContext": {
+      "romantic": "How does Channel 42–53 (Sacral Center–Root Center) show up in daily routines between you?",
+      "friend": "Where does Channel 42–53 make shared plans or talks click easily?",
+      "family": "How does Channel 42–53 shape roles or habits inside the family?",
+      "cofounder": "Which part of the team's work fits Channel 42–53 best?"
+    },
+    "fact": "Channel 42-53 links the Sacral and Root when gate {gateA} ({sourceA}) meets gate {gateB} ({sourceB}).",
+    "evidenceSlots": [
+      "gateA",
+      "sourceA",
+      "gateB",
+      "sourceB"
+    ],
+    "uncertaintyNote": "When a birth time is unknown and a gate sits near a boundary, this channel link is marked time-sensitive and may shift across the day.",
+    "sources": [
+      "Original wording written for natal describing paired center connections; no external keynotes copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "hd.channel.47-64.em",
+    "kind": "hd-channel",
+    "tradition": "human-design",
+    "status": "reviewed",
+    "headline": "Channel 47–64",
+    "tension": "Confusion may be the first stage of something with Channel 47–64 active. Human Design links it with a mind that sorts through old pictures until they make sense. You may go back over a trip or a quarrel and see it a new way. Before that, your thoughts can run in circles and leave your head aching.",
+    "question": null,
+    "byContext": {
+      "romantic": "How does Channel 47–64 (Ajna Center–Head Center) show up in daily routines between you?",
+      "friend": "Where does Channel 47–64 make shared plans or talks click easily?",
+      "family": "How does Channel 47–64 shape roles or habits inside the family?",
+      "cofounder": "Which part of the team's work fits Channel 47–64 best?"
+    },
+    "fact": "Channel 47-64 links the Ajna and Head when gate {gateA} ({sourceA}) meets gate {gateB} ({sourceB}).",
+    "evidenceSlots": [
+      "gateA",
+      "sourceA",
+      "gateB",
+      "sourceB"
+    ],
+    "uncertaintyNote": "When a birth time is unknown and a gate sits near a boundary, this channel link is marked time-sensitive and may shift across the day.",
+    "sources": [
+      "Original wording written for natal describing paired center connections; no external keynotes copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  }
+]

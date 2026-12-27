@@ -1,0 +1,55 @@
+Open Birth Chart
+Copyright (C) 2026 Unforced Development
+
+1. Code: AGPL-3.0-only
+   This program is free software: you can redistribute it and/or modify it under the terms of the GNU Affero
+   General Public License, version 3 only, as published by the Free Software Foundation. It comes with no
+   warranty. See LICENSE. This covers everything in this repository except what is listed below.
+
+2. Editorial notes: CC BY 4.0
+   The text of the notes in packages/editorial/entries/ is licensed under Creative Commons Attribution 4.0
+   International, https://creativecommons.org/licenses/by/4.0/ (not the AGPL).
+   Credit it as: "Open Birth Chart editorial notes, Unforced Development, CC BY 4.0", link to the license, and
+   say if you changed the text. The code in packages/editorial/ (*.js) is AGPL-3.0-only.
+
+3. Names and labels that are not ours to license
+   The Shadow, Gift and Siddhi keywords and Codon Ring names (in packages/editorial/ip-wall-data.js and in the
+   bundled natalengine) are the work of Richard Rudd / Gene Keys Publishing Ltd, https://genekeys.com. They are
+   shown as credited labels. The Wilhelm/Baynes hexagram titles in packages/editorial/ip-wall-data.js are
+   there only so our checks can keep them out of our own headlines. Neither the AGPL nor CC BY 4.0 grant here covers these
+   words. Gene Keys is a registered trademark of Gene Keys Publishing Ltd. This project is independent and
+   not affiliated with or endorsed by Gene Keys Publishing Ltd or Jovian Archive Corporation.
+
+4. Included third-party work
+   - natalengine (vendor/natalengine-*.tgz): MIT, Copyright (c) 2024 unforced. Its LICENSE and NOTICE are in the
+     archive.
+   - Bodygraph geometry from hdkit, https://github.com/jdempcy/hdkit: MIT, Copyright (c) 2023 Jonah Dempcy.
+   - Parts of app/src/components/timing-ruler.js, app/src/components/hd-bodygraph.js,
+     app/src/lib/hd-transit-graph.js, app/src/lib/hd-integration.js, app/src/lib/hd-pair.js,
+     app/src/lib/hd-glossary.js, app/src/lib/hd-starthere.js, app/src/lib/details/hd-details.js and
+     worker/auth.js, oauth-ui.js, security.js and sync.js come from Open Human Design,
+     https://github.com/Unforced-Dev/open-human-design, contributed there by NothingnessVOID and other
+     contributors: MIT, Copyright (c) the Open Human Design contributors.
+   - Inter and Crimson Pro fonts (app/public/fonts/): SIL Open Font License 1.1, see app/public/fonts/OFL.txt.
+   - World outline in packages/plates/world-110m.js: Natural Earth, public domain.
+   - Hexagram notes draw on James Legge's 1882 translation of the I Ching, public domain.
+   - Birth data in worker/celebrities.js: Astro-Databank, https://www.astro.com/astro-databank/, and the other
+     sources named on each record, with their Rodden ratings. Astro-Databank permits reuse of its birth data
+     in non-commercial contexts.
+   - Place search can call the Open-Meteo geocoding API, https://open-meteo.com, which uses GeoNames data
+     (https://www.geonames.org): CC BY 4.0.
+
+MIT License (applies to the MIT items in section 4)
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated
+documentation files (the "Software"), to deal in the Software without restriction, including without limitation the
+rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit
+persons to whom the Software is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the
+Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE
+WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR
+COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR
+OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.

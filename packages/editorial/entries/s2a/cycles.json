@@ -1,0 +1,306 @@
+[
+  {
+    "id": "cycle.jupiter.return",
+    "kind": "cycle",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "Jupiter Return",
+    "tension": "Every twelve years or so, Jupiter comes back to where it was when you were born. Western astrology treats this as the start of a new round of learning, travel, and growth. You may feel ready for a bigger plan than last year's. Saying yes to all of it can leave you short of time and money.",
+    "question": null,
+    "fact": "{transitBody} is back at the degree it held when you were born ({orbDeg}° from exact, {direction}).",
+    "evidenceSlots": [
+      "transitBody",
+      "orbDeg",
+      "direction",
+      "startDate",
+      "endDate",
+      "peakDates"
+    ],
+    "uncertaintyNote": "Birth time barely moves where Jupiter stood when you were born, so these dates usually hold to within a day or so.",
+    "sources": [
+      "Original wording written for natal. Draws on standard Western astrological transit practice; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "cycle.saturn.return",
+    "kind": "cycle",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "Saturn Return",
+    "tension": "Saturn takes about 29 and a half years to get back to where it was when you were born. In Western astrology, its return is a time to check what you have built and what you owe. You may sort through papers, habits, or old promises. Dropping what no longer fits can be a relief and still make you sad.",
+    "question": null,
+    "fact": "{transitBody} is back at the degree it held when you were born ({orbDeg}° from exact, {direction}).",
+    "evidenceSlots": [
+      "transitBody",
+      "orbDeg",
+      "direction",
+      "startDate",
+      "endDate",
+      "peakDates"
+    ],
+    "uncertaintyNote": "Birth time barely moves where Saturn stood when you were born, so these dates usually hold to within a day or so.",
+    "sources": [
+      "Original wording written for natal. Draws on standard Western astrological transit practice; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "cycle.saturn.opposition",
+    "kind": "cycle",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "Saturn opposite natal Saturn",
+    "tension": "Halfway through its 29-year loop, Saturn stands across from where it was at your birth. Western astrology reads this as a midpoint check on what you are building. It can be hard not to compare your life with other people's, or with the plan you once had. A teacher, boss, or parent can seem to be keeping score.",
+    "question": null,
+    "fact": "{transitBody} is {angle}° from where it stood when you were born ({orbDeg}° from exact, {direction}).",
+    "evidenceSlots": [
+      "transitBody",
+      "angle",
+      "orbDeg",
+      "direction",
+      "startDate",
+      "endDate",
+      "peakDates"
+    ],
+    "uncertaintyNote": "Birth time barely moves where Saturn stood when you were born, so these dates usually hold to within a day or so.",
+    "sources": [
+      "Original wording written for natal. Draws on standard Western astrological transit practice; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "cycle.saturn.square",
+    "kind": "cycle",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "Saturn square natal Saturn",
+    "tension": "Something you set up years ago may need repairs. Western astrology marks the quarter points of Saturn's 29-year loop as times to test a plan and fix it. You might find the budget too tight, or the job smaller than you remember. Mending can be dull work, and starting over may look easier than it is.",
+    "question": null,
+    "fact": "{transitBody} is {angle}° from where it stood when you were born ({orbDeg}° from exact, {direction}).",
+    "evidenceSlots": [
+      "transitBody",
+      "angle",
+      "orbDeg",
+      "direction",
+      "startDate",
+      "endDate",
+      "peakDates"
+    ],
+    "uncertaintyNote": "Birth time barely moves where Saturn stood when you were born, so these dates usually hold to within a day or so.",
+    "sources": [
+      "Original wording written for natal. Draws on standard Western astrological transit practice; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "cycle.uranus.square",
+    "kind": "cycle",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "Uranus square natal Uranus",
+    "tension": "In your late teens or early twenties, and again in your early sixties, Uranus squares its place in your birth chart. Western astrology links these ages with a wish to do things your own way. You may change your hair, your address, or your mind about what comes next. People close to you can need some time to catch up.",
+    "question": null,
+    "fact": "{transitBody} is {angle}° from where it stood when you were born ({orbDeg}° from exact, {direction}).",
+    "evidenceSlots": [
+      "transitBody",
+      "angle",
+      "orbDeg",
+      "direction",
+      "startDate",
+      "endDate",
+      "peakDates"
+    ],
+    "uncertaintyNote": "Birth time barely moves where Uranus stood when you were born, so these dates usually hold to within a day or so.",
+    "sources": [
+      "Original wording written for natal. Draws on standard Western astrological transit practice; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "cycle.uranus.opposition",
+    "kind": "cycle",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "Uranus opposite natal Uranus",
+    "tension": "Somewhere between 39 and 45, Uranus stands opposite its place in your birth chart, and Western astrology reads it as a midlife push for change. The daily routine may start to feel a size too small. You might want to quit, move, or buy something loud. Some of that can be boredom, and some of it can be worth hearing.",
+    "question": null,
+    "fact": "{transitBody} is {angle}° from where it stood when you were born ({orbDeg}° from exact, {direction}).",
+    "evidenceSlots": [
+      "transitBody",
+      "angle",
+      "orbDeg",
+      "direction",
+      "startDate",
+      "endDate",
+      "peakDates"
+    ],
+    "uncertaintyNote": "Birth time barely moves where Uranus stood when you were born, so these dates usually hold to within a day or so.",
+    "sources": [
+      "Original wording written for natal. Draws on standard Western astrological transit practice; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "cycle.uranus.return",
+    "kind": "cycle",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "Uranus Return",
+    "tension": "Uranus needs about 84 years to circle the zodiac, so this return comes once, late in life. Western astrology links it with plain speech and fresh interest in things. You may care less what people think, and say so at dinner. Not everyone at the table may enjoy it.",
+    "question": null,
+    "fact": "{transitBody} is back at the degree it held when you were born ({orbDeg}° from exact, {direction}).",
+    "evidenceSlots": [
+      "transitBody",
+      "orbDeg",
+      "direction",
+      "startDate",
+      "endDate",
+      "peakDates"
+    ],
+    "uncertaintyNote": "Birth time barely moves where Uranus stood when you were born, so these dates usually hold to within a day or so.",
+    "sources": [
+      "Original wording written for natal. Draws on standard Western astrological transit practice; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "cycle.neptune.square",
+    "kind": "cycle",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "Neptune square natal Neptune",
+    "tension": "An old goal may lose its shine in your early forties. Western astrology ties that to Neptune, now a quarter of the way around the zodiac from its place at your birth. You may drift, daydream, or wonder why you wanted the thing at all. It can be hard to explain to someone who asks what your plan is.",
+    "question": null,
+    "fact": "{transitBody} is {angle}° from where it stood when you were born ({orbDeg}° from exact, {direction}).",
+    "evidenceSlots": [
+      "transitBody",
+      "angle",
+      "orbDeg",
+      "direction",
+      "startDate",
+      "endDate",
+      "peakDates"
+    ],
+    "uncertaintyNote": "Birth time barely moves where Neptune stood when you were born, so these dates usually hold to within a day or so.",
+    "sources": [
+      "Original wording written for natal. Draws on standard Western astrological transit practice; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "cycle.pluto.square",
+    "kind": "cycle",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "Pluto square natal Pluto",
+    "tension": "Pluto's pace is uneven, so its square to your birth Pluto can come anywhere from your thirties to past fifty, depending on when you were born. Western astrology reads it as slow, deep change in work, money, and who holds power. A role you fought for may matter less. Letting it go can be slow, with some anger along the way.",
+    "question": null,
+    "fact": "{transitBody} is {angle}° from where it stood when you were born ({orbDeg}° from exact, {direction}).",
+    "evidenceSlots": [
+      "transitBody",
+      "angle",
+      "orbDeg",
+      "direction",
+      "startDate",
+      "endDate",
+      "peakDates"
+    ],
+    "uncertaintyNote": "Birth time barely moves where Pluto stood when you were born, so these dates usually hold to within a day or so.",
+    "sources": [
+      "Original wording written for natal. Draws on standard Western astrological transit practice; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "cycle.nodal.return",
+    "kind": "cycle",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "Lunar Nodes Return",
+    "tension": "The North Node is a point where the Moon's path crosses the Sun's, and every 18.6 years it returns to its place in your birth chart. Western astrology reads this as a check on where you are headed. You may look back and notice which way you have been going. Changing course can mean leaving people or plans you like.",
+    "question": null,
+    "fact": "{transitBody} is back at the degree it held when you were born ({orbDeg}° from exact, {direction}).",
+    "evidenceSlots": [
+      "transitBody",
+      "orbDeg",
+      "direction",
+      "startDate",
+      "endDate",
+      "peakDates"
+    ],
+    "uncertaintyNote": "Birth time barely moves where the North Node stood when you were born, so these dates usually hold to within a day or so.",
+    "sources": [
+      "Original wording written for natal. Draws on standard Western astrological transit practice; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "cycle.nodal.reversal",
+    "kind": "cycle",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "Lunar Nodes Opposition",
+    "tension": "Old habits and new plans may pull in different directions. Western astrology links that with the lunar nodes standing opposite their places at your birth, about halfway between their returns. You may go back to something you know well and find it no longer quite fits. The new thing may still feel awkward too.",
+    "question": null,
+    "fact": "{transitBody} is {angle}° from where it stood when you were born ({orbDeg}° from exact, {direction}).",
+    "evidenceSlots": [
+      "transitBody",
+      "angle",
+      "orbDeg",
+      "direction",
+      "startDate",
+      "endDate",
+      "peakDates"
+    ],
+    "uncertaintyNote": "Birth time barely moves where the North Node stood when you were born, so these dates usually hold to within a day or so.",
+    "sources": [
+      "Original wording written for natal. Draws on standard Western astrological transit practice; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  }
+]

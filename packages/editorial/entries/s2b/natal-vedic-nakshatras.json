@@ -1,0 +1,731 @@
+[
+  {
+    "id": "natal.vedic.moon.ashwini",
+    "kind": "natal",
+    "tradition": "vedic",
+    "status": "reviewed",
+    "headline": "Moon in Ashwini",
+    "tension": "First of the 27 lunar mansions, Ashwini is named for twin horsemen who were healers. In Vedic astrology a Moon here is quick and wants to help. The first-aid kit may be in your hand before anyone has finished explaining. Waiting for the others can try your patience, and the last bit of a job may bore you.",
+    "question": null,
+    "fact": "Your sidereal birth Moon sits in {nakshatra} (pada {pada}, ruled by {lord}) at {degree} {rashi} ({ayanamsa} ayanamsa).",
+    "evidenceSlots": [
+      "nakshatra",
+      "pada",
+      "lord",
+      "degree",
+      "rashi",
+      "ayanamsa"
+    ],
+    "uncertaintyNote": "Each nakshatra spans 13°20' and the Moon moves roughly 13° a day; without a birth time, it almost always crosses a nakshatra boundary and several padas.",
+    "sources": [
+      "Original wording written for natal. Draws on classical Jyotish nakshatra practice; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "natal.vedic.moon.bharani",
+    "kind": "natal",
+    "tradition": "vedic",
+    "status": "reviewed",
+    "headline": "Moon in Bharani",
+    "tension": "You may carry more than you mention. Vedic astrology links Bharani with Yama, the god of death and duty, and with the strain of bringing something into the world. You can often stay with a hard job or a hard feeling for a long time. People may not learn how heavy it was until much later.",
+    "question": null,
+    "fact": "Your sidereal birth Moon sits in {nakshatra} (pada {pada}, ruled by {lord}) at {degree} {rashi} ({ayanamsa} ayanamsa).",
+    "evidenceSlots": [
+      "nakshatra",
+      "pada",
+      "lord",
+      "degree",
+      "rashi",
+      "ayanamsa"
+    ],
+    "uncertaintyNote": "Each nakshatra spans 13°20' and the Moon moves roughly 13° a day; without a birth time, it almost always crosses a nakshatra boundary and several padas.",
+    "sources": [
+      "Original wording written for natal. Draws on classical Jyotish nakshatra practice; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "natal.vedic.moon.krittika",
+    "kind": "natal",
+    "tradition": "vedic",
+    "status": "reviewed",
+    "headline": "Moon in Krittika",
+    "tension": "A blade and a flame are the symbols of Krittika. Vedic astrology reads a Moon here as sharp, honest, and quick to see what can be cut. Among friends, you may be the one who says the soup needs salt. You often mean it kindly, and it can still leave a mark.",
+    "question": null,
+    "fact": "Your sidereal birth Moon sits in {nakshatra} (pada {pada}, ruled by {lord}) at {degree} {rashi} ({ayanamsa} ayanamsa).",
+    "evidenceSlots": [
+      "nakshatra",
+      "pada",
+      "lord",
+      "degree",
+      "rashi",
+      "ayanamsa"
+    ],
+    "uncertaintyNote": "Each nakshatra spans 13°20' and the Moon moves roughly 13° a day; without a birth time, it almost always crosses a nakshatra boundary and several padas.",
+    "sources": [
+      "Original wording written for natal. Draws on classical Jyotish nakshatra practice; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "natal.vedic.moon.rohini",
+    "kind": "natal",
+    "tradition": "vedic",
+    "status": "reviewed",
+    "headline": "Moon in Rohini",
+    "tension": "In the old stories Rohini is the Moon's favorite wife, and Vedic astrology thinks well of a Moon here. It is linked with beauty, comfort, and growing things. Good cloth, a full fridge, and herbs on the windowsill may cheer you up. Once something is yours, sharing it can be hard.",
+    "question": null,
+    "fact": "Your sidereal birth Moon sits in {nakshatra} (pada {pada}, ruled by {lord}) at {degree} {rashi} ({ayanamsa} ayanamsa).",
+    "evidenceSlots": [
+      "nakshatra",
+      "pada",
+      "lord",
+      "degree",
+      "rashi",
+      "ayanamsa"
+    ],
+    "uncertaintyNote": "Each nakshatra spans 13°20' and the Moon moves roughly 13° a day; without a birth time, it almost always crosses a nakshatra boundary and several padas.",
+    "sources": [
+      "Original wording written for natal. Draws on classical Jyotish nakshatra practice; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "natal.vedic.moon.mrigashira",
+    "kind": "natal",
+    "tradition": "vedic",
+    "status": "reviewed",
+    "headline": "Moon in Mrigashira",
+    "tension": "Searching can be half the fun for you. Vedic astrology gives Mrigashira the head of a deer as its symbol, alert and curious. Choosing one kettle can take twelve open tabs, and a new road home may be worth the extra ten minutes. Once you have found the thing, your interest can wander off again.",
+    "question": null,
+    "fact": "Your sidereal birth Moon sits in {nakshatra} (pada {pada}, ruled by {lord}) at {degree} {rashi} ({ayanamsa} ayanamsa).",
+    "evidenceSlots": [
+      "nakshatra",
+      "pada",
+      "lord",
+      "degree",
+      "rashi",
+      "ayanamsa"
+    ],
+    "uncertaintyNote": "Each nakshatra spans 13°20' and the Moon moves roughly 13° a day; without a birth time, it almost always crosses a nakshatra boundary and several padas.",
+    "sources": [
+      "Original wording written for natal. Draws on classical Jyotish nakshatra practice; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "natal.vedic.moon.ardra",
+    "kind": "natal",
+    "tradition": "vedic",
+    "status": "reviewed",
+    "headline": "Moon in Ardra",
+    "tension": "Ardra's symbol is a teardrop, and its god is Rudra, who brings storms. Vedic astrology reads a Moon here as strong feeling that clears the air. You may cry or shout, then think very clearly an hour later. Others can still be drying off when you are ready to talk.",
+    "question": null,
+    "fact": "Your sidereal birth Moon sits in {nakshatra} (pada {pada}, ruled by {lord}) at {degree} {rashi} ({ayanamsa} ayanamsa).",
+    "evidenceSlots": [
+      "nakshatra",
+      "pada",
+      "lord",
+      "degree",
+      "rashi",
+      "ayanamsa"
+    ],
+    "uncertaintyNote": "Each nakshatra spans 13°20' and the Moon moves roughly 13° a day; without a birth time, it almost always crosses a nakshatra boundary and several padas.",
+    "sources": [
+      "Original wording written for natal. Draws on classical Jyotish nakshatra practice; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "natal.vedic.moon.punarvasu",
+    "kind": "natal",
+    "tradition": "vedic",
+    "status": "reviewed",
+    "headline": "Moon in Punarvasu",
+    "tension": "After a setback, you may find your way back sooner than people expect. Punarvasu is often translated as good again, and Vedic astrology links it with return, shelter, and starting over. A trip can suit you best when there is a home at the end of it. Going back may also mean making an old mistake twice.",
+    "question": null,
+    "fact": "Your sidereal birth Moon sits in {nakshatra} (pada {pada}, ruled by {lord}) at {degree} {rashi} ({ayanamsa} ayanamsa).",
+    "evidenceSlots": [
+      "nakshatra",
+      "pada",
+      "lord",
+      "degree",
+      "rashi",
+      "ayanamsa"
+    ],
+    "uncertaintyNote": "Each nakshatra spans 13°20' and the Moon moves roughly 13° a day; without a birth time, it almost always crosses a nakshatra boundary and several padas.",
+    "sources": [
+      "Original wording written for natal. Draws on classical Jyotish nakshatra practice; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "natal.vedic.moon.pushya",
+    "kind": "natal",
+    "tradition": "vedic",
+    "status": "reviewed",
+    "headline": "Moon in Pushya",
+    "tension": "Feeding people may be your way of saying you care. Vedic astrology counts Pushya among the kindest of the lunar mansions, and its name has to do with nourishing. Who can't eat nuts, and who has an exam on Monday, may stay in your head without a list. Being looked after yourself can feel strange.",
+    "question": null,
+    "fact": "Your sidereal birth Moon sits in {nakshatra} (pada {pada}, ruled by {lord}) at {degree} {rashi} ({ayanamsa} ayanamsa).",
+    "evidenceSlots": [
+      "nakshatra",
+      "pada",
+      "lord",
+      "degree",
+      "rashi",
+      "ayanamsa"
+    ],
+    "uncertaintyNote": "Each nakshatra spans 13°20' and the Moon moves roughly 13° a day; without a birth time, it almost always crosses a nakshatra boundary and several padas.",
+    "sources": [
+      "Original wording written for natal. Draws on classical Jyotish nakshatra practice; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "natal.vedic.moon.ashlesha",
+    "kind": "natal",
+    "tradition": "vedic",
+    "status": "reviewed",
+    "headline": "Moon in Ashlesha",
+    "tension": "Little may get past you. Ashlesha has a coiled serpent for its symbol, and in Vedic astrology a Moon here trusts instinct and holds on tight. You may hear what someone left out, and have a feeling about them you can't yet explain. A secret, or a grudge, may stay with you longer than you would like.",
+    "question": null,
+    "fact": "Your sidereal birth Moon sits in {nakshatra} (pada {pada}, ruled by {lord}) at {degree} {rashi} ({ayanamsa} ayanamsa).",
+    "evidenceSlots": [
+      "nakshatra",
+      "pada",
+      "lord",
+      "degree",
+      "rashi",
+      "ayanamsa"
+    ],
+    "uncertaintyNote": "Each nakshatra spans 13°20' and the Moon moves roughly 13° a day; without a birth time, it almost always crosses a nakshatra boundary and several padas.",
+    "sources": [
+      "Original wording written for natal. Draws on classical Jyotish nakshatra practice; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "natal.vedic.moon.magha",
+    "kind": "natal",
+    "tradition": "vedic",
+    "status": "reviewed",
+    "headline": "Moon in Magha",
+    "tension": "Ancestors watch over Magha, and a throne is its symbol. In Vedic astrology a Moon here goes with family pride and respect for tradition. An old ring, or the story of who sat where at a wedding, may mean a lot to you. If someone forgets to greet you, it may bother you all day.",
+    "question": null,
+    "fact": "Your sidereal birth Moon sits in {nakshatra} (pada {pada}, ruled by {lord}) at {degree} {rashi} ({ayanamsa} ayanamsa).",
+    "evidenceSlots": [
+      "nakshatra",
+      "pada",
+      "lord",
+      "degree",
+      "rashi",
+      "ayanamsa"
+    ],
+    "uncertaintyNote": "Each nakshatra spans 13°20' and the Moon moves roughly 13° a day; without a birth time, it almost always crosses a nakshatra boundary and several padas.",
+    "sources": [
+      "Original wording written for natal. Draws on classical Jyotish nakshatra practice; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "natal.vedic.moon.purva-phalguni",
+    "kind": "natal",
+    "tradition": "vedic",
+    "status": "reviewed",
+    "headline": "Moon in Purva Phalguni",
+    "tension": "Rest and pleasure are serious matters in Purva Phalguni, whose symbol is the front of a bed. Vedic astrology links it with love, art, and good company. You may be the one who gets everybody to stay for another hour. Chores can pile up behind a nice weekend, and Monday may hit hard.",
+    "question": null,
+    "fact": "Your sidereal birth Moon sits in {nakshatra} (pada {pada}, ruled by {lord}) at {degree} {rashi} ({ayanamsa} ayanamsa).",
+    "evidenceSlots": [
+      "nakshatra",
+      "pada",
+      "lord",
+      "degree",
+      "rashi",
+      "ayanamsa"
+    ],
+    "uncertaintyNote": "Each nakshatra spans 13°20' and the Moon moves roughly 13° a day; without a birth time, it almost always crosses a nakshatra boundary and several padas.",
+    "sources": [
+      "Original wording written for natal. Draws on classical Jyotish nakshatra practice; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "natal.vedic.moon.uttara-phalguni",
+    "kind": "natal",
+    "tradition": "vedic",
+    "status": "reviewed",
+    "headline": "Moon in Uttara Phalguni",
+    "tension": "A promise can mean a lot to you. Uttara Phalguni belongs to Aryaman, a god of contracts and friendship, and Vedic astrology reads a Moon here as helpful and dependable. You may turn up with the van on moving day because you said so in March. When others don't turn up for you, you may notice and keep count.",
+    "question": null,
+    "fact": "Your sidereal birth Moon sits in {nakshatra} (pada {pada}, ruled by {lord}) at {degree} {rashi} ({ayanamsa} ayanamsa).",
+    "evidenceSlots": [
+      "nakshatra",
+      "pada",
+      "lord",
+      "degree",
+      "rashi",
+      "ayanamsa"
+    ],
+    "uncertaintyNote": "Each nakshatra spans 13°20' and the Moon moves roughly 13° a day; without a birth time, it almost always crosses a nakshatra boundary and several padas.",
+    "sources": [
+      "Original wording written for natal. Draws on classical Jyotish nakshatra practice; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "natal.vedic.moon.hasta",
+    "kind": "natal",
+    "tradition": "vedic",
+    "status": "reviewed",
+    "headline": "Moon in Hasta",
+    "tension": "Your hands may know things before you can explain them. Hasta means hand, and Vedic astrology expects skill, humor, and neat work from a Moon here. A stuck zipper or a thin sauce may get fixed by feel. When you are worried, the same hands can fuss over things that were fine.",
+    "question": null,
+    "fact": "Your sidereal birth Moon sits in {nakshatra} (pada {pada}, ruled by {lord}) at {degree} {rashi} ({ayanamsa} ayanamsa).",
+    "evidenceSlots": [
+      "nakshatra",
+      "pada",
+      "lord",
+      "degree",
+      "rashi",
+      "ayanamsa"
+    ],
+    "uncertaintyNote": "Each nakshatra spans 13°20' and the Moon moves roughly 13° a day; without a birth time, it almost always crosses a nakshatra boundary and several padas.",
+    "sources": [
+      "Original wording written for natal. Draws on classical Jyotish nakshatra practice; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "natal.vedic.moon.chitra",
+    "kind": "natal",
+    "tradition": "vedic",
+    "status": "reviewed",
+    "headline": "Moon in Chitra",
+    "tension": "How a thing looks can matter to you as much as how it works. Vedic astrology gives Chitra a bright jewel for a symbol and the craftsman of the gods for a patron. You may move a lamp four times before it seems right. An ugly room can bother you all evening, long after everyone else has stopped seeing it.",
+    "question": null,
+    "fact": "Your sidereal birth Moon sits in {nakshatra} (pada {pada}, ruled by {lord}) at {degree} {rashi} ({ayanamsa} ayanamsa).",
+    "evidenceSlots": [
+      "nakshatra",
+      "pada",
+      "lord",
+      "degree",
+      "rashi",
+      "ayanamsa"
+    ],
+    "uncertaintyNote": "Each nakshatra spans 13°20' and the Moon moves roughly 13° a day; without a birth time, it almost always crosses a nakshatra boundary and several padas.",
+    "sources": [
+      "Original wording written for natal. Draws on classical Jyotish nakshatra practice; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "natal.vedic.moon.swati",
+    "kind": "natal",
+    "tradition": "vedic",
+    "status": "reviewed",
+    "headline": "Moon in Swati",
+    "tension": "A young plant bending in the wind stands for Swati. In Vedic astrology its Moon likes independence and gets along with all kinds of people. Work may go best when nobody stands over you. Making up your mind can take a while, since you can often see a fair point on each side.",
+    "question": null,
+    "fact": "Your sidereal birth Moon sits in {nakshatra} (pada {pada}, ruled by {lord}) at {degree} {rashi} ({ayanamsa} ayanamsa).",
+    "evidenceSlots": [
+      "nakshatra",
+      "pada",
+      "lord",
+      "degree",
+      "rashi",
+      "ayanamsa"
+    ],
+    "uncertaintyNote": "Each nakshatra spans 13°20' and the Moon moves roughly 13° a day; without a birth time, it almost always crosses a nakshatra boundary and several padas.",
+    "sources": [
+      "Original wording written for natal. Draws on classical Jyotish nakshatra practice; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "natal.vedic.moon.vishakha",
+    "kind": "natal",
+    "tradition": "vedic",
+    "status": "reviewed",
+    "headline": "Moon in Vishakha",
+    "tension": "One goal can hold your attention for years. Vishakha is shown as a decorated gateway, and Vedic astrology sees ambition and staying power in a Moon here. A thing may get ticked off the list before you have stopped to enjoy it. A friend's faster success can sting, even when you are glad for them.",
+    "question": null,
+    "fact": "Your sidereal birth Moon sits in {nakshatra} (pada {pada}, ruled by {lord}) at {degree} {rashi} ({ayanamsa} ayanamsa).",
+    "evidenceSlots": [
+      "nakshatra",
+      "pada",
+      "lord",
+      "degree",
+      "rashi",
+      "ayanamsa"
+    ],
+    "uncertaintyNote": "Each nakshatra spans 13°20' and the Moon moves roughly 13° a day; without a birth time, it almost always crosses a nakshatra boundary and several padas.",
+    "sources": [
+      "Original wording written for natal. Draws on classical Jyotish nakshatra practice; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "natal.vedic.moon.anuradha",
+    "kind": "natal",
+    "tradition": "vedic",
+    "status": "reviewed",
+    "headline": "Moon in Anuradha",
+    "tension": "Friendship is the heart of Anuradha, which belongs to Mitra, a god of friends and agreements. Vedic astrology reads a Moon here as loyal and good at working with others. Keeping up with people in four cities can come easily. When a friend goes quiet, you can take it harder than they would guess.",
+    "question": null,
+    "fact": "Your sidereal birth Moon sits in {nakshatra} (pada {pada}, ruled by {lord}) at {degree} {rashi} ({ayanamsa} ayanamsa).",
+    "evidenceSlots": [
+      "nakshatra",
+      "pada",
+      "lord",
+      "degree",
+      "rashi",
+      "ayanamsa"
+    ],
+    "uncertaintyNote": "Each nakshatra spans 13°20' and the Moon moves roughly 13° a day; without a birth time, it almost always crosses a nakshatra boundary and several padas.",
+    "sources": [
+      "Original wording written for natal. Draws on classical Jyotish nakshatra practice; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "natal.vedic.moon.jyeshtha",
+    "kind": "natal",
+    "tradition": "vedic",
+    "status": "reviewed",
+    "headline": "Moon in Jyeshtha",
+    "tension": "Being the responsible one may have started early for you. Jyeshtha means eldest, and in Vedic astrology its Moon looks out for others and knows how things are run. When the plan falls apart, you may be the one who takes charge. That can be lonely, and asking for help may feel like giving up your place.",
+    "question": null,
+    "fact": "Your sidereal birth Moon sits in {nakshatra} (pada {pada}, ruled by {lord}) at {degree} {rashi} ({ayanamsa} ayanamsa).",
+    "evidenceSlots": [
+      "nakshatra",
+      "pada",
+      "lord",
+      "degree",
+      "rashi",
+      "ayanamsa"
+    ],
+    "uncertaintyNote": "Each nakshatra spans 13°20' and the Moon moves roughly 13° a day; without a birth time, it almost always crosses a nakshatra boundary and several padas.",
+    "sources": [
+      "Original wording written for natal. Draws on classical Jyotish nakshatra practice; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "natal.vedic.moon.mula",
+    "kind": "natal",
+    "tradition": "vedic",
+    "status": "reviewed",
+    "headline": "Moon in Mula",
+    "tension": "Mula means root, and its symbol is a bunch of roots tied together. In Vedic astrology a Moon here wants to get to the bottom of things. You may ask why until the room goes silent, or empty a whole drawer to find one screw. Pulling something up can be easier for you than planting what comes next.",
+    "question": null,
+    "fact": "Your sidereal birth Moon sits in {nakshatra} (pada {pada}, ruled by {lord}) at {degree} {rashi} ({ayanamsa} ayanamsa).",
+    "evidenceSlots": [
+      "nakshatra",
+      "pada",
+      "lord",
+      "degree",
+      "rashi",
+      "ayanamsa"
+    ],
+    "uncertaintyNote": "Each nakshatra spans 13°20' and the Moon moves roughly 13° a day; without a birth time, it almost always crosses a nakshatra boundary and several padas.",
+    "sources": [
+      "Original wording written for natal. Draws on classical Jyotish nakshatra practice; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "natal.vedic.moon.purva-ashadha",
+    "kind": "natal",
+    "tradition": "vedic",
+    "status": "reviewed",
+    "headline": "Moon in Purva Ashadha",
+    "tension": "Losing an argument may not change your mind. Purva Ashadha is linked with water and with being unbeaten, and Vedic astrology reads its Moon as proud, persuasive, and hopeful. A tired team may agree to one more try because you asked. They may also need a rest before you do.",
+    "question": null,
+    "fact": "Your sidereal birth Moon sits in {nakshatra} (pada {pada}, ruled by {lord}) at {degree} {rashi} ({ayanamsa} ayanamsa).",
+    "evidenceSlots": [
+      "nakshatra",
+      "pada",
+      "lord",
+      "degree",
+      "rashi",
+      "ayanamsa"
+    ],
+    "uncertaintyNote": "Each nakshatra spans 13°20' and the Moon moves roughly 13° a day; without a birth time, it almost always crosses a nakshatra boundary and several padas.",
+    "sources": [
+      "Original wording written for natal. Draws on classical Jyotish nakshatra practice; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "natal.vedic.moon.uttara-ashadha",
+    "kind": "natal",
+    "tradition": "vedic",
+    "status": "reviewed",
+    "headline": "Moon in Uttara Ashadha",
+    "tension": "Slow and fair is the style of Uttara Ashadha. Its name suggests a later victory, and Vedic astrology connects it with patience, principle, and work that holds up. You may finish the course long after others drop out. Rest can feel like something you have to earn first.",
+    "question": null,
+    "fact": "Your sidereal birth Moon sits in {nakshatra} (pada {pada}, ruled by {lord}) at {degree} {rashi} ({ayanamsa} ayanamsa).",
+    "evidenceSlots": [
+      "nakshatra",
+      "pada",
+      "lord",
+      "degree",
+      "rashi",
+      "ayanamsa"
+    ],
+    "uncertaintyNote": "Each nakshatra spans 13°20' and the Moon moves roughly 13° a day; without a birth time, it almost always crosses a nakshatra boundary and several padas.",
+    "sources": [
+      "Original wording written for natal. Draws on classical Jyotish nakshatra practice; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "natal.vedic.moon.shravana",
+    "kind": "natal",
+    "tradition": "vedic",
+    "status": "reviewed",
+    "headline": "Moon in Shravana",
+    "tension": "People may tell you things they haven't told anyone else. Shravana means hearing, and Vedic astrology links a Moon here with listening, learning, and a good memory. Something said in passing years ago may come back word for word. Gossip and worry can get in by the same door, and a noisy day may follow you to bed.",
+    "question": null,
+    "fact": "Your sidereal birth Moon sits in {nakshatra} (pada {pada}, ruled by {lord}) at {degree} {rashi} ({ayanamsa} ayanamsa).",
+    "evidenceSlots": [
+      "nakshatra",
+      "pada",
+      "lord",
+      "degree",
+      "rashi",
+      "ayanamsa"
+    ],
+    "uncertaintyNote": "Each nakshatra spans 13°20' and the Moon moves roughly 13° a day; without a birth time, it almost always crosses a nakshatra boundary and several padas.",
+    "sources": [
+      "Original wording written for natal. Draws on classical Jyotish nakshatra practice; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "natal.vedic.moon.dhanishtha",
+    "kind": "natal",
+    "tradition": "vedic",
+    "status": "reviewed",
+    "headline": "Moon in Dhanishtha",
+    "tension": "Rhythm runs through Dhanishtha, whose symbol is a drum. Vedic astrology connects it with music, teamwork, and wealth that gets shared. In a group you may be the one who keeps time, tapping on the table while you do it. At home, others can feel they are being marched along.",
+    "question": null,
+    "fact": "Your sidereal birth Moon sits in {nakshatra} (pada {pada}, ruled by {lord}) at {degree} {rashi} ({ayanamsa} ayanamsa).",
+    "evidenceSlots": [
+      "nakshatra",
+      "pada",
+      "lord",
+      "degree",
+      "rashi",
+      "ayanamsa"
+    ],
+    "uncertaintyNote": "Each nakshatra spans 13°20' and the Moon moves roughly 13° a day; without a birth time, it almost always crosses a nakshatra boundary and several padas.",
+    "sources": [
+      "Original wording written for natal. Draws on classical Jyotish nakshatra practice; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "natal.vedic.moon.shatabhisha",
+    "kind": "natal",
+    "tradition": "vedic",
+    "status": "reviewed",
+    "headline": "Moon in Shatabhisha",
+    "tension": "The name Shatabhisha is often read as a hundred healers, and its symbol is an empty circle. In Vedic astrology its Moon is private and likes to look for causes and cures. You may read about a symptom at midnight, right to the end of the page. Time alone can restore you, and it can also go on too long.",
+    "question": null,
+    "fact": "Your sidereal birth Moon sits in {nakshatra} (pada {pada}, ruled by {lord}) at {degree} {rashi} ({ayanamsa} ayanamsa).",
+    "evidenceSlots": [
+      "nakshatra",
+      "pada",
+      "lord",
+      "degree",
+      "rashi",
+      "ayanamsa"
+    ],
+    "uncertaintyNote": "Each nakshatra spans 13°20' and the Moon moves roughly 13° a day; without a birth time, it almost always crosses a nakshatra boundary and several padas.",
+    "sources": [
+      "Original wording written for natal. Draws on classical Jyotish nakshatra practice; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "natal.vedic.moon.purva-bhadrapada",
+    "kind": "natal",
+    "tradition": "vedic",
+    "status": "reviewed",
+    "headline": "Moon in Purva Bhadrapada",
+    "tension": "Big ideas may keep you up late. Vedic astrology links Purva Bhadrapada with heat, strong belief, and a mild face that can turn fierce. You may be easygoing until a cause you care about comes up. Friends can be surprised by how far you are ready to take it, and you may be too.",
+    "question": null,
+    "fact": "Your sidereal birth Moon sits in {nakshatra} (pada {pada}, ruled by {lord}) at {degree} {rashi} ({ayanamsa} ayanamsa).",
+    "evidenceSlots": [
+      "nakshatra",
+      "pada",
+      "lord",
+      "degree",
+      "rashi",
+      "ayanamsa"
+    ],
+    "uncertaintyNote": "Each nakshatra spans 13°20' and the Moon moves roughly 13° a day; without a birth time, it almost always crosses a nakshatra boundary and several padas.",
+    "sources": [
+      "Original wording written for natal. Draws on classical Jyotish nakshatra practice; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "natal.vedic.moon.uttara-bhadrapada",
+    "kind": "natal",
+    "tradition": "vedic",
+    "status": "reviewed",
+    "headline": "Moon in Uttara Bhadrapada",
+    "tension": "Calm can be what people come to you for. Vedic astrology ties Uttara Bhadrapada to a serpent of the deep sea, and reads its Moon as patient and slow to anger. You may sit through a friend's long story without looking at the clock. What you feel yourself can stay so far down that nobody asks.",
+    "question": null,
+    "fact": "Your sidereal birth Moon sits in {nakshatra} (pada {pada}, ruled by {lord}) at {degree} {rashi} ({ayanamsa} ayanamsa).",
+    "evidenceSlots": [
+      "nakshatra",
+      "pada",
+      "lord",
+      "degree",
+      "rashi",
+      "ayanamsa"
+    ],
+    "uncertaintyNote": "Each nakshatra spans 13°20' and the Moon moves roughly 13° a day; without a birth time, it almost always crosses a nakshatra boundary and several padas.",
+    "sources": [
+      "Original wording written for natal. Draws on classical Jyotish nakshatra practice; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "natal.vedic.moon.revati",
+    "kind": "natal",
+    "tradition": "vedic",
+    "status": "reviewed",
+    "headline": "Moon in Revati",
+    "tension": "Last of the 27 lunar mansions, Revati belongs to Pushan, who guards travelers and herds. Vedic astrology finds kindness here, and a care for safe arrivals. After a late dinner, you may wait until a friend's light goes on before you drive away. Goodbyes can be hard for you, and other people's troubles may follow you home.",
+    "question": null,
+    "fact": "Your sidereal birth Moon sits in {nakshatra} (pada {pada}, ruled by {lord}) at {degree} {rashi} ({ayanamsa} ayanamsa).",
+    "evidenceSlots": [
+      "nakshatra",
+      "pada",
+      "lord",
+      "degree",
+      "rashi",
+      "ayanamsa"
+    ],
+    "uncertaintyNote": "Each nakshatra spans 13°20' and the Moon moves roughly 13° a day; without a birth time, it almost always crosses a nakshatra boundary and several padas.",
+    "sources": [
+      "Original wording written for natal. Draws on classical Jyotish nakshatra practice; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  }
+]

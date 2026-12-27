@@ -1,0 +1,285 @@
+/**
+ * Canonical Gene Keys IP-wall restriction tables for @natal/editorial.
+ * Pure, DOM-free, zero-dependency data module safe for Node, Workers, and browsers.
+ *
+ * Mirror of `natalengine@1.8.2` (`src/data/gene-key-labels.js`) and
+ * Wilhelm/Baynes hexagram titles (`src/data/hexagram-descriptions.js`),
+ * verified for 0-drift equality in `packages/editorial/tests/lint-and-ip-wall.test.js`.
+ *
+ * Used strictly as a negative filter to reject restricted vocabulary.
+ */
+
+/**
+ * All 64 [Shadow, Gift, Siddhi] triads (192 words, UK spelling matching natalengine@1.8.2).
+ */
+export const GK_SPECTRUM_TRIADS = Object.freeze({
+  1: Object.freeze(['Entropy', 'Freshness', 'Beauty']),
+  2: Object.freeze(['Dislocation', 'Orientation', 'Unity']),
+  3: Object.freeze(['Chaos', 'Innovation', 'Innocence']),
+  4: Object.freeze(['Intolerance', 'Understanding', 'Forgiveness']),
+  5: Object.freeze(['Impatience', 'Patience', 'Timelessness']),
+  6: Object.freeze(['Conflict', 'Diplomacy', 'Peace']),
+  7: Object.freeze(['Division', 'Guidance', 'Virtue']),
+  8: Object.freeze(['Mediocrity', 'Style', 'Exquisiteness']),
+  9: Object.freeze(['Inertia', 'Determination', 'Invincibility']),
+  10: Object.freeze(['Self-Obsession', 'Naturalness', 'Being']),
+  11: Object.freeze(['Obscurity', 'Idealism', 'Light']),
+  12: Object.freeze(['Vanity', 'Discrimination', 'Purity']),
+  13: Object.freeze(['Discord', 'Discernment', 'Empathy']),
+  14: Object.freeze(['Compromise', 'Competence', 'Bounteousness']),
+  15: Object.freeze(['Dullness', 'Magnetism', 'Florescence']),
+  16: Object.freeze(['Indifference', 'Versatility', 'Mastery']),
+  17: Object.freeze(['Opinion', 'Far-Sightedness', 'Omniscience']),
+  18: Object.freeze(['Judgement', 'Integrity', 'Perfection']),
+  19: Object.freeze(['Co-Dependence', 'Sensitivity', 'Sacrifice']),
+  20: Object.freeze(['Superficiality', 'Self-Assurance', 'Presence']),
+  21: Object.freeze(['Control', 'Authority', 'Valour']),
+  22: Object.freeze(['Dishonour', 'Graciousness', 'Grace']),
+  23: Object.freeze(['Complexity', 'Simplicity', 'Quintessence']),
+  24: Object.freeze(['Addiction', 'Invention', 'Silence']),
+  25: Object.freeze(['Constriction', 'Acceptance', 'Universal Love']),
+  26: Object.freeze(['Pride', 'Artfulness', 'Invisibility']),
+  27: Object.freeze(['Selfishness', 'Altruism', 'Selflessness']),
+  28: Object.freeze(['Purposelessness', 'Totality', 'Immortality']),
+  29: Object.freeze(['Half-Heartedness', 'Commitment', 'Devotion']),
+  30: Object.freeze(['Desire', 'Lightness', 'Rapture']),
+  31: Object.freeze(['Arrogance', 'Leadership', 'Humility']),
+  32: Object.freeze(['Failure', 'Preservation', 'Veneration']),
+  33: Object.freeze(['Forgetting', 'Mindfulness', 'Revelation']),
+  34: Object.freeze(['Force', 'Strength', 'Majesty']),
+  35: Object.freeze(['Hunger', 'Adventure', 'Boundlessness']),
+  36: Object.freeze(['Turbulence', 'Humanity', 'Compassion']),
+  37: Object.freeze(['Weakness', 'Equality', 'Tenderness']),
+  38: Object.freeze(['Struggle', 'Perseverance', 'Honour']),
+  39: Object.freeze(['Provocation', 'Dynamism', 'Liberation']),
+  40: Object.freeze(['Exhaustion', 'Resolve', 'Divine Will']),
+  41: Object.freeze(['Fantasy', 'Anticipation', 'Emanation']),
+  42: Object.freeze(['Expectation', 'Detachment', 'Celebration']),
+  43: Object.freeze(['Deafness', 'Insight', 'Epiphany']),
+  44: Object.freeze(['Interference', 'Teamwork', 'Synarchy']),
+  45: Object.freeze(['Dominance', 'Synergy', 'Communion']),
+  46: Object.freeze(['Seriousness', 'Delight', 'Ecstasy']),
+  47: Object.freeze(['Oppression', 'Transmutation', 'Transfiguration']),
+  48: Object.freeze(['Inadequacy', 'Resourcefulness', 'Wisdom']),
+  49: Object.freeze(['Reaction', 'Revolution', 'Rebirth']),
+  50: Object.freeze(['Corruption', 'Equilibrium', 'Harmony']),
+  51: Object.freeze(['Agitation', 'Initiative', 'Awakening']),
+  52: Object.freeze(['Stress', 'Restraint', 'Stillness']),
+  53: Object.freeze(['Immaturity', 'Expansion', 'Superabundance']),
+  54: Object.freeze(['Greed', 'Aspiration', 'Ascension']),
+  55: Object.freeze(['Victimisation', 'Freedom', 'Freedom']),
+  56: Object.freeze(['Distraction', 'Enrichment', 'Intoxication']),
+  57: Object.freeze(['Unease', 'Intuition', 'Clarity']),
+  58: Object.freeze(['Dissatisfaction', 'Vitality', 'Bliss']),
+  59: Object.freeze(['Dishonesty', 'Intimacy', 'Transparency']),
+  60: Object.freeze(['Limitation', 'Realism', 'Justice']),
+  61: Object.freeze(['Psychosis', 'Inspiration', 'Sanctity']),
+  62: Object.freeze(['Intellect', 'Precision', 'Impeccability']),
+  63: Object.freeze(['Doubt', 'Inquiry', 'Truth']),
+  64: Object.freeze(['Confusion', 'Imagination', 'Illumination'])
+});
+
+/**
+ * US/UK spelling and hyphenation variants of triad words.
+ */
+export const GK_SPECTRUM_VARIANTS = Object.freeze([
+  'Judgment',
+  'Honor',
+  'Dishonor',
+  'Valor',
+  'Victimization',
+  'Self Obsession',
+  'Self Assurance',
+  'Co Dependence',
+  'Far Sightedness',
+  'Half Heartedness'
+]);
+
+/**
+ * All 21 canonical Codon Ring names keyed by amino-acid ring id (matching natalengine@1.8.2).
+ */
+export const GK_CODON_RING_NAMES = Object.freeze({
+  glycine: 'Ring of Alchemy',
+  asparagine: 'Ring of Destiny',
+  proline: 'Ring of Divinity',
+  lysine: 'Ring of Fire',
+  isoleucine: 'Ring of Gaia',
+  arginine: 'Ring of Humanity',
+  'glutamic-acid': 'Ring of the Illuminati',
+  'aspartic-acid': 'Ring of Illusion',
+  leucine: 'Ring of Life and Death',
+  threonine: 'Ring of Light',
+  alanine: 'Ring of Matter',
+  tryptophan: 'Ring of Miracles',
+  tyrosine: 'Ring of No Return',
+  methionine: 'Ring of Origin',
+  cysteine: 'Ring of Prosperity',
+  glutamine: 'Ring of Purification',
+  serine: 'Ring of Seeking',
+  stop: 'Ring of Trials',
+  valine: 'Ring of Union',
+  phenylalanine: 'Ring of Water',
+  histidine: 'Ring of Whirlwind'
+});
+
+/**
+ * Additional nested ring name (gate 12 nested in Trials).
+ */
+export const GK_EXTRA_RING_NAMES = Object.freeze(['Ring of Secrets']);
+
+/**
+ * Always-banned Gene Keys phrases, course names, trademarked terms, and author references.
+ */
+export const GK_ALWAYS_BANNED_PHRASES = Object.freeze([
+  'gene key',
+  'gene keys',
+  'genekeys',
+  'hologenetic',
+  'hologenetic profile',
+  'golden path',
+  'activation sequence',
+  'venus sequence',
+  'pearl sequence',
+  'prime gifts',
+  'codon ring',
+  'codon rings',
+  'programming partner',
+  'programming partners',
+  'richard rudd',
+  'siddhi',
+  'siddhic',
+  'shadow frequency',
+  'gift frequency',
+  'siddhi frequency',
+  'repressive nature',
+  'reactive nature',
+  '64 ways',
+  'pathway of challenge',
+  'pathway of breakthrough',
+  'pathway of core stability',
+  'pathway of dharma',
+  'pathway of karma',
+  'pathway of intelligence',
+  'pathway of love',
+  'pathway of realisation',
+  'pathway of realization',
+  'pathway of initiative',
+  'pathway of growth',
+  'pathway of service',
+  'sphere of attraction',
+  'sphere of radiance',
+  'sphere of vocation',
+  'sphere of culture',
+  'sphere of purpose'
+]);
+
+/**
+ * Distinctive Rudd coinages and hallmark spectrum terms banned case-insensitively in all entries.
+ */
+export const GK_COINAGE_WORDS = Object.freeze([
+  'siddhi',
+  'siddhic',
+  'synarchy',
+  'florescence',
+  'superabundance',
+  'bounteousness',
+  'exquisiteness',
+  'quintessence',
+  'omniscience',
+  'impeccability',
+  'boundlessness',
+  'purposelessness',
+  'half-heartedness',
+  'far-sightedness',
+  'self-obsession',
+  'self-assurance',
+  'co-dependence',
+  'victimisation',
+  'victimization',
+  'transfiguration',
+  'transmutation',
+  'emanation',
+  'veneration',
+  'invincibility',
+  'timelessness',
+  'dishonour',
+  'dishonor',
+  'valour',
+  'valor',
+  'graciousness',
+  'sanctity',
+  'rapture',
+  'ecstasy',
+  'divine will',
+  'universal love'
+]);
+
+/**
+ * Wilhelm/Baynes (1950, copyrighted) English hexagram titles banned as `hexagram.N` headlines.
+ */
+export const WILHELM_BAYNES_TITLES = Object.freeze({
+  1: 'The Creative',
+  2: 'The Receptive',
+  3: 'Difficulty at the Beginning',
+  4: 'Youthful Folly',
+  5: 'Waiting',
+  6: 'Conflict',
+  7: 'The Army',
+  8: 'Holding Together',
+  9: 'The Taming Power of the Small',
+  10: 'Treading',
+  11: 'Peace',
+  12: 'Standstill',
+  13: 'Fellowship with Men',
+  14: 'Possession in Great Measure',
+  15: 'Modesty',
+  16: 'Enthusiasm',
+  17: 'Following',
+  18: 'Work on What Has Been Spoiled',
+  19: 'Approach',
+  20: 'Contemplation',
+  21: 'Biting Through',
+  22: 'Grace',
+  23: 'Splitting Apart',
+  24: 'Return',
+  25: 'Innocence',
+  26: 'The Taming Power of the Great',
+  27: 'The Corners of the Mouth',
+  28: 'Preponderance of the Great',
+  29: 'The Abysmal',
+  30: 'The Clinging',
+  31: 'Influence',
+  32: 'Duration',
+  33: 'Retreat',
+  34: 'The Power of the Great',
+  35: 'Progress',
+  36: 'Darkening of the Light',
+  37: 'The Family',
+  38: 'Opposition',
+  39: 'Obstruction',
+  40: 'Deliverance',
+  41: 'Decrease',
+  42: 'Increase',
+  43: 'Break-through',
+  44: 'Coming to Meet',
+  45: 'Gathering Together',
+  46: 'Pushing Upward',
+  47: 'Oppression',
+  48: 'The Well',
+  49: 'Revolution',
+  50: 'The Cauldron',
+  51: 'The Arousing',
+  52: 'Keeping Still',
+  53: 'Development',
+  54: 'The Marrying Maiden',
+  55: 'Abundance',
+  56: 'The Wanderer',
+  57: 'The Gentle',
+  58: 'The Joyous',
+  59: 'Dispersion',
+  60: 'Limitation',
+  61: 'Inner Truth',
+  62: 'Preponderance of the Small',
+  63: 'After Completion',
+  64: 'Before Completion'
+});

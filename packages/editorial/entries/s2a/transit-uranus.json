@@ -1,0 +1,776 @@
+[
+  {
+    "id": "transit.uranus.conjunction.sun",
+    "kind": "transit",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "Uranus conjunct natal Sun",
+    "tension": "Uranus takes about 84 years to go around the zodiac, so it may meet your Sun only once. Western astrology reads this as a wish to live more on your own terms. You may change your work, your look, or your mind. People who liked the old version can need time to catch up.",
+    "question": null,
+    "fact": "{transitBody} is crossing your birth {natalPoint} ({orbDeg}° from exact, {direction}).",
+    "evidenceSlots": [
+      "transitBody",
+      "natalPoint",
+      "orbDeg",
+      "direction",
+      "startDate",
+      "endDate",
+      "peakDates"
+    ],
+    "uncertaintyNote": "Without a birth time, your birth Sun can sit up to half a degree either way, which can move these dates by a month or more, since Uranus moves slowly.",
+    "sources": [
+      "Original wording written for natal. Draws on standard Western astrological transit practice; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "transit.uranus.hard.sun",
+    "kind": "transit",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "Uranus square or opposite natal Sun",
+    "tension": "You may get restless with a life that looked fine last year. Western astrology describes Uranus square or opposite your Sun as a push for room to move. Rules, bosses, and routines can start to itch. It can be hard to tell if you need a real change or just a day off.",
+    "question": null,
+    "fact": "{transitBody} is {angle}° from your birth {natalPoint} ({orbDeg}° from exact, {direction}).",
+    "evidenceSlots": [
+      "transitBody",
+      "angle",
+      "natalPoint",
+      "orbDeg",
+      "direction",
+      "startDate",
+      "endDate",
+      "peakDates"
+    ],
+    "uncertaintyNote": "Without a birth time, your birth Sun can sit up to half a degree either way, which can move these dates by a month or more, since Uranus moves slowly.",
+    "sources": [
+      "Original wording written for natal. Draws on standard Western astrological transit practice; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "transit.uranus.soft.sun",
+    "kind": "transit",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "Uranus trine or sextile natal Sun",
+    "tension": "Change can feel like fresh air under this easy angle. In Western astrology, Uranus trine or sextile your Sun goes with new ideas you can use. You may try a different route, tool, or crowd and like it. Since nothing forces the change, old habits may win by default.",
+    "question": null,
+    "fact": "{transitBody} is {angle}° from your birth {natalPoint} ({orbDeg}° from exact, {direction}).",
+    "evidenceSlots": [
+      "transitBody",
+      "angle",
+      "natalPoint",
+      "orbDeg",
+      "direction",
+      "startDate",
+      "endDate",
+      "peakDates"
+    ],
+    "uncertaintyNote": "Without a birth time, your birth Sun can sit up to half a degree either way, which can move these dates by a month or more, since Uranus moves slowly.",
+    "sources": [
+      "Original wording written for natal. Draws on standard Western astrological transit practice; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "transit.uranus.conjunction.moon",
+    "kind": "transit",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "Uranus conjunct natal Moon",
+    "tension": "Home and mood can change tempo with Uranus on your Moon. Western astrology says feelings may come suddenly and want space. You might move a wall, move house, or just stop doing Sundays the usual way. Daily life can be uneven while you work out what you need.",
+    "question": null,
+    "fact": "{transitBody} is crossing your birth {natalPoint} ({orbDeg}° from exact, {direction}).",
+    "evidenceSlots": [
+      "transitBody",
+      "natalPoint",
+      "orbDeg",
+      "direction",
+      "startDate",
+      "endDate",
+      "peakDates"
+    ],
+    "uncertaintyNote": "Your birth Moon moves about half a degree an hour, so this chapter needs a birth time. With an approximate time, it shows only when its dates hold to within two weeks.",
+    "sources": [
+      "Original wording written for natal. Draws on standard Western astrological transit practice; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "transit.uranus.hard.moon",
+    "kind": "transit",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "Uranus square or opposite natal Moon",
+    "tension": "A quiet evening may not stay quiet. In Western astrology, Uranus square or opposite your Moon is restlessness around home and closeness. You may want company and want to be left alone within the same hour. People who live with you can find the switch hard to follow.",
+    "question": null,
+    "fact": "{transitBody} is {angle}° from your birth {natalPoint} ({orbDeg}° from exact, {direction}).",
+    "evidenceSlots": [
+      "transitBody",
+      "angle",
+      "natalPoint",
+      "orbDeg",
+      "direction",
+      "startDate",
+      "endDate",
+      "peakDates"
+    ],
+    "uncertaintyNote": "Your birth Moon moves about half a degree an hour, so this chapter needs a birth time. With an approximate time, it shows only when its dates hold to within two weeks.",
+    "sources": [
+      "Original wording written for natal. Draws on standard Western astrological transit practice; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "transit.uranus.soft.moon",
+    "kind": "transit",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "Uranus trine or sextile natal Moon",
+    "tension": "Moving the furniture can be a real pleasure here. Western astrology links Uranus trine or sextile your Moon with lighter feelings and more room in family life. You may get to know the neighbors, or let go of an old worry. With so much that is new, the ordinary chores can slide.",
+    "question": null,
+    "fact": "{transitBody} is {angle}° from your birth {natalPoint} ({orbDeg}° from exact, {direction}).",
+    "evidenceSlots": [
+      "transitBody",
+      "angle",
+      "natalPoint",
+      "orbDeg",
+      "direction",
+      "startDate",
+      "endDate",
+      "peakDates"
+    ],
+    "uncertaintyNote": "Your birth Moon moves about half a degree an hour, so this chapter needs a birth time. With an approximate time, it shows only when its dates hold to within two weeks.",
+    "sources": [
+      "Original wording written for natal. Draws on standard Western astrological transit practice; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "transit.uranus.conjunction.mercury",
+    "kind": "transit",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "Uranus conjunct natal Mercury",
+    "tension": "Ideas may arrive faster than you can write them down. Western astrology reads Uranus on your Mercury as a jolt to how you think and speak. You may drop an opinion you have held for years. Sitting through a slow meeting can be hard work.",
+    "question": null,
+    "fact": "{transitBody} is crossing your birth {natalPoint} ({orbDeg}° from exact, {direction}).",
+    "evidenceSlots": [
+      "transitBody",
+      "natalPoint",
+      "orbDeg",
+      "direction",
+      "startDate",
+      "endDate",
+      "peakDates"
+    ],
+    "uncertaintyNote": "Without a birth time, your birth Mercury can sit up to about a degree either way, which can move these dates by a few months.",
+    "sources": [
+      "Original wording written for natal. Draws on standard Western astrological transit practice; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "transit.uranus.hard.mercury",
+    "kind": "transit",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "Uranus square or opposite natal Mercury",
+    "tension": "You might send the message first and read it second. Quick thinking with rough edges is how Western astrology sees Uranus square or opposite your Mercury. You may spot the flaw in a plan before anyone else, and say so bluntly. Too many open tabs can leave you jumpy by evening.",
+    "question": null,
+    "fact": "{transitBody} is {angle}° from your birth {natalPoint} ({orbDeg}° from exact, {direction}).",
+    "evidenceSlots": [
+      "transitBody",
+      "angle",
+      "natalPoint",
+      "orbDeg",
+      "direction",
+      "startDate",
+      "endDate",
+      "peakDates"
+    ],
+    "uncertaintyNote": "Without a birth time, your birth Mercury can sit up to about a degree either way, which can move these dates by a few months.",
+    "sources": [
+      "Original wording written for natal. Draws on standard Western astrological transit practice; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "transit.uranus.soft.mercury",
+    "kind": "transit",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "Uranus trine or sextile natal Mercury",
+    "tension": "An odd question can lead somewhere useful. Western astrology ties this easy angle from Uranus to your Mercury with fresh thinking and quick learning. You may pick up a tool, a language, or a shortcut with less effort. Writing things down can be the dull part, and good ideas may get lost without it.",
+    "question": null,
+    "fact": "{transitBody} is {angle}° from your birth {natalPoint} ({orbDeg}° from exact, {direction}).",
+    "evidenceSlots": [
+      "transitBody",
+      "angle",
+      "natalPoint",
+      "orbDeg",
+      "direction",
+      "startDate",
+      "endDate",
+      "peakDates"
+    ],
+    "uncertaintyNote": "Without a birth time, your birth Mercury can sit up to about a degree either way, which can move these dates by a few months.",
+    "sources": [
+      "Original wording written for natal. Draws on standard Western astrological transit practice; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "transit.uranus.conjunction.venus",
+    "kind": "transit",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "Uranus conjunct natal Venus",
+    "tension": "Your type may change, in people or in paint colors. In Western astrology, Uranus on your Venus is a new taste in love, friends, and beauty. You may want more freedom with someone, or like a person who is nothing like the last one. Spending can turn a bit impulsive too.",
+    "question": null,
+    "fact": "{transitBody} is crossing your birth {natalPoint} ({orbDeg}° from exact, {direction}).",
+    "evidenceSlots": [
+      "transitBody",
+      "natalPoint",
+      "orbDeg",
+      "direction",
+      "startDate",
+      "endDate",
+      "peakDates"
+    ],
+    "uncertaintyNote": "Without a birth time, your birth Venus can sit up to half a degree or so either way, which can move these dates by a month or two.",
+    "sources": [
+      "Original wording written for natal. Draws on standard Western astrological transit practice; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "transit.uranus.hard.venus",
+    "kind": "transit",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "Uranus square or opposite natal Venus",
+    "tension": "Closeness and freedom can pull in different directions. Western astrology reads Uranus square or opposite your Venus as restlessness around love and spending. You may be surprised by what bores you or who catches your eye. Asking for space can sound like leaving, even when you only mean an evening.",
+    "question": null,
+    "fact": "{transitBody} is {angle}° from your birth {natalPoint} ({orbDeg}° from exact, {direction}).",
+    "evidenceSlots": [
+      "transitBody",
+      "angle",
+      "natalPoint",
+      "orbDeg",
+      "direction",
+      "startDate",
+      "endDate",
+      "peakDates"
+    ],
+    "uncertaintyNote": "Without a birth time, your birth Venus can sit up to half a degree or so either way, which can move these dates by a month or two.",
+    "sources": [
+      "Original wording written for natal. Draws on standard Western astrological transit practice; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "transit.uranus.soft.venus",
+    "kind": "transit",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "Uranus trine or sextile natal Venus",
+    "tension": "New faces can be good for you. This easy angle from Uranus to your Venus goes with fresh friendship and style in Western astrology. You may wear the bright thing, or go to the show alone and have a fine time. The fun can be in the newness, and some of it may wear off.",
+    "question": null,
+    "fact": "{transitBody} is {angle}° from your birth {natalPoint} ({orbDeg}° from exact, {direction}).",
+    "evidenceSlots": [
+      "transitBody",
+      "angle",
+      "natalPoint",
+      "orbDeg",
+      "direction",
+      "startDate",
+      "endDate",
+      "peakDates"
+    ],
+    "uncertaintyNote": "Without a birth time, your birth Venus can sit up to half a degree or so either way, which can move these dates by a month or two.",
+    "sources": [
+      "Original wording written for natal. Draws on standard Western astrological transit practice; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "transit.uranus.conjunction.mars",
+    "kind": "transit",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "Uranus conjunct natal Mars",
+    "tension": "Being told how to do it may wear thin. Western astrology reads Uranus on your Mars as sudden energy and a need to do things your own way. Starting over can feel exciting. In a hurry you may skip a step, and the second try often goes better than the first.",
+    "question": null,
+    "fact": "{transitBody} is crossing your birth {natalPoint} ({orbDeg}° from exact, {direction}).",
+    "evidenceSlots": [
+      "transitBody",
+      "natalPoint",
+      "orbDeg",
+      "direction",
+      "startDate",
+      "endDate",
+      "peakDates"
+    ],
+    "uncertaintyNote": "Without a birth time, your birth Mars can sit a little under half a degree either way, which can move these dates by about a month.",
+    "sources": [
+      "Original wording written for natal. Draws on standard Western astrological transit practice; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "transit.uranus.hard.mars",
+    "kind": "transit",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "Uranus square or opposite natal Mars",
+    "tension": "Patience can run short with Uranus square or opposite your Mars. In Western astrology it stands for energy that comes in bursts. You may argue, quit, or sprint on an impulse. When the heat has gone, you may find that the point was fair and the timing was poor.",
+    "question": null,
+    "fact": "{transitBody} is {angle}° from your birth {natalPoint} ({orbDeg}° from exact, {direction}).",
+    "evidenceSlots": [
+      "transitBody",
+      "angle",
+      "natalPoint",
+      "orbDeg",
+      "direction",
+      "startDate",
+      "endDate",
+      "peakDates"
+    ],
+    "uncertaintyNote": "Without a birth time, your birth Mars can sit a little under half a degree either way, which can move these dates by about a month.",
+    "sources": [
+      "Original wording written for natal. Draws on standard Western astrological transit practice; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "transit.uranus.soft.mars",
+    "kind": "transit",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "Uranus trine or sextile natal Mars",
+    "tension": "There may be a quicker way, and you may be the one to find it. Western astrology describes Uranus trine or sextile your Mars as brisk, inventive energy. You might change how you train, work, or fix things and wonder why you waited. Boredom can set in once the new way is normal.",
+    "question": null,
+    "fact": "{transitBody} is {angle}° from your birth {natalPoint} ({orbDeg}° from exact, {direction}).",
+    "evidenceSlots": [
+      "transitBody",
+      "angle",
+      "natalPoint",
+      "orbDeg",
+      "direction",
+      "startDate",
+      "endDate",
+      "peakDates"
+    ],
+    "uncertaintyNote": "Without a birth time, your birth Mars can sit a little under half a degree either way, which can move these dates by about a month.",
+    "sources": [
+      "Original wording written for natal. Draws on standard Western astrological transit practice; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "transit.uranus.conjunction.jupiter",
+    "kind": "transit",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "Uranus conjunct natal Jupiter",
+    "tension": "The wider world can suddenly look close. In Western astrology, Uranus on your Jupiter is a jump in what seems possible. You may book the trip, change subjects, or question something you were raised to believe. Big hopes can change direction quickly, sometimes before the last plan is finished.",
+    "question": null,
+    "fact": "{transitBody} is crossing your birth {natalPoint} ({orbDeg}° from exact, {direction}).",
+    "evidenceSlots": [
+      "transitBody",
+      "natalPoint",
+      "orbDeg",
+      "direction",
+      "startDate",
+      "endDate",
+      "peakDates"
+    ],
+    "uncertaintyNote": "Birth time barely moves your birth Jupiter, up to about an eighth of a degree, but Uranus is slow enough that this can still move the dates by a week or so.",
+    "sources": [
+      "Original wording written for natal. Draws on standard Western astrological transit practice; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "transit.uranus.hard.jupiter",
+    "kind": "transit",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "Uranus square or opposite natal Jupiter",
+    "tension": "A big chance can look better at midnight than at breakfast. Western astrology reads Uranus square or opposite your Jupiter as hope with a taste for risk. You may want to try the untested thing. The idea and the hurry can be hard to tell apart.",
+    "question": null,
+    "fact": "{transitBody} is {angle}° from your birth {natalPoint} ({orbDeg}° from exact, {direction}).",
+    "evidenceSlots": [
+      "transitBody",
+      "angle",
+      "natalPoint",
+      "orbDeg",
+      "direction",
+      "startDate",
+      "endDate",
+      "peakDates"
+    ],
+    "uncertaintyNote": "Birth time barely moves your birth Jupiter, up to about an eighth of a degree, but Uranus is slow enough that this can still move the dates by a week or so.",
+    "sources": [
+      "Original wording written for natal. Draws on standard Western astrological transit practice; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "transit.uranus.soft.jupiter",
+    "kind": "transit",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "Uranus trine or sextile natal Jupiter",
+    "tension": "Curiosity may take you somewhere good. Western astrology connects Uranus trine or sextile your Jupiter with happy detours in study, travel, and belief. You might say yes to an odd invitation and learn something. With several doors open, picking one can take a while.",
+    "question": null,
+    "fact": "{transitBody} is {angle}° from your birth {natalPoint} ({orbDeg}° from exact, {direction}).",
+    "evidenceSlots": [
+      "transitBody",
+      "angle",
+      "natalPoint",
+      "orbDeg",
+      "direction",
+      "startDate",
+      "endDate",
+      "peakDates"
+    ],
+    "uncertaintyNote": "Birth time barely moves your birth Jupiter, up to about an eighth of a degree, but Uranus is slow enough that this can still move the dates by a week or so.",
+    "sources": [
+      "Original wording written for natal. Draws on standard Western astrological transit practice; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "transit.uranus.conjunction.saturn",
+    "kind": "transit",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "Uranus conjunct natal Saturn",
+    "tension": "Old rules may stop making sense to you. In Western astrology, Uranus crossing your Saturn shakes up duty, work, and long habit. You may drop something you have done the same way for years. It can be freeing and a bit unsettling in the same week.",
+    "question": null,
+    "fact": "{transitBody} is crossing your birth {natalPoint} ({orbDeg}° from exact, {direction}).",
+    "evidenceSlots": [
+      "transitBody",
+      "natalPoint",
+      "orbDeg",
+      "direction",
+      "startDate",
+      "endDate",
+      "peakDates"
+    ],
+    "uncertaintyNote": "Birth time barely moves your birth Saturn, well under a tenth of a degree, so these dates usually hold to within several days.",
+    "sources": [
+      "Original wording written for natal. Draws on standard Western astrological transit practice; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "transit.uranus.hard.saturn",
+    "kind": "transit",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "Uranus square or opposite natal Saturn",
+    "tension": "A tried and tested way of working may start to creak. Change strains against stability in the Western astrology view of Uranus square or opposite your Saturn. You may defend the old system in the morning and want to scrap it by night. Changing one part at a time can be slower and easier to live with.",
+    "question": null,
+    "fact": "{transitBody} is {angle}° from your birth {natalPoint} ({orbDeg}° from exact, {direction}).",
+    "evidenceSlots": [
+      "transitBody",
+      "angle",
+      "natalPoint",
+      "orbDeg",
+      "direction",
+      "startDate",
+      "endDate",
+      "peakDates"
+    ],
+    "uncertaintyNote": "Birth time barely moves your birth Saturn, well under a tenth of a degree, so these dates usually hold to within several days.",
+    "sources": [
+      "Original wording written for natal. Draws on standard Western astrological transit practice; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "transit.uranus.soft.saturn",
+    "kind": "transit",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "Uranus trine or sextile natal Saturn",
+    "tension": "Useful change can be fairly painless with this easy angle. Western astrology links Uranus and your Saturn here with reform in work and duty. You may update a system, a role, or a rule without much protest. The gains tend to be practical, so few people may comment on them.",
+    "question": null,
+    "fact": "{transitBody} is {angle}° from your birth {natalPoint} ({orbDeg}° from exact, {direction}).",
+    "evidenceSlots": [
+      "transitBody",
+      "angle",
+      "natalPoint",
+      "orbDeg",
+      "direction",
+      "startDate",
+      "endDate",
+      "peakDates"
+    ],
+    "uncertaintyNote": "Birth time barely moves your birth Saturn, well under a tenth of a degree, so these dates usually hold to within several days.",
+    "sources": [
+      "Original wording written for natal. Draws on standard Western astrological transit practice; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "transit.uranus.conjunction.ascendant",
+    "kind": "transit",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "Uranus conjunct natal Ascendant",
+    "tension": "You may want to look, dress, or act differently. Western astrology ties the Ascendant to how you meet the world, and reads Uranus there as a break with your old image. Your opinions may come out more freely than people are used to. Some can be startled, and a few may be pleased.",
+    "question": null,
+    "fact": "{transitBody} is crossing your birth {natalPoint} ({orbDeg}° from exact, {direction}).",
+    "evidenceSlots": [
+      "transitBody",
+      "natalPoint",
+      "orbDeg",
+      "direction",
+      "startDate",
+      "endDate",
+      "peakDates"
+    ],
+    "uncertaintyNote": "Your rising degree moves about a degree every four minutes, so this chapter needs a birth time. With an approximate time, it shows only if the rising sign narrows to one or two and the dates stay within two weeks.",
+    "sources": [
+      "Original wording written for natal. Draws on standard Western astrological transit practice; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "transit.uranus.hard.ascendant",
+    "kind": "transit",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "Uranus square or opposite natal Ascendant",
+    "tension": "Someone close may surprise you, or you may surprise them. In Western astrology, Uranus square or opposite your Ascendant is change that comes through other people. A set arrangement can come up for discussion. Room to breathe is often the real subject of a small quarrel.",
+    "question": null,
+    "fact": "{transitBody} is {angle}° from your birth {natalPoint} ({orbDeg}° from exact, {direction}).",
+    "evidenceSlots": [
+      "transitBody",
+      "angle",
+      "natalPoint",
+      "orbDeg",
+      "direction",
+      "startDate",
+      "endDate",
+      "peakDates"
+    ],
+    "uncertaintyNote": "Your rising degree moves about a degree every four minutes, so this chapter needs a birth time. With an approximate time, it shows only if the rising sign narrows to one or two and the dates stay within two weeks.",
+    "sources": [
+      "Original wording written for natal. Draws on standard Western astrological transit practice; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "transit.uranus.soft.ascendant",
+    "kind": "transit",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "Uranus trine or sextile natal Ascendant",
+    "tension": "Being a little odd can work in your favor. Western astrology reads Uranus trine or sextile your Ascendant as an easy, open way of meeting people. You may try a new look or a new scene and feel at home in it. Some of what you try may not last past the season.",
+    "question": null,
+    "fact": "{transitBody} is {angle}° from your birth {natalPoint} ({orbDeg}° from exact, {direction}).",
+    "evidenceSlots": [
+      "transitBody",
+      "angle",
+      "natalPoint",
+      "orbDeg",
+      "direction",
+      "startDate",
+      "endDate",
+      "peakDates"
+    ],
+    "uncertaintyNote": "Your rising degree moves about a degree every four minutes, so this chapter needs a birth time. With an approximate time, it shows only if the rising sign narrows to one or two and the dates stay within two weeks.",
+    "sources": [
+      "Original wording written for natal. Draws on standard Western astrological transit practice; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "transit.uranus.conjunction.midheaven",
+    "kind": "transit",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "Uranus conjunct natal Midheaven",
+    "tension": "The next rung of the ladder may interest you less than it did. The Midheaven is the career point in Western astrology, and Uranus there is read as a break from a set path. You may switch fields, or start something of your own. Explaining it at a family dinner can be the hard part.",
+    "question": null,
+    "fact": "{transitBody} is crossing your birth {natalPoint} ({orbDeg}° from exact, {direction}).",
+    "evidenceSlots": [
+      "transitBody",
+      "natalPoint",
+      "orbDeg",
+      "direction",
+      "startDate",
+      "endDate",
+      "peakDates"
+    ],
+    "uncertaintyNote": "Your Midheaven moves about a degree every four minutes, so this chapter needs a birth time. With an approximate time, it shows only if its sign narrows to one or two and the dates stay within two weeks.",
+    "sources": [
+      "Original wording written for natal. Draws on standard Western astrological transit practice; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "transit.uranus.hard.midheaven",
+    "kind": "transit",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "Uranus square or opposite natal Midheaven",
+    "tension": "Work can feel too small, or just too fixed. Western astrology reads Uranus square or opposite your Midheaven as restlessness about your role. You may argue with a manager, or redesign your job in your head on the way home. Wanting something else can be clear long before you know what it is.",
+    "question": null,
+    "fact": "{transitBody} is {angle}° from your birth {natalPoint} ({orbDeg}° from exact, {direction}).",
+    "evidenceSlots": [
+      "transitBody",
+      "angle",
+      "natalPoint",
+      "orbDeg",
+      "direction",
+      "startDate",
+      "endDate",
+      "peakDates"
+    ],
+    "uncertaintyNote": "Your Midheaven moves about a degree every four minutes, so this chapter needs a birth time. With an approximate time, it shows only if its sign narrows to one or two and the dates stay within two weeks.",
+    "sources": [
+      "Original wording written for natal. Draws on standard Western astrological transit practice; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "transit.uranus.soft.midheaven",
+    "kind": "transit",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "Uranus trine or sextile natal Midheaven",
+    "tension": "An unusual skill may turn out to be useful. In Western astrology, this easy angle from Uranus to your Midheaven goes with fresh openings in your working life. You might pitch the strange idea and find people curious. It can take nerve to go first, even when the mood is friendly.",
+    "question": null,
+    "fact": "{transitBody} is {angle}° from your birth {natalPoint} ({orbDeg}° from exact, {direction}).",
+    "evidenceSlots": [
+      "transitBody",
+      "angle",
+      "natalPoint",
+      "orbDeg",
+      "direction",
+      "startDate",
+      "endDate",
+      "peakDates"
+    ],
+    "uncertaintyNote": "Your Midheaven moves about a degree every four minutes, so this chapter needs a birth time. With an approximate time, it shows only if its sign narrows to one or two and the dates stay within two weeks.",
+    "sources": [
+      "Original wording written for natal. Draws on standard Western astrological transit practice; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  }
+]

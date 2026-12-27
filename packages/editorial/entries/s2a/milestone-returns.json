@@ -1,0 +1,83 @@
+[
+  {
+    "id": "cycle.saturn.return-first",
+    "kind": "cycle",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "First Saturn Return",
+    "tension": "Between about 28 and 30, choices can start to feel more lasting. Western astrology calls this the first Saturn return, when Saturn gets back to its place at your birth. You may look hard at your job, your partner, or your rent. Friends may be settling down or breaking up, and comparing can be tiring.",
+    "question": null,
+    "fact": "{transitBody} makes its first return to the degree it held at your birth ({orbDeg}° from exact, {direction}).",
+    "evidenceSlots": [
+      "transitBody",
+      "orbDeg",
+      "direction",
+      "startDate",
+      "endDate",
+      "peakDates"
+    ],
+    "uncertaintyNote": "Birth time barely moves where Saturn stood when you were born, so these dates usually hold to within a day or so.",
+    "sources": [
+      "Original wording written for natal. Draws on standard Western astrological transit practice; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "cycle.saturn.return-second",
+    "kind": "cycle",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "Second Saturn Return",
+    "tension": "Close to 60, Saturn comes back a second time, and Western astrology reads it as a look over your working life. You may think about what to finish, what to hand on, and what to stop doing. On some days that can feel sad, and on others like a weight off.",
+    "question": null,
+    "fact": "{transitBody} makes its second return to the degree it held at your birth ({orbDeg}° from exact, {direction}).",
+    "evidenceSlots": [
+      "transitBody",
+      "orbDeg",
+      "direction",
+      "startDate",
+      "endDate",
+      "peakDates"
+    ],
+    "uncertaintyNote": "Birth time barely moves where Saturn stood when you were born, so these dates usually hold to within a day or so.",
+    "sources": [
+      "Original wording written for natal. Draws on standard Western astrological transit practice; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "cycle.chiron.return",
+    "kind": "cycle",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "Chiron Return",
+    "tension": "Near your fiftieth birthday, Chiron gets back to where it was when you were born. Modern Western astrology links it with an old hurt and what you have learned from living with it. Talking about it may come more easily now. The sore spot can still be sore, even on a good day.",
+    "question": null,
+    "fact": "{transitBody} returns to the degree it held at your birth ({orbDeg}° from exact, {direction}).",
+    "evidenceSlots": [
+      "transitBody",
+      "orbDeg",
+      "direction",
+      "startDate",
+      "endDate",
+      "peakDates"
+    ],
+    "uncertaintyNote": "Birth time barely moves where Chiron stood when you were born, so these dates usually hold to within a day or two.",
+    "sources": [
+      "Original wording written for natal. Draws on standard Western astrological transit practice; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  }
+]

@@ -1,0 +1,212 @@
+[
+  {
+    "id": "hd.strategy.generator",
+    "kind": "natal",
+    "tradition": "human-design",
+    "status": "reviewed",
+    "headline": "Generator Strategy",
+    "tension": "Something outside you tends to come first: a question, a smell, a friend with a broken bike. The Generator strategy in Human Design is to wait to respond. Your gut may answer before you do, and work that began that way can feel lighter. Waiting may also look like laziness, to others and now and then to you.",
+    "question": null,
+    "fact": "Your Human Design strategy is {strategy}.",
+    "evidenceSlots": [
+      "strategy"
+    ],
+    "uncertaintyNote": "Without a birth time, a moving Moon gate can change defined channels and shift your type and strategy.",
+    "sources": [
+      "Original wording written for natal describing Human Design strategy; no external keynotes copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "hd.strategy.manifesting-generator",
+    "kind": "natal",
+    "tradition": "human-design",
+    "status": "reviewed",
+    "headline": "Manifesting Generator Strategy",
+    "tension": "Waiting may not sound like you at all. Human Design still gives the Manifesting Generator a strategy of responding first and then telling people what is coming. You can be three steps in before anybody knows there was a plan. A short heads-up often feels like a delay, and it may be what keeps others on your side.",
+    "question": null,
+    "fact": "Your Human Design strategy is {strategy}.",
+    "evidenceSlots": [
+      "strategy"
+    ],
+    "uncertaintyNote": "Without a birth time, a moving Moon gate can change defined channels and shift your type and strategy.",
+    "sources": [
+      "Original wording written for natal describing Human Design strategy; no external keynotes copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "hd.strategy.projector",
+    "kind": "natal",
+    "tradition": "human-design",
+    "status": "reviewed",
+    "headline": "Projector Strategy",
+    "tension": "Good advice may be sitting in you long before anyone wants it. The Projector strategy in Human Design is to wait to be invited, above all in love, work, and where to live. Being asked can change how your words land. The gap before that may be the hard part, with the answer right there and nobody looking your way.",
+    "question": null,
+    "fact": "Your Human Design strategy is {strategy}.",
+    "evidenceSlots": [
+      "strategy"
+    ],
+    "uncertaintyNote": "Without a birth time, a moving Moon gate can change defined channels and shift your type and strategy.",
+    "sources": [
+      "Original wording written for natal describing Human Design strategy; no external keynotes copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "hd.strategy.manifestor",
+    "kind": "natal",
+    "tradition": "human-design",
+    "status": "reviewed",
+    "headline": "Manifestor Strategy",
+    "tension": "Telling people first can feel like asking permission, and you may hate that. The strategy Human Design gives Manifestors is to inform: to say a word to whoever is affected before you act. Without it you may meet a slammed door or a long silence at home. With it, others often stand aside and let you get on.",
+    "question": null,
+    "fact": "Your Human Design strategy is {strategy}.",
+    "evidenceSlots": [
+      "strategy"
+    ],
+    "uncertaintyNote": "Without a birth time, a moving Moon gate can change defined channels and shift your type and strategy.",
+    "sources": [
+      "Original wording written for natal describing Human Design strategy; no external keynotes copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "hd.strategy.reflector",
+    "kind": "natal",
+    "tradition": "human-design",
+    "status": "reviewed",
+    "headline": "Reflector Strategy",
+    "tension": "Big choices may look different to you at the new Moon and the full. For a Reflector, the Human Design strategy is to give each one a whole lunar cycle before settling it. You may tell it to several people and hear your answer change. A landlord with other people waiting for the apartment can make that hard to do.",
+    "question": null,
+    "fact": "Your Human Design strategy is {strategy}.",
+    "evidenceSlots": [
+      "strategy"
+    ],
+    "uncertaintyNote": "Without a birth time, a moving Moon gate can form a channel and change a Reflector chart into another type.",
+    "sources": [
+      "Original wording written for natal describing Human Design strategy; no external keynotes copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "hd.definition.single",
+    "kind": "natal",
+    "tradition": "human-design",
+    "status": "reviewed",
+    "headline": "Single Definition",
+    "tension": "A day to yourself may not leave you feeling short of anything. In Human Design, Single Definition means your defined centers all join up in one group. One part can pass things to the next without another person as the bridge. Someone who needs company to feel settled may wonder whether you need them at all.",
+    "question": null,
+    "fact": "Your Human Design definition is Single Definition.",
+    "evidenceSlots": [],
+    "uncertaintyNote": "Without a birth time, a moving Moon gate can add or break a channel and change your definition.",
+    "sources": [
+      "Original wording written for natal describing Human Design graph connectivity; no external keynotes copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "hd.definition.split",
+    "kind": "natal",
+    "tradition": "human-design",
+    "status": "reviewed",
+    "headline": "Split Definition",
+    "tension": "Part of you may know one thing while another part hasn't heard yet. Split Definition, in Human Design, means your defined centers sit in two groups with no channel between them. Some company can make the pieces click, so you may think best beside a certain friend. It can be easy to blame yourself, or them, for the gap.",
+    "question": null,
+    "fact": "Your Human Design definition is Split Definition.",
+    "evidenceSlots": [],
+    "uncertaintyNote": "Without a birth time, a moving Moon gate can add or break a channel and change your definition.",
+    "sources": [
+      "Original wording written for natal describing Human Design graph connectivity; no external keynotes copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "hd.definition.triple-split",
+    "kind": "natal",
+    "tradition": "human-design",
+    "status": "reviewed",
+    "headline": "Triple Split Definition",
+    "tension": "A morning in a cafe full of strangers may clear your head better than an hour at your desk. Human Design finds three separate groups of defined centers in your chart and calls that Triple Split Definition. You may need several people, not one, to see all sides. A whole day with the same companion can feel cramped.",
+    "question": null,
+    "fact": "Your Human Design definition is Triple Split Definition.",
+    "evidenceSlots": [],
+    "uncertaintyNote": "Without a birth time, a moving Moon gate can add or break a channel and change your definition.",
+    "sources": [
+      "Original wording written for natal describing Human Design graph connectivity; no external keynotes copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "hd.definition.quadruple-split",
+    "kind": "natal",
+    "tradition": "human-design",
+    "status": "reviewed",
+    "headline": "Quadruple Split Definition",
+    "tension": "Being hurried may not suit you. With four separate groups of defined centers, your chart has what Human Design calls Quadruple Split Definition, a rare arrangement. Your views can take days to come together, and then hold firm. Others might have booked the tickets by the time you know whether you want to go.",
+    "question": null,
+    "fact": "Your Human Design definition is Quadruple Split Definition.",
+    "evidenceSlots": [],
+    "uncertaintyNote": "Without a birth time, a moving Moon gate can add or break a channel and change your definition.",
+    "sources": [
+      "Original wording written for natal describing Human Design graph connectivity; no external keynotes copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "hd.definition.none",
+    "kind": "natal",
+    "tradition": "human-design",
+    "status": "reviewed",
+    "headline": "No Definition",
+    "tension": "No channel is complete in your chart, so none of your nine centers is defined. Human Design calls that No Definition, and expects the people around you to color much of your day. The passing Moon is said to change things, often from one day to the next. After a crowded week, an empty room may feel strange before it feels good.",
+    "question": null,
+    "fact": "Your Human Design definition is No Definition.",
+    "evidenceSlots": [],
+    "uncertaintyNote": "Without a birth time, a moving Moon gate can form a channel and change your definition from No Definition.",
+    "sources": [
+      "Original wording written for natal describing Human Design graph connectivity; no external keynotes copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  }
+]

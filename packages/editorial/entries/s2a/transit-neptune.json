@@ -1,0 +1,776 @@
+[
+  {
+    "id": "transit.neptune.conjunction.sun",
+    "kind": "transit",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "Neptune conjunct natal Sun",
+    "tension": "Neptune needs about 165 years to go around the zodiac, so many people never have it cross their Sun. Western astrology reads it as a softer sense of who you are. You may feel drawn to art, faith, or helping people. Clear goals can go vague for a while, which can be restful and confusing at once.",
+    "question": null,
+    "fact": "{transitBody} is crossing your birth {natalPoint} ({orbDeg}° from exact, {direction}).",
+    "evidenceSlots": [
+      "transitBody",
+      "natalPoint",
+      "orbDeg",
+      "direction",
+      "startDate",
+      "endDate",
+      "peakDates"
+    ],
+    "uncertaintyNote": "Without a birth time, your birth Sun can sit up to half a degree either way, which can move these dates by a few months, since Neptune moves slowly.",
+    "sources": [
+      "Original wording written for natal. Draws on standard Western astrological transit practice; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "transit.neptune.hard.sun",
+    "kind": "transit",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "Neptune square or opposite natal Sun",
+    "tension": "You may find it hard to say what you want. In Western astrology, Neptune square or opposite your Sun is a misty stretch for aims and direction. A person or a dream can look better from far away than up close. Small solid facts, such as a date or a price, often help more than a big answer.",
+    "question": null,
+    "fact": "{transitBody} is {angle}° from your birth {natalPoint} ({orbDeg}° from exact, {direction}).",
+    "evidenceSlots": [
+      "transitBody",
+      "angle",
+      "natalPoint",
+      "orbDeg",
+      "direction",
+      "startDate",
+      "endDate",
+      "peakDates"
+    ],
+    "uncertaintyNote": "Without a birth time, your birth Sun can sit up to half a degree either way, which can move these dates by a few months, since Neptune moves slowly.",
+    "sources": [
+      "Original wording written for natal. Draws on standard Western astrological transit practice; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "transit.neptune.soft.sun",
+    "kind": "transit",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "Neptune trine or sextile natal Sun",
+    "tension": "Daydreams can be good company. Western astrology links Neptune trine or sextile your Sun with imagination, kindness, and quiet faith. You may make something, or help someone, without needing credit for it. Hours can slip by, and the practical list may have to wait.",
+    "question": null,
+    "fact": "{transitBody} is {angle}° from your birth {natalPoint} ({orbDeg}° from exact, {direction}).",
+    "evidenceSlots": [
+      "transitBody",
+      "angle",
+      "natalPoint",
+      "orbDeg",
+      "direction",
+      "startDate",
+      "endDate",
+      "peakDates"
+    ],
+    "uncertaintyNote": "Without a birth time, your birth Sun can sit up to half a degree either way, which can move these dates by a few months, since Neptune moves slowly.",
+    "sources": [
+      "Original wording written for natal. Draws on standard Western astrological transit practice; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "transit.neptune.conjunction.moon",
+    "kind": "transit",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "Neptune conjunct natal Moon",
+    "tension": "You may tear up at a commercial and not know why. Feelings have thin walls when Neptune is on your Moon, Western astrology says. Other people's moods can get in easily, and so can music and old memories. You may need more time alone than you are used to asking for.",
+    "question": null,
+    "fact": "{transitBody} is crossing your birth {natalPoint} ({orbDeg}° from exact, {direction}).",
+    "evidenceSlots": [
+      "transitBody",
+      "natalPoint",
+      "orbDeg",
+      "direction",
+      "startDate",
+      "endDate",
+      "peakDates"
+    ],
+    "uncertaintyNote": "Your birth Moon moves about half a degree an hour, so this chapter needs a birth time. With an approximate time, it shows only when its dates hold to within two weeks.",
+    "sources": [
+      "Original wording written for natal. Draws on standard Western astrological transit practice; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "transit.neptune.hard.moon",
+    "kind": "transit",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "Neptune square or opposite natal Moon",
+    "tension": "Feelings can be hard to read, your own included. Western astrology describes Neptune square or opposite your Moon as tenderness mixed with guesswork. You may sense that something is off at home and get the reason wrong. A hint you thought was clear may go right past people.",
+    "question": null,
+    "fact": "{transitBody} is {angle}° from your birth {natalPoint} ({orbDeg}° from exact, {direction}).",
+    "evidenceSlots": [
+      "transitBody",
+      "angle",
+      "natalPoint",
+      "orbDeg",
+      "direction",
+      "startDate",
+      "endDate",
+      "peakDates"
+    ],
+    "uncertaintyNote": "Your birth Moon moves about half a degree an hour, so this chapter needs a birth time. With an approximate time, it shows only when its dates hold to within two weeks.",
+    "sources": [
+      "Original wording written for natal. Draws on standard Western astrological transit practice; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "transit.neptune.soft.moon",
+    "kind": "transit",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "Neptune trine or sextile natal Moon",
+    "tension": "Quiet evenings can do a lot for you. In Western astrology, this easy angle from Neptune to your Moon goes with gentle moods and a feel for what others need. You may comfort someone just by being there. It can be so easy to drift that dinner is late.",
+    "question": null,
+    "fact": "{transitBody} is {angle}° from your birth {natalPoint} ({orbDeg}° from exact, {direction}).",
+    "evidenceSlots": [
+      "transitBody",
+      "angle",
+      "natalPoint",
+      "orbDeg",
+      "direction",
+      "startDate",
+      "endDate",
+      "peakDates"
+    ],
+    "uncertaintyNote": "Your birth Moon moves about half a degree an hour, so this chapter needs a birth time. With an approximate time, it shows only when its dates hold to within two weeks.",
+    "sources": [
+      "Original wording written for natal. Draws on standard Western astrological transit practice; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "transit.neptune.conjunction.mercury",
+    "kind": "transit",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "Neptune conjunct natal Mercury",
+    "tension": "Facts may blur while pictures get sharper. Western astrology reads Neptune meeting your Mercury as a mind that thinks in images more than lists. You might write a good poem and miss a train in the same week. Names, times, and small print can need a second look.",
+    "question": null,
+    "fact": "{transitBody} is crossing your birth {natalPoint} ({orbDeg}° from exact, {direction}).",
+    "evidenceSlots": [
+      "transitBody",
+      "natalPoint",
+      "orbDeg",
+      "direction",
+      "startDate",
+      "endDate",
+      "peakDates"
+    ],
+    "uncertaintyNote": "Without a birth time, your birth Mercury can sit up to about a degree either way, which can move these dates by several months.",
+    "sources": [
+      "Original wording written for natal. Draws on standard Western astrological transit practice; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "transit.neptune.hard.mercury",
+    "kind": "transit",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "Neptune square or opposite natal Mercury",
+    "tension": "Crossed wires are the usual Western astrology picture of Neptune square or opposite your Mercury. You may hear what you hoped to hear, or say one thing and be taken to mean another. Being vague can feel kinder than being clear. It also tends to lead to a longer talk later.",
+    "question": null,
+    "fact": "{transitBody} is {angle}° from your birth {natalPoint} ({orbDeg}° from exact, {direction}).",
+    "evidenceSlots": [
+      "transitBody",
+      "angle",
+      "natalPoint",
+      "orbDeg",
+      "direction",
+      "startDate",
+      "endDate",
+      "peakDates"
+    ],
+    "uncertaintyNote": "Without a birth time, your birth Mercury can sit up to about a degree either way, which can move these dates by several months.",
+    "sources": [
+      "Original wording written for natal. Draws on standard Western astrological transit practice; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "transit.neptune.soft.mercury",
+    "kind": "transit",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "Neptune trine or sextile natal Mercury",
+    "tension": "A line from a song may say it better than you can. Western astrology ties Neptune trine or sextile your Mercury to story, music, and reading between the lines. You may understand someone without many words. A page of figures can feel duller than ever by comparison.",
+    "question": null,
+    "fact": "{transitBody} is {angle}° from your birth {natalPoint} ({orbDeg}° from exact, {direction}).",
+    "evidenceSlots": [
+      "transitBody",
+      "angle",
+      "natalPoint",
+      "orbDeg",
+      "direction",
+      "startDate",
+      "endDate",
+      "peakDates"
+    ],
+    "uncertaintyNote": "Without a birth time, your birth Mercury can sit up to about a degree either way, which can move these dates by several months.",
+    "sources": [
+      "Original wording written for natal. Draws on standard Western astrological transit practice; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "transit.neptune.conjunction.venus",
+    "kind": "transit",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "Neptune conjunct natal Venus",
+    "tension": "Love can look like a movie for a while. Western astrology reads Neptune on your Venus as romance, longing, and a strong eye for beauty. You may see the best in someone and miss a few plain facts. Generosity can come easily too, now and then with a larger bill than planned.",
+    "question": null,
+    "fact": "{transitBody} is crossing your birth {natalPoint} ({orbDeg}° from exact, {direction}).",
+    "evidenceSlots": [
+      "transitBody",
+      "natalPoint",
+      "orbDeg",
+      "direction",
+      "startDate",
+      "endDate",
+      "peakDates"
+    ],
+    "uncertaintyNote": "Without a birth time, your birth Venus can sit up to half a degree or so either way, which can move these dates by a few months.",
+    "sources": [
+      "Original wording written for natal. Draws on standard Western astrological transit practice; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "transit.neptune.hard.venus",
+    "kind": "transit",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "Neptune square or opposite natal Venus",
+    "tension": "You might fall for the idea of someone. In Western astrology, Neptune square or opposite your Venus is hope that runs ahead in love and in spending. You may give a lot and feel shy about asking for anything back. A letdown can sting, and it can also show you what you were hoping for.",
+    "question": null,
+    "fact": "{transitBody} is {angle}° from your birth {natalPoint} ({orbDeg}° from exact, {direction}).",
+    "evidenceSlots": [
+      "transitBody",
+      "angle",
+      "natalPoint",
+      "orbDeg",
+      "direction",
+      "startDate",
+      "endDate",
+      "peakDates"
+    ],
+    "uncertaintyNote": "Without a birth time, your birth Venus can sit up to half a degree or so either way, which can move these dates by a few months.",
+    "sources": [
+      "Original wording written for natal. Draws on standard Western astrological transit practice; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "transit.neptune.soft.venus",
+    "kind": "transit",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "Neptune trine or sextile natal Venus",
+    "tension": "Beauty may catch you off guard, on a wet street or in a checkout line. Neptune in an easy angle to your Venus means tenderness and art in Western astrology. You may feel close to someone without much being said. Practical questions can seem rude in that mood, so they may wait.",
+    "question": null,
+    "fact": "{transitBody} is {angle}° from your birth {natalPoint} ({orbDeg}° from exact, {direction}).",
+    "evidenceSlots": [
+      "transitBody",
+      "angle",
+      "natalPoint",
+      "orbDeg",
+      "direction",
+      "startDate",
+      "endDate",
+      "peakDates"
+    ],
+    "uncertaintyNote": "Without a birth time, your birth Venus can sit up to half a degree or so either way, which can move these dates by a few months.",
+    "sources": [
+      "Original wording written for natal. Draws on standard Western astrological transit practice; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "transit.neptune.conjunction.mars",
+    "kind": "transit",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "Neptune conjunct natal Mars",
+    "tension": "Your usual push may go soft. Western astrology reads Neptune on your Mars as energy that follows feeling more than schedule. You may work for hours on something you care about and stall on a simple errand. It can be hard to say whether you are tired or just not convinced.",
+    "question": null,
+    "fact": "{transitBody} is crossing your birth {natalPoint} ({orbDeg}° from exact, {direction}).",
+    "evidenceSlots": [
+      "transitBody",
+      "natalPoint",
+      "orbDeg",
+      "direction",
+      "startDate",
+      "endDate",
+      "peakDates"
+    ],
+    "uncertaintyNote": "Without a birth time, your birth Mars can sit a little under half a degree either way, which can move these dates by a couple of months.",
+    "sources": [
+      "Original wording written for natal. Draws on standard Western astrological transit practice; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "transit.neptune.hard.mars",
+    "kind": "transit",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "Neptune square or opposite natal Mars",
+    "tension": "It can feel like running in sand. Effort loses its aim, in the Western astrology reading of Neptune square or opposite your Mars. You may be annoyed and not know at whom, or work hard on the wrong thing. A small job you can finish by Friday may be easier to trust than a grand one.",
+    "question": null,
+    "fact": "{transitBody} is {angle}° from your birth {natalPoint} ({orbDeg}° from exact, {direction}).",
+    "evidenceSlots": [
+      "transitBody",
+      "angle",
+      "natalPoint",
+      "orbDeg",
+      "direction",
+      "startDate",
+      "endDate",
+      "peakDates"
+    ],
+    "uncertaintyNote": "Without a birth time, your birth Mars can sit a little under half a degree either way, which can move these dates by a couple of months.",
+    "sources": [
+      "Original wording written for natal. Draws on standard Western astrological transit practice; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "transit.neptune.soft.mars",
+    "kind": "transit",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "Neptune trine or sextile natal Mars",
+    "tension": "Gentle effort may get you further than force. Western astrology connects Neptune trine or sextile your Mars with action led by feeling, as in dancing, swimming, or looking after someone. You may help without making a fuss. Deadlines can seem to belong to somebody else.",
+    "question": null,
+    "fact": "{transitBody} is {angle}° from your birth {natalPoint} ({orbDeg}° from exact, {direction}).",
+    "evidenceSlots": [
+      "transitBody",
+      "angle",
+      "natalPoint",
+      "orbDeg",
+      "direction",
+      "startDate",
+      "endDate",
+      "peakDates"
+    ],
+    "uncertaintyNote": "Without a birth time, your birth Mars can sit a little under half a degree either way, which can move these dates by a couple of months.",
+    "sources": [
+      "Original wording written for natal. Draws on standard Western astrological transit practice; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "transit.neptune.conjunction.jupiter",
+    "kind": "transit",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "Neptune conjunct natal Jupiter",
+    "tension": "Hope can grow very large with Neptune on your Jupiter. In Western astrology it stands for faith, generosity, and a wish to believe. You may be moved by a cause, a teacher, or a far-off place. The brochure can be lovelier than the trip, and the trip may still be worth taking.",
+    "question": null,
+    "fact": "{transitBody} is crossing your birth {natalPoint} ({orbDeg}° from exact, {direction}).",
+    "evidenceSlots": [
+      "transitBody",
+      "natalPoint",
+      "orbDeg",
+      "direction",
+      "startDate",
+      "endDate",
+      "peakDates"
+    ],
+    "uncertaintyNote": "Birth time barely moves your birth Jupiter, up to about an eighth of a degree, but Neptune is slow enough that this can still move the dates by two or three weeks.",
+    "sources": [
+      "Original wording written for natal. Draws on standard Western astrological transit practice; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "transit.neptune.hard.jupiter",
+    "kind": "transit",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "Neptune square or opposite natal Jupiter",
+    "tension": "Some promises may sound better than they are, your own included. Western astrology reads Neptune square or opposite your Jupiter as belief without much checking. You may join a cause or follow a hunch and only later ask how it works. A warm heart and a second opinion can go well together.",
+    "question": null,
+    "fact": "{transitBody} is {angle}° from your birth {natalPoint} ({orbDeg}° from exact, {direction}).",
+    "evidenceSlots": [
+      "transitBody",
+      "angle",
+      "natalPoint",
+      "orbDeg",
+      "direction",
+      "startDate",
+      "endDate",
+      "peakDates"
+    ],
+    "uncertaintyNote": "Birth time barely moves your birth Jupiter, up to about an eighth of a degree, but Neptune is slow enough that this can still move the dates by two or three weeks.",
+    "sources": [
+      "Original wording written for natal. Draws on standard Western astrological transit practice; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "transit.neptune.soft.jupiter",
+    "kind": "transit",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "Neptune trine or sextile natal Jupiter",
+    "tension": "You may feel that things are more or less all right. Western astrology links this easy angle from Neptune to your Jupiter with trust and a wider view. A walk by the water or a good talk can leave you lighter. Contentment can also make it easy to put off a plan that needs a push.",
+    "question": null,
+    "fact": "{transitBody} is {angle}° from your birth {natalPoint} ({orbDeg}° from exact, {direction}).",
+    "evidenceSlots": [
+      "transitBody",
+      "angle",
+      "natalPoint",
+      "orbDeg",
+      "direction",
+      "startDate",
+      "endDate",
+      "peakDates"
+    ],
+    "uncertaintyNote": "Birth time barely moves your birth Jupiter, up to about an eighth of a degree, but Neptune is slow enough that this can still move the dates by two or three weeks.",
+    "sources": [
+      "Original wording written for natal. Draws on standard Western astrological transit practice; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "transit.neptune.conjunction.saturn",
+    "kind": "transit",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "Neptune conjunct natal Saturn",
+    "tension": "A rule you have lived by may turn out to be a habit. In Western astrology, Neptune on your Saturn is a slow loosening of old duties and old fears. You may feel less sure what you are supposed to be doing. That can be tiring some days and a relief on others.",
+    "question": null,
+    "fact": "{transitBody} is crossing your birth {natalPoint} ({orbDeg}° from exact, {direction}).",
+    "evidenceSlots": [
+      "transitBody",
+      "natalPoint",
+      "orbDeg",
+      "direction",
+      "startDate",
+      "endDate",
+      "peakDates"
+    ],
+    "uncertaintyNote": "Birth time barely moves your birth Saturn, well under a tenth of a degree, so these dates usually hold to within a week or two.",
+    "sources": [
+      "Original wording written for natal. Draws on standard Western astrological transit practice; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "transit.neptune.hard.saturn",
+    "kind": "transit",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "Neptune square or opposite natal Saturn",
+    "tension": "You may be tired of a goal and feel guilty for being tired. Western astrology reads Neptune square or opposite your Saturn as worry without a clear edge, often about work or duty. It can hang over an ordinary Sunday. Resting can feel like falling behind, even when nothing is due.",
+    "question": null,
+    "fact": "{transitBody} is {angle}° from your birth {natalPoint} ({orbDeg}° from exact, {direction}).",
+    "evidenceSlots": [
+      "transitBody",
+      "angle",
+      "natalPoint",
+      "orbDeg",
+      "direction",
+      "startDate",
+      "endDate",
+      "peakDates"
+    ],
+    "uncertaintyNote": "Birth time barely moves your birth Saturn, well under a tenth of a degree, so these dates usually hold to within a week or two.",
+    "sources": [
+      "Original wording written for natal. Draws on standard Western astrological transit practice; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "transit.neptune.soft.saturn",
+    "kind": "transit",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "Neptune trine or sextile natal Saturn",
+    "tension": "A dream can get a timetable here. Western astrology describes Neptune trine or sextile your Saturn as ideals put to work. You may find a practical way to do something kind or creative, such as an hour every Tuesday. The progress can be so gentle that you doubt it is there.",
+    "question": null,
+    "fact": "{transitBody} is {angle}° from your birth {natalPoint} ({orbDeg}° from exact, {direction}).",
+    "evidenceSlots": [
+      "transitBody",
+      "angle",
+      "natalPoint",
+      "orbDeg",
+      "direction",
+      "startDate",
+      "endDate",
+      "peakDates"
+    ],
+    "uncertaintyNote": "Birth time barely moves your birth Saturn, well under a tenth of a degree, so these dates usually hold to within a week or two.",
+    "sources": [
+      "Original wording written for natal. Draws on standard Western astrological transit practice; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "transit.neptune.conjunction.ascendant",
+    "kind": "transit",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "Neptune conjunct natal Ascendant",
+    "tension": "People may see in you what they want to see. The Ascendant is the first impression you make, and Western astrology reads Neptune there as a softer outline. You may pick up the mood of whoever you are with. Saying where you stand can take more effort than it used to.",
+    "question": null,
+    "fact": "{transitBody} is crossing your birth {natalPoint} ({orbDeg}° from exact, {direction}).",
+    "evidenceSlots": [
+      "transitBody",
+      "natalPoint",
+      "orbDeg",
+      "direction",
+      "startDate",
+      "endDate",
+      "peakDates"
+    ],
+    "uncertaintyNote": "Your rising degree moves about a degree every four minutes, so this chapter needs a birth time. With an approximate time, it shows only if the rising sign narrows to one or two and the dates stay within two weeks.",
+    "sources": [
+      "Original wording written for natal. Draws on standard Western astrological transit practice; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "transit.neptune.hard.ascendant",
+    "kind": "transit",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "Neptune square or opposite natal Ascendant",
+    "tension": "It may be hard to tell who means what. Western astrology reads Neptune square or opposite your Ascendant as mixed signals between you and other people. You might rescue someone who did not ask, or wait for a friend to guess what you need. A small mix-up can go on for weeks before anyone mentions it.",
+    "question": null,
+    "fact": "{transitBody} is {angle}° from your birth {natalPoint} ({orbDeg}° from exact, {direction}).",
+    "evidenceSlots": [
+      "transitBody",
+      "angle",
+      "natalPoint",
+      "orbDeg",
+      "direction",
+      "startDate",
+      "endDate",
+      "peakDates"
+    ],
+    "uncertaintyNote": "Your rising degree moves about a degree every four minutes, so this chapter needs a birth time. With an approximate time, it shows only if the rising sign narrows to one or two and the dates stay within two weeks.",
+    "sources": [
+      "Original wording written for natal. Draws on standard Western astrological transit practice; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "transit.neptune.soft.ascendant",
+    "kind": "transit",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "Neptune trine or sextile natal Ascendant",
+    "tension": "Strangers may tell you their troubles on the bus. In Western astrology, Neptune trine or sextile your Ascendant is a gentle, open manner. You may listen well and put people at ease. By evening you can be full of other people's stories and short of room for your own.",
+    "question": null,
+    "fact": "{transitBody} is {angle}° from your birth {natalPoint} ({orbDeg}° from exact, {direction}).",
+    "evidenceSlots": [
+      "transitBody",
+      "angle",
+      "natalPoint",
+      "orbDeg",
+      "direction",
+      "startDate",
+      "endDate",
+      "peakDates"
+    ],
+    "uncertaintyNote": "Your rising degree moves about a degree every four minutes, so this chapter needs a birth time. With an approximate time, it shows only if the rising sign narrows to one or two and the dates stay within two weeks.",
+    "sources": [
+      "Original wording written for natal. Draws on standard Western astrological transit practice; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "transit.neptune.conjunction.midheaven",
+    "kind": "transit",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "Neptune conjunct natal Midheaven",
+    "tension": "Your idea of success may go out of focus. Western astrology calls the Midheaven the career point, and reads Neptune there as a search for work that means something. You may turn toward art or caring work, or feel unsure what to say when people ask what you do. Bills and hours can feel like a distraction.",
+    "question": null,
+    "fact": "{transitBody} is crossing your birth {natalPoint} ({orbDeg}° from exact, {direction}).",
+    "evidenceSlots": [
+      "transitBody",
+      "natalPoint",
+      "orbDeg",
+      "direction",
+      "startDate",
+      "endDate",
+      "peakDates"
+    ],
+    "uncertaintyNote": "Your Midheaven moves about a degree every four minutes, so this chapter needs a birth time. With an approximate time, it shows only if its sign narrows to one or two and the dates stay within two weeks.",
+    "sources": [
+      "Original wording written for natal. Draws on standard Western astrological transit practice; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "transit.neptune.hard.midheaven",
+    "kind": "transit",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "Neptune square or opposite natal Midheaven",
+    "tension": "The job on paper may not be the job you do all day. Western astrology describes Neptune square or opposite your Midheaven as uncertainty about your role. You may feel unseen, or get credit for the wrong thing. It can be tiring to keep guessing what people expect from you.",
+    "question": null,
+    "fact": "{transitBody} is {angle}° from your birth {natalPoint} ({orbDeg}° from exact, {direction}).",
+    "evidenceSlots": [
+      "transitBody",
+      "angle",
+      "natalPoint",
+      "orbDeg",
+      "direction",
+      "startDate",
+      "endDate",
+      "peakDates"
+    ],
+    "uncertaintyNote": "Your Midheaven moves about a degree every four minutes, so this chapter needs a birth time. With an approximate time, it shows only if its sign narrows to one or two and the dates stay within two weeks.",
+    "sources": [
+      "Original wording written for natal. Draws on standard Western astrological transit practice; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "transit.neptune.soft.midheaven",
+    "kind": "transit",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "Neptune trine or sextile natal Midheaven",
+    "tension": "Imagination can be useful at work. Western astrology links Neptune trine or sextile your Midheaven with creative or caring work that other people value. You may make your mark quietly, through tone and taste. Few people may see how you did it, so your part can go unmentioned.",
+    "question": null,
+    "fact": "{transitBody} is {angle}° from your birth {natalPoint} ({orbDeg}° from exact, {direction}).",
+    "evidenceSlots": [
+      "transitBody",
+      "angle",
+      "natalPoint",
+      "orbDeg",
+      "direction",
+      "startDate",
+      "endDate",
+      "peakDates"
+    ],
+    "uncertaintyNote": "Your Midheaven moves about a degree every four minutes, so this chapter needs a birth time. With an approximate time, it shows only if its sign narrows to one or two and the dates stay within two weeks.",
+    "sources": [
+      "Original wording written for natal. Draws on standard Western astrological transit practice; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  }
+]

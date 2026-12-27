@@ -1,0 +1,25 @@
+{
+  "id": "hexagram.23",
+  "kind": "hexagram",
+  "tradition": "i-ching",
+  "status": "reviewed",
+  "headline": "Hexagram 23, Bo",
+  "tension": "One firm line is left at the top of Hexagram 23, with five yielding lines under it. The I Ching pictures a bed losing its legs, and one large fruit left uneaten. You may be down to the last of something: a lease, a habit, a box of papers. Clearing it out can leave the room bare.",
+  "question": null,
+  "fact": "Hexagram {hexagramNumber} ({upperTrigram} over {lowerTrigram}, line {line}): five yielding lines beneath one firm line at the top.",
+  "evidenceSlots": [
+    "hexagramNumber",
+    "upperTrigram",
+    "lowerTrigram",
+    "line"
+  ],
+  "uncertaintyNote": "The hexagram number usually holds across the birth day; the line number can shift if the birth time is unknown.",
+  "sources": [
+    "Original wording drawn from the structure of hexagram 23 (mountain over earth) and James Legge's public-domain translation (1882)."
+  ],
+  "license": "CC-BY-4.0",
+  "author": "Claude, for Unforced Development",
+  "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+  "version": 2,
+  "updatedAt": "2026-12-21"
+}

@@ -1,0 +1,254 @@
+[
+  {
+    "id": "bond.hd.9-0",
+    "kind": "bond-hd",
+    "tradition": "human-design",
+    "status": "reviewed",
+    "headline": "9 of 9 centers defined together",
+    "tension": "With your two charts together, all nine centers are defined. Human Design says a pair like this can feel complete, with little need for anyone else. The two of you may lose a whole evening to one conversation. Friends can have a hard time finding a way in, even when you would both like them there.",
+    "question": null,
+    "byContext": {
+      "romantic": "How do you keep outside friendships and solo time active alongside a close routine?",
+      "friend": "When does bringing other people into your plans add useful range?",
+      "family": "Where does an outside viewpoint help when family views feel too closed?",
+      "cofounder": "How do you bring user and team input into a tight founding loop?"
+    },
+    "fact": "Together with {otherName}, {definedTogether} of 9 centers are defined and {openCount} remain open.",
+    "evidenceSlots": [
+      "otherName",
+      "definedTogether",
+      "openCount"
+    ],
+    "uncertaintyNote": "When either birth time is unknown, gates near a boundary can change which centers are defined and shift this combined count.",
+    "sources": [
+      "Original wording written for natal describing combined center definition; no external keynotes copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "bond.hd.8-1",
+    "kind": "bond-hd",
+    "tradition": "human-design",
+    "status": "reviewed",
+    "headline": "8 of 9 centers defined together",
+    "tension": "One center stays open when your charts are combined, and the other eight are defined. Human Design says that single opening is where the two of you may take in most from others. A neighbor's worry or a boss's bad mood can land there and color the day, and it may take until evening to see whose it was.",
+    "question": null,
+    "byContext": {
+      "romantic": "Which shared routines stay fixed, and where do you leave room for outside novelty?",
+      "friend": "What new settings refresh your time together when old habits repeat?",
+      "family": "Where do you both look to outside counsel when neither feels sure?",
+      "cofounder": "Which single area of the work needs an advisor or dedicated owner?"
+    },
+    "fact": "Together with {otherName}, {definedTogether} of 9 centers are defined and {openCount} remains open.",
+    "evidenceSlots": [
+      "otherName",
+      "definedTogether",
+      "openCount"
+    ],
+    "uncertaintyNote": "When either birth time is unknown, gates near a boundary can change which centers are defined and shift this combined count.",
+    "sources": [
+      "Original wording written for natal describing combined center definition; no external keynotes copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "bond.hd.7-2",
+    "kind": "bond-hd",
+    "tradition": "human-design",
+    "status": "reviewed",
+    "headline": "7 of 9 centers defined together",
+    "tension": "Seven centers are defined between you and two stay open. In Human Design, that means plenty of common ground, with some room for visitors and new ideas. You may both know how a normal day together goes. The open spots can shift with whoever else is around, and a guest who stays too long may leave you both out of step.",
+    "question": null,
+    "byContext": {
+      "romantic": "Where do your habits line up easily, and where do you need plain check-ins?",
+      "friend": "Which shared plans work best without over-scheduling your time?",
+      "family": "Which recurring mix-up is easiest to clear up during a calm talk?",
+      "cofounder": "Which two areas of the business need explicit written owners?"
+    },
+    "fact": "Together with {otherName}, {definedTogether} of 9 centers are defined and {openCount} remain open.",
+    "evidenceSlots": [
+      "otherName",
+      "definedTogether",
+      "openCount"
+    ],
+    "uncertaintyNote": "When either birth time is unknown, gates near a boundary can change which centers are defined and shift this combined count.",
+    "sources": [
+      "Original wording written for natal describing combined center definition; no external keynotes copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "bond.hd.6-3",
+    "kind": "bond-hd",
+    "tradition": "human-design",
+    "status": "reviewed",
+    "headline": "6 of 9 centers defined together",
+    "tension": "Six defined centers and three open ones make a mixed picture in Human Design. The two of you may have a clear bond and still want separate weekends. Other people can change how you are together, sometimes for the better. One of you may take a need for space as distance when it is only a wish for some air.",
+    "question": null,
+    "byContext": {
+      "romantic": "What balance of shared time and solo time keeps both schedules comfortable?",
+      "friend": "How do you keep the tie warm across busy months without pressure?",
+      "family": "Where does looser contact make your visits more relaxed?",
+      "cofounder": "Which decisions run better in writing than in daily calls?"
+    },
+    "fact": "Together with {otherName}, {definedTogether} of 9 centers are defined and {openCount} remain open.",
+    "evidenceSlots": [
+      "otherName",
+      "definedTogether",
+      "openCount"
+    ],
+    "uncertaintyNote": "When either birth time is unknown, gates near a boundary can change which centers are defined and shift this combined count.",
+    "sources": [
+      "Original wording written for natal describing combined center definition; no external keynotes copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "bond.hd.open",
+    "kind": "bond-hd",
+    "tradition": "human-design",
+    "status": "reviewed",
+    "headline": "Open composite centers",
+    "tension": "Four or more centers stay open with your charts together. Human Design says such a pair tends to change with the place and the people around it. You may be lively together in one kitchen and flat in another. That can keep things fresh, though a plan made at a party may look strange to both of you on Monday.",
+    "question": null,
+    "byContext": {
+      "romantic": "Which places or shared routines help you both settle comfortably together?",
+      "friend": "What kinds of settings or activities suit your time together best?",
+      "family": "How does the tone between you change with the room or wider group?",
+      "cofounder": "What simple weekly cadence keeps priorities clear as work shifts?"
+    },
+    "fact": "Together with {otherName}, {definedTogether} of 9 centers are defined and {openCount} remain open.",
+    "evidenceSlots": [
+      "otherName",
+      "definedTogether",
+      "openCount"
+    ],
+    "uncertaintyNote": "When either birth time is unknown, gates near a boundary can change which centers are defined and shift this combined count.",
+    "sources": [
+      "Original wording written for natal describing combined center definition; no external keynotes copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "bond.hd.compromise",
+    "kind": "bond-hd",
+    "tradition": "human-design",
+    "status": "reviewed",
+    "headline": "Compromise channel",
+    "tension": "A compromise channel, in Human Design, is one where one person has both gates and the other has just one. Whoever has the whole channel is said to set the pace there. The other may go along without quite agreeing. Between you it can show in small things, like who picks the route, and add up to a quiet grudge.",
+    "question": null,
+    "byContext": {
+      "romantic": "When plans clash here, how do you make sure both sides get heard?",
+      "friend": "Which shared plans usually follow one person's timing by default?",
+      "family": "Where did one person's habit become the default rule for the group?",
+      "cofounder": "How do you weigh the quieter partner's view before locking a call?"
+    },
+    "fact": "A Compromise channel on {channelId} linking {centerA} and {centerB}: {fullHolderName} holds gates {gateA} and {gateB}, while {singleHolderName} holds gate {sharedGate}.",
+    "evidenceSlots": [
+      "channelId",
+      "centerA",
+      "centerB",
+      "fullHolderName",
+      "gateA",
+      "gateB",
+      "singleHolderName",
+      "sharedGate"
+    ],
+    "uncertaintyNote": "When either birth time is unknown and a gate sits near a boundary, this link is marked time-sensitive and may not hold across the full day.",
+    "sources": [
+      "Original wording written for natal describing paired center connections; no external keynotes copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "bond.hd.dominance",
+    "kind": "bond-hd",
+    "tradition": "human-design",
+    "status": "reviewed",
+    "headline": "Dominance channel",
+    "tension": "A whole channel on one side and neither gate on the other is what Human Design calls dominance. Whoever has it tends to set the tone there. The other may find that restful, or may tire of being on the receiving end. It can take a third person to point it out to you both.",
+    "question": null,
+    "byContext": {
+      "romantic": "How do you tell your own pace from the pace you pick up from your partner?",
+      "friend": "Where does this friend's steady style help, and when do you need a break?",
+      "family": "Which trait in this relative sets the tone of the room early on?",
+      "cofounder": "Where does one founder's strong drive help, and where should the other stay independent?"
+    },
+    "fact": "A Dominance channel on {channelId}: {holderName} defines gates {gateA} and {gateB} across {centerA} and {centerB}, while {openPartnerName} holds neither gate.",
+    "evidenceSlots": [
+      "channelId",
+      "holderName",
+      "gateA",
+      "gateB",
+      "centerA",
+      "centerB",
+      "openPartnerName"
+    ],
+    "uncertaintyNote": "When either birth time is unknown and a gate sits near a boundary, this link is marked time-sensitive and may not hold across the full day.",
+    "sources": [
+      "Original wording written for natal describing paired center connections; no external keynotes copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "bond.hd.companionship",
+    "kind": "bond-hd",
+    "tradition": "human-design",
+    "status": "reviewed",
+    "headline": "Companionship channel",
+    "tension": "Human Design speaks of companionship when both of you have the same whole channel, each on your own. You may recognize something in each other there without explaining it. A shared habit can make time together easy. It may also go unquestioned for years, since neither of you is likely to find it odd.",
+    "question": null,
+    "byContext": {
+      "romantic": "What feels easy to share here, and which shared habit goes unchecked?",
+      "friend": "Which shared trait clicks fast, and when does it pull you into the same rut?",
+      "family": "Which habit do you both share that shows up quickly in family talks?",
+      "cofounder": "Which shared skill do you duplicate, and how do you split ownership cleanly?"
+    },
+    "fact": "Both you and {otherName} carry channel {channelId} (gates {gateA} and {gateB}), linking {centerA} and {centerB} the same way.",
+    "evidenceSlots": [
+      "otherName",
+      "channelId",
+      "gateA",
+      "gateB",
+      "centerA",
+      "centerB"
+    ],
+    "uncertaintyNote": "When either birth time is unknown and a gate sits near a boundary, this link is marked time-sensitive and may not hold across the full day.",
+    "sources": [
+      "Original wording written for natal describing paired center connections; no external keynotes copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  }
+]

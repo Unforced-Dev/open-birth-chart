@@ -1,0 +1,74 @@
+[
+  {
+    "id": "quiet.0",
+    "kind": "quiet",
+    "tradition": "natal-own",
+    "status": "reviewed",
+    "headline": "Quiet Sky",
+    "tension": "Nothing large stands out in your chart on this date. Western astrology follows the slow planets for its long chapters, and none of them is making a strong contact. You may notice no difference at all, or a bit more room in the week. Quiet stretches are a normal part of the cycle, and some are simply dull.",
+    "question": null,
+    "fact": "No active chapter scores {threshold} or higher on {asOf} (transit orb {orbDeg}°).",
+    "evidenceSlots": [
+      "threshold",
+      "asOf",
+      "orbDeg"
+    ],
+    "uncertaintyNote": "Without a birth time, chapters tied to your Moon, angles, and Dasha changes are omitted, and remaining chapter dates can widen.",
+    "sources": [
+      "Original wording written for natal's Quiet Sky state; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "quiet.1",
+    "kind": "quiet",
+    "tradition": "natal-own",
+    "status": "reviewed",
+    "headline": "Quiet Sky",
+    "tension": "Western astrology finds no slow planet in strong contact with your chart on this date. Ordinary things, such as work, sleep, and the people you live with, may set the tone instead. If you came looking for a reason behind a hard week, the sky may not have one.",
+    "question": null,
+    "fact": "No active chapter scores {threshold} or higher on {asOf} (transit orb {orbDeg}°).",
+    "evidenceSlots": [
+      "threshold",
+      "asOf",
+      "orbDeg"
+    ],
+    "uncertaintyNote": "Without a birth time, chapters tied to your Moon, angles, and Dasha changes are omitted, and remaining chapter dates can widen.",
+    "sources": [
+      "Original wording written for natal's Quiet Sky state; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "quiet.2",
+    "kind": "quiet",
+    "tradition": "natal-own",
+    "status": "reviewed",
+    "headline": "Quiet Sky",
+    "tension": "Between one strong transit and the next there can be a lull, and this date falls in one for you. Western astrology treats it as open time, with no one theme standing out. You may finish things, or do very little. After a busy stretch, the calm can feel like rest one day and like waiting the next.",
+    "question": null,
+    "fact": "No active chapter scores {threshold} or higher on {asOf} (transit orb {orbDeg}°).",
+    "evidenceSlots": [
+      "threshold",
+      "asOf",
+      "orbDeg"
+    ],
+    "uncertaintyNote": "Without a birth time, chapters tied to your Moon, angles, and Dasha changes are omitted, and remaining chapter dates can widen.",
+    "sources": [
+      "Original wording written for natal's Quiet Sky state; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  }
+]

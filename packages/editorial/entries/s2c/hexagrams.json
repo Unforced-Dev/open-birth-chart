@@ -1,0 +1,1577 @@
+[
+  {
+    "id": "hexagram.1",
+    "kind": "hexagram",
+    "tradition": "i-ching",
+    "status": "reviewed",
+    "headline": "Hexagram 1, Qian",
+    "tension": "Six firm lines open the I Ching. The old text follows a dragon that hides, shows itself, flies, and at last flies too high. You may know that run from a good week at work: the start is all energy and long lists. By Friday, the same push can leave you with nobody to talk to but the list.",
+    "question": null,
+    "fact": "Hexagram {hexagramNumber} ({upperTrigram} over {lowerTrigram}, line {line}): six firm lines stacked from bottom to top.",
+    "evidenceSlots": [
+      "hexagramNumber",
+      "upperTrigram",
+      "lowerTrigram",
+      "line"
+    ],
+    "uncertaintyNote": "The hexagram number usually holds across the birth day; the line number can shift if the birth time is unknown.",
+    "sources": [
+      "Original wording drawn from the structure of hexagram 1 (heaven over heaven) and James Legge's public-domain translation (1882)."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "hexagram.2",
+    "kind": "hexagram",
+    "tradition": "i-ching",
+    "status": "reviewed",
+    "headline": "Hexagram 2, Kun",
+    "tension": "The I Ching compares Hexagram 2 to a mare, strong and willing to follow. It is earth over earth, all yielding lines. You may do some of your best work behind someone else's plan, keeping the tea hot and the books straight. The cost can be that your own plans wait, and that people forget who did it.",
+    "question": null,
+    "fact": "Hexagram {hexagramNumber} ({upperTrigram} over {lowerTrigram}, line {line}): six yielding lines stacked from bottom to top.",
+    "evidenceSlots": [
+      "hexagramNumber",
+      "upperTrigram",
+      "lowerTrigram",
+      "line"
+    ],
+    "uncertaintyNote": "The hexagram number usually holds across the birth day; the line number can shift if the birth time is unknown.",
+    "sources": [
+      "Original wording drawn from the structure of hexagram 2 (earth over earth) and James Legge's public-domain translation (1882)."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "hexagram.3",
+    "kind": "hexagram",
+    "tradition": "i-ching",
+    "status": "reviewed",
+    "headline": "Hexagram 3, Zhun",
+    "tension": "A plant pushing up through hard ground is the old picture for Hexagram 3. The I Ching reads it, water over thunder, as trouble at the start that can be sorted. Your first weeks in a new job or a new town may feel like a box of tangled cables. It can take longer than you told everyone.",
+    "question": null,
+    "fact": "Hexagram {hexagramNumber} ({upperTrigram} over {lowerTrigram}, line {line}): two firm lines anchored at the base and fifth place amid four yielding lines.",
+    "evidenceSlots": [
+      "hexagramNumber",
+      "upperTrigram",
+      "lowerTrigram",
+      "line"
+    ],
+    "uncertaintyNote": "The hexagram number usually holds across the birth day; the line number can shift if the birth time is unknown.",
+    "sources": [
+      "Original wording drawn from the structure of hexagram 3 (water over thunder) and James Legge's public-domain translation (1882)."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "hexagram.4",
+    "kind": "hexagram",
+    "tradition": "i-ching",
+    "status": "reviewed",
+    "headline": "Hexagram 4, Meng",
+    "tension": "At the foot of a mountain, a small spring comes out. That is Hexagram 4 in the I Ching, a picture of a beginner and a teacher. You may feel new at something long past the age when it seems decent. A question asked once tends to get a good answer; asked three times, it can get a sigh.",
+    "question": null,
+    "fact": "Hexagram {hexagramNumber} ({upperTrigram} over {lowerTrigram}, line {line}): two firm lines at the second and top places holding four yielding lines.",
+    "evidenceSlots": [
+      "hexagramNumber",
+      "upperTrigram",
+      "lowerTrigram",
+      "line"
+    ],
+    "uncertaintyNote": "The hexagram number usually holds across the birth day; the line number can shift if the birth time is unknown.",
+    "sources": [
+      "Original wording drawn from the structure of hexagram 4 (mountain over water) and James Legge's public-domain translation (1882)."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "hexagram.5",
+    "kind": "hexagram",
+    "tradition": "i-ching",
+    "status": "reviewed",
+    "headline": "Hexagram 5, Xu",
+    "tension": "Clouds have climbed high into the sky. The I Ching reads Hexagram 5, water over heaven, as a wait, and has people eat and drink in good cheer meanwhile. You may have sent the form and now have nothing to do but check the mail. The waiting can wear you out more than the work did.",
+    "question": null,
+    "fact": "Hexagram {hexagramNumber} ({upperTrigram} over {lowerTrigram}, line {line}): three firm lines beneath water, with a fourth firm line centered in the upper half.",
+    "evidenceSlots": [
+      "hexagramNumber",
+      "upperTrigram",
+      "lowerTrigram",
+      "line"
+    ],
+    "uncertaintyNote": "The hexagram number usually holds across the birth day; the line number can shift if the birth time is unknown.",
+    "sources": [
+      "Original wording drawn from the structure of hexagram 5 (water over heaven) and James Legge's public-domain translation (1882)."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "hexagram.6",
+    "kind": "hexagram",
+    "tradition": "i-ching",
+    "status": "reviewed",
+    "headline": "Hexagram 6, Song",
+    "tension": "Sky and water pull in different ways in Hexagram 6, which the I Ching reads as a quarrel. Its advice is old and dull: stop halfway, and find someone fair to hear it. You may be right about the fence or the invoice and still lose a month's sleep over it. Winning can cost more than the fence.",
+    "question": null,
+    "fact": "Hexagram {hexagramNumber} ({upperTrigram} over {lowerTrigram}, line {line}): three firm lines above water, where one firm line sits between two yielding lines.",
+    "evidenceSlots": [
+      "hexagramNumber",
+      "upperTrigram",
+      "lowerTrigram",
+      "line"
+    ],
+    "uncertaintyNote": "The hexagram number usually holds across the birth day; the line number can shift if the birth time is unknown.",
+    "sources": [
+      "Original wording drawn from the structure of hexagram 6 (heaven over water) and James Legge's public-domain translation (1882)."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "hexagram.7",
+    "kind": "hexagram",
+    "tradition": "i-ching",
+    "status": "reviewed",
+    "headline": "Hexagram 7, Shi",
+    "tension": "In the I Ching, Hexagram 7 is water held in the earth, like people held ready for a hard job. The text is about armies, and it cares most about good rules and a leader with some years behind them. You may feel this in a house move or a school play. Giving the orders can be lonely.",
+    "question": null,
+    "fact": "Hexagram {hexagramNumber} ({upperTrigram} over {lowerTrigram}, line {line}): one firm line in the second place supporting five yielding lines.",
+    "evidenceSlots": [
+      "hexagramNumber",
+      "upperTrigram",
+      "lowerTrigram",
+      "line"
+    ],
+    "uncertaintyNote": "The hexagram number usually holds across the birth day; the line number can shift if the birth time is unknown.",
+    "sources": [
+      "Original wording drawn from the structure of hexagram 7 (earth over water) and James Legge's public-domain translation (1882)."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "hexagram.8",
+    "kind": "hexagram",
+    "tradition": "i-ching",
+    "status": "reviewed",
+    "headline": "Hexagram 8, Bi",
+    "tension": "Water lies on the ground and fills every dip in Hexagram 8. The I Ching reads it as people drawing close around one center, and warns that those who come late do badly. You may wonder whether to join the choir, the union, or the group chat. Holding back can keep you free, and it can leave you outside.",
+    "question": null,
+    "fact": "Hexagram {hexagramNumber} ({upperTrigram} over {lowerTrigram}, line {line}): one firm line in the fifth place gathering five yielding lines.",
+    "evidenceSlots": [
+      "hexagramNumber",
+      "upperTrigram",
+      "lowerTrigram",
+      "line"
+    ],
+    "uncertaintyNote": "The hexagram number usually holds across the birth day; the line number can shift if the birth time is unknown.",
+    "sources": [
+      "Original wording drawn from the structure of hexagram 8 (water over earth) and James Legge's public-domain translation (1882)."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "hexagram.9",
+    "kind": "hexagram",
+    "tradition": "i-ching",
+    "status": "reviewed",
+    "headline": "Hexagram 9, Xiao Chu",
+    "tension": "Thick clouds and still no rain: the I Ching gives that picture to Hexagram 9, where one yielding line holds back five firm ones. Small things may slow you down, a missing screw or a form that wants a stamp. You can get a little done, while the big thing you wanted may have to wait its turn.",
+    "question": null,
+    "fact": "Hexagram {hexagramNumber} ({upperTrigram} over {lowerTrigram}, line {line}): one yielding line in the fourth place tempering five firm lines.",
+    "evidenceSlots": [
+      "hexagramNumber",
+      "upperTrigram",
+      "lowerTrigram",
+      "line"
+    ],
+    "uncertaintyNote": "The hexagram number usually holds across the birth day; the line number can shift if the birth time is unknown.",
+    "sources": [
+      "Original wording drawn from the structure of hexagram 9 (wind over heaven) and James Legge's public-domain translation (1882)."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "hexagram.10",
+    "kind": "hexagram",
+    "tradition": "i-ching",
+    "status": "reviewed",
+    "headline": "Hexagram 10, Lu",
+    "tension": "Someone steps on a tiger's tail in Hexagram 10, and the tiger doesn't bite. The I Ching sees good manners in that, and a careful foot. You may know the feeling from asking a touchy boss for a day off. It often goes better than you feared, though an hour of such care can leave you worn out.",
+    "question": null,
+    "fact": "Hexagram {hexagramNumber} ({upperTrigram} over {lowerTrigram}, line {line}): one yielding line in the third place beneath three firm lines and above two.",
+    "evidenceSlots": [
+      "hexagramNumber",
+      "upperTrigram",
+      "lowerTrigram",
+      "line"
+    ],
+    "uncertaintyNote": "The hexagram number usually holds across the birth day; the line number can shift if the birth time is unknown.",
+    "sources": [
+      "Original wording drawn from the structure of hexagram 10 (heaven over lake) and James Legge's public-domain translation (1882)."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "hexagram.11",
+    "kind": "hexagram",
+    "tradition": "i-ching",
+    "status": "reviewed",
+    "headline": "Hexagram 11, Tai",
+    "tension": "Heaven sits below and earth above in Hexagram 11, so the two move toward each other. The I Ching reads that as a time when things flow. You may get replies the same day and find the lids that fit the jars. The last line has a wall sliding back into its ditch, and that can be easy to forget.",
+    "question": null,
+    "fact": "Hexagram {hexagramNumber} ({upperTrigram} over {lowerTrigram}, line {line}): three yielding lines resting above three firm lines.",
+    "evidenceSlots": [
+      "hexagramNumber",
+      "upperTrigram",
+      "lowerTrigram",
+      "line"
+    ],
+    "uncertaintyNote": "The hexagram number usually holds across the birth day; the line number can shift if the birth time is unknown.",
+    "sources": [
+      "Original wording drawn from the structure of hexagram 11 (earth over heaven) and James Legge's public-domain translation (1882)."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "hexagram.12",
+    "kind": "hexagram",
+    "tradition": "i-ching",
+    "status": "reviewed",
+    "headline": "Hexagram 12, Pi",
+    "tension": "With heaven above and earth below, each moves off its own way in Hexagram 12. The I Ching reads a time when messages don't get through. You may write twice and hear nothing, or eat at a table where nobody says much. Keeping to yourself can save some bother, and it can also get lonely.",
+    "question": null,
+    "fact": "Hexagram {hexagramNumber} ({upperTrigram} over {lowerTrigram}, line {line}): three firm lines above three yielding lines.",
+    "evidenceSlots": [
+      "hexagramNumber",
+      "upperTrigram",
+      "lowerTrigram",
+      "line"
+    ],
+    "uncertaintyNote": "The hexagram number usually holds across the birth day; the line number can shift if the birth time is unknown.",
+    "sources": [
+      "Original wording drawn from the structure of hexagram 12 (heaven over earth) and James Legge's public-domain translation (1882)."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "hexagram.13",
+    "kind": "hexagram",
+    "tradition": "i-ching",
+    "status": "reviewed",
+    "headline": "Hexagram 13, Tong Ren",
+    "tension": "Out in open country, people come together with no private aims. That is the I Ching's scene for Hexagram 13, fire under the sky. You may find it in a street clean-up or a Sunday team, where nobody asks what you do. A group like that can still split into corners, and you may be asked to pick one.",
+    "question": null,
+    "fact": "Hexagram {hexagramNumber} ({upperTrigram} over {lowerTrigram}, line {line}): one yielding line in the second place surrounded by five firm lines.",
+    "evidenceSlots": [
+      "hexagramNumber",
+      "upperTrigram",
+      "lowerTrigram",
+      "line"
+    ],
+    "uncertaintyNote": "The hexagram number usually holds across the birth day; the line number can shift if the birth time is unknown.",
+    "sources": [
+      "Original wording drawn from the structure of hexagram 13 (heaven over fire) and James Legge's public-domain translation (1882)."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "hexagram.14",
+    "kind": "hexagram",
+    "tradition": "i-ching",
+    "status": "reviewed",
+    "headline": "Hexagram 14, Da You",
+    "tension": "A big wagon, well loaded, stands in the text of Hexagram 14. In the I Ching this is fire high in the sky, and plenty that one yielding line keeps in hand. You may have more than you need of something, be it tomatoes, time, or tools. It can also be one more thing to store, insure, and share out.",
+    "question": null,
+    "fact": "Hexagram {hexagramNumber} ({upperTrigram} over {lowerTrigram}, line {line}): one yielding line in the fifth place holding five firm lines.",
+    "evidenceSlots": [
+      "hexagramNumber",
+      "upperTrigram",
+      "lowerTrigram",
+      "line"
+    ],
+    "uncertaintyNote": "The hexagram number usually holds across the birth day; the line number can shift if the birth time is unknown.",
+    "sources": [
+      "Original wording drawn from the structure of hexagram 14 (fire over heaven) and James Legge's public-domain translation (1882)."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "hexagram.15",
+    "kind": "hexagram",
+    "tradition": "i-ching",
+    "status": "reviewed",
+    "headline": "Hexagram 15, Qian",
+    "tension": "There is a mountain in this one, and it sits under the ground. The I Ching uses Hexagram 15 to praise people who do a lot and say little about it. You may fix the printer and let someone else get the thanks. It can make you easy to work with, and now and then it may sting.",
+    "question": null,
+    "fact": "Hexagram {hexagramNumber} ({upperTrigram} over {lowerTrigram}, line {line}): one firm line in the third place above two yielding lines and beneath three.",
+    "evidenceSlots": [
+      "hexagramNumber",
+      "upperTrigram",
+      "lowerTrigram",
+      "line"
+    ],
+    "uncertaintyNote": "The hexagram number usually holds across the birth day; the line number can shift if the birth time is unknown.",
+    "sources": [
+      "Original wording drawn from the structure of hexagram 15 (earth over mountain) and James Legge's public-domain translation (1882)."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "hexagram.16",
+    "kind": "hexagram",
+    "tradition": "i-ching",
+    "status": "reviewed",
+    "headline": "Hexagram 16, Yu",
+    "tension": "Thunder breaks out of the ground in Hexagram 16, and the I Ching hears music and marching in it. The text calls it a good time to set things going. You may talk six friends into a trip in one evening. Booking the beds can fall to you as well, once the fun has worn off.",
+    "question": null,
+    "fact": "Hexagram {hexagramNumber} ({upperTrigram} over {lowerTrigram}, line {line}): one firm line in the fourth place stirring five yielding lines.",
+    "evidenceSlots": [
+      "hexagramNumber",
+      "upperTrigram",
+      "lowerTrigram",
+      "line"
+    ],
+    "uncertaintyNote": "The hexagram number usually holds across the birth day; the line number can shift if the birth time is unknown.",
+    "sources": [
+      "Original wording drawn from the structure of hexagram 16 (thunder over earth) and James Legge's public-domain translation (1882)."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "hexagram.17",
+    "kind": "hexagram",
+    "tradition": "i-ching",
+    "status": "reviewed",
+    "headline": "Hexagram 17, Sui",
+    "tension": "At nightfall, the I Ching says, a wise person goes in and rests. The line belongs to Hexagram 17, thunder lying low inside a lake, which is about going along with the time. You may follow a friend's plan, or the weather's, and have a good day of it. Follow one person, and you can lose touch with another.",
+    "question": null,
+    "fact": "Hexagram {hexagramNumber} ({upperTrigram} over {lowerTrigram}, line {line}): three firm lines and three yielding lines paired as lake above thunder.",
+    "evidenceSlots": [
+      "hexagramNumber",
+      "upperTrigram",
+      "lowerTrigram",
+      "line"
+    ],
+    "uncertaintyNote": "The hexagram number usually holds across the birth day; the line number can shift if the birth time is unknown.",
+    "sources": [
+      "Original wording drawn from the structure of hexagram 17 (lake over thunder) and James Legge's public-domain translation (1882)."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "hexagram.18",
+    "kind": "hexagram",
+    "tradition": "i-ching",
+    "status": "reviewed",
+    "headline": "Hexagram 18, Gu",
+    "tension": "Something has been left to go bad. The I Ching means that in Hexagram 18, wind at the foot of a mountain, and most of its lines show a son dealing with trouble his parents caused. You may inherit a leaking roof, a muddled file, or a family grudge. Putting it right can be slow, with little thanks for starting.",
+    "question": null,
+    "fact": "Hexagram {hexagramNumber} ({upperTrigram} over {lowerTrigram}, line {line}): three firm lines and three yielding lines paired as mountain above wind.",
+    "evidenceSlots": [
+      "hexagramNumber",
+      "upperTrigram",
+      "lowerTrigram",
+      "line"
+    ],
+    "uncertaintyNote": "The hexagram number usually holds across the birth day; the line number can shift if the birth time is unknown.",
+    "sources": [
+      "Original wording drawn from the structure of hexagram 18 (mountain over wind) and James Legge's public-domain translation (1882)."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "hexagram.19",
+    "kind": "hexagram",
+    "tradition": "i-ching",
+    "status": "reviewed",
+    "headline": "Hexagram 19, Lin",
+    "tension": "Ground rises above a lake in Hexagram 19, and the I Ching speaks of someone coming near to look after things. It also says the good time has an end, in the eighth month. You may find that a plan moves quickly when you turn up in person. Turning up for everyone can leave you few evenings of your own.",
+    "question": null,
+    "fact": "Hexagram {hexagramNumber} ({upperTrigram} over {lowerTrigram}, line {line}): two firm lines rising at the base beneath four yielding lines.",
+    "evidenceSlots": [
+      "hexagramNumber",
+      "upperTrigram",
+      "lowerTrigram",
+      "line"
+    ],
+    "uncertaintyNote": "The hexagram number usually holds across the birth day; the line number can shift if the birth time is unknown.",
+    "sources": [
+      "Original wording drawn from the structure of hexagram 19 (earth over lake) and James Legge's public-domain translation (1882)."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "hexagram.20",
+    "kind": "hexagram",
+    "tradition": "i-ching",
+    "status": "reviewed",
+    "headline": "Hexagram 20, Guan",
+    "tension": "Hands washed, the offering not yet made: the I Ching stops at that moment in Hexagram 20 and looks. Wind moves over the earth here. You may step back from a busy kitchen and see who does what. The view can be good from there, and the people with wet hands may want you to grab a towel.",
+    "question": null,
+    "fact": "Hexagram {hexagramNumber} ({upperTrigram} over {lowerTrigram}, line {line}): two firm lines at the top overlooking four yielding lines.",
+    "evidenceSlots": [
+      "hexagramNumber",
+      "upperTrigram",
+      "lowerTrigram",
+      "line"
+    ],
+    "uncertaintyNote": "The hexagram number usually holds across the birth day; the line number can shift if the birth time is unknown.",
+    "sources": [
+      "Original wording drawn from the structure of hexagram 20 (wind over earth) and James Legge's public-domain translation (1882)."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "hexagram.21",
+    "kind": "hexagram",
+    "tradition": "i-ching",
+    "status": "reviewed",
+    "headline": "Hexagram 21, Shi He",
+    "tension": "Between the jaws there is something hard, and in Hexagram 21 the I Ching bites through it. The lines go from soft meat to meat dried on the bone. You may have one talk you keep putting off, about rent or about the noise. It can be tough to chew, and dinner may go down better after.",
+    "question": null,
+    "fact": "Hexagram {hexagramNumber} ({upperTrigram} over {lowerTrigram}, line {line}): firm lines at the base, fourth, and top places framing three yielding lines.",
+    "evidenceSlots": [
+      "hexagramNumber",
+      "upperTrigram",
+      "lowerTrigram",
+      "line"
+    ],
+    "uncertaintyNote": "The hexagram number usually holds across the birth day; the line number can shift if the birth time is unknown.",
+    "sources": [
+      "Original wording drawn from the structure of hexagram 21 (fire over thunder) and James Legge's public-domain translation (1882)."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "hexagram.22",
+    "kind": "hexagram",
+    "tradition": "i-ching",
+    "status": "reviewed",
+    "headline": "Hexagram 22, Bi",
+    "tension": "Fire at the foot of a mountain shows up every leaf in Hexagram 22. The I Ching uses it to talk about how things look, from a trimmed beard to a white horse, and ends in plain white. You may spend an hour setting the table and enjoy every minute. The guests can be hungry by then.",
+    "question": null,
+    "fact": "Hexagram {hexagramNumber} ({upperTrigram} over {lowerTrigram}, line {line}): three firm lines and three yielding lines paired as mountain above fire.",
+    "evidenceSlots": [
+      "hexagramNumber",
+      "upperTrigram",
+      "lowerTrigram",
+      "line"
+    ],
+    "uncertaintyNote": "The hexagram number usually holds across the birth day; the line number can shift if the birth time is unknown.",
+    "sources": [
+      "Original wording drawn from the structure of hexagram 22 (mountain over fire) and James Legge's public-domain translation (1882)."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "hexagram.24",
+    "kind": "hexagram",
+    "tradition": "i-ching",
+    "status": "reviewed",
+    "headline": "Hexagram 24, Fu",
+    "tension": "After seven days, says the I Ching, comes the turn. Hexagram 24 has one firm line starting again under five yielding ones, like thunder deep in winter ground. You may pick up a guitar, a walk, or a friendship you had let drop. The first day back can be clumsy, and it may show you how long you were gone.",
+    "question": null,
+    "fact": "Hexagram {hexagramNumber} ({upperTrigram} over {lowerTrigram}, line {line}): one firm line at the base beneath five yielding lines.",
+    "evidenceSlots": [
+      "hexagramNumber",
+      "upperTrigram",
+      "lowerTrigram",
+      "line"
+    ],
+    "uncertaintyNote": "The hexagram number usually holds across the birth day; the line number can shift if the birth time is unknown.",
+    "sources": [
+      "Original wording drawn from the structure of hexagram 24 (earth over thunder) and James Legge's public-domain translation (1882)."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "hexagram.25",
+    "kind": "hexagram",
+    "tradition": "i-ching",
+    "status": "reviewed",
+    "headline": "Hexagram 25, Wu Wang",
+    "tension": "An ox is tied by the road, and a passer-by leads it away. The I Ching tells that small story in Hexagram 25, thunder under the sky, which is about acting with no hidden aim. You may do everything right and still get the parking ticket. Meaning well can spare you some worry, though it rarely gets the ox back.",
+    "question": null,
+    "fact": "Hexagram {hexagramNumber} ({upperTrigram} over {lowerTrigram}, line {line}): four firm lines and two yielding lines paired as heaven above thunder.",
+    "evidenceSlots": [
+      "hexagramNumber",
+      "upperTrigram",
+      "lowerTrigram",
+      "line"
+    ],
+    "uncertaintyNote": "The hexagram number usually holds across the birth day; the line number can shift if the birth time is unknown.",
+    "sources": [
+      "Original wording drawn from the structure of hexagram 25 (heaven over thunder) and James Legge's public-domain translation (1882)."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "hexagram.26",
+    "kind": "hexagram",
+    "tradition": "i-ching",
+    "status": "reviewed",
+    "headline": "Hexagram 26, Da Chu",
+    "tension": "Good horses, a young bull with a guard on its horns, and a store of old sayings all belong to Hexagram 26. The I Ching sets heaven inside a mountain here, power saved up. You may study, save, or train for a long time before anything shows. Friends can be at the beach while your money sits in a jar.",
+    "question": null,
+    "fact": "Hexagram {hexagramNumber} ({upperTrigram} over {lowerTrigram}, line {line}): three firm lines at the base held by two yielding lines and one firm line at the top.",
+    "evidenceSlots": [
+      "hexagramNumber",
+      "upperTrigram",
+      "lowerTrigram",
+      "line"
+    ],
+    "uncertaintyNote": "The hexagram number usually holds across the birth day; the line number can shift if the birth time is unknown.",
+    "sources": [
+      "Original wording drawn from the structure of hexagram 26 (mountain over heaven) and James Legge's public-domain translation (1882)."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "hexagram.27",
+    "kind": "hexagram",
+    "tradition": "i-ching",
+    "status": "reviewed",
+    "headline": "Hexagram 27, Yi",
+    "tension": "Hexagram 27 looks like an open mouth: a firm line top and bottom, and four soft ones between. The I Ching uses it to ask what goes in and what comes out. You may skip lunch, then snap at someone by three. Feeding everyone else can be the easy part.",
+    "question": null,
+    "fact": "Hexagram {hexagramNumber} ({upperTrigram} over {lowerTrigram}, line {line}): four yielding lines framed between one firm line at the base and one at the top.",
+    "evidenceSlots": [
+      "hexagramNumber",
+      "upperTrigram",
+      "lowerTrigram",
+      "line"
+    ],
+    "uncertaintyNote": "The hexagram number usually holds across the birth day; the line number can shift if the birth time is unknown.",
+    "sources": [
+      "Original wording drawn from the structure of hexagram 27 (mountain over thunder) and James Legge's public-domain translation (1882)."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "hexagram.28",
+    "kind": "hexagram",
+    "tradition": "i-ching",
+    "status": "reviewed",
+    "headline": "Hexagram 28, Da Guo",
+    "tension": "A great beam is too weak for its own weight in Hexagram 28. The I Ching gives it four firm lines at the center and a weak one at each end. You may have said yes to one thing too many, and be sleeping four hours a night. It can take very little more to bring the lot down.",
+    "question": null,
+    "fact": "Hexagram {hexagramNumber} ({upperTrigram} over {lowerTrigram}, line {line}): four firm lines in the center supported by one yielding line at each end.",
+    "evidenceSlots": [
+      "hexagramNumber",
+      "upperTrigram",
+      "lowerTrigram",
+      "line"
+    ],
+    "uncertaintyNote": "The hexagram number usually holds across the birth day; the line number can shift if the birth time is unknown.",
+    "sources": [
+      "Original wording drawn from the structure of hexagram 28 (lake over wind) and James Legge's public-domain translation (1882)."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "hexagram.29",
+    "kind": "hexagram",
+    "tradition": "i-ching",
+    "status": "reviewed",
+    "headline": "Hexagram 29, Kan",
+    "tension": "Water comes twice in Hexagram 29, one gorge after another, and the I Ching says it flows on. In one line, a whole feast is a bottle, a basket of rice, and clay cups. You may get through a bad month on small, plain comforts like that. You may also tire of putting on a brave face.",
+    "question": null,
+    "fact": "Hexagram {hexagramNumber} ({upperTrigram} over {lowerTrigram}, line {line}): water doubled, with one firm line centered inside each half.",
+    "evidenceSlots": [
+      "hexagramNumber",
+      "upperTrigram",
+      "lowerTrigram",
+      "line"
+    ],
+    "uncertaintyNote": "The hexagram number usually holds across the birth day; the line number can shift if the birth time is unknown.",
+    "sources": [
+      "Original wording drawn from the structure of hexagram 29 (water over water) and James Legge's public-domain translation (1882)."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "hexagram.30",
+    "kind": "hexagram",
+    "tradition": "i-ching",
+    "status": "reviewed",
+    "headline": "Hexagram 30, Li",
+    "tension": "The sun is going down, and someone who could be playing and singing groans like an old man of eighty. The I Ching puts that scene in Hexagram 30, fire over fire, where a flame needs something to burn. You may shine while a project lasts. When it ends, the evening can feel very long.",
+    "question": null,
+    "fact": "Hexagram {hexagramNumber} ({upperTrigram} over {lowerTrigram}, line {line}): fire doubled, with one yielding line centered inside each half.",
+    "evidenceSlots": [
+      "hexagramNumber",
+      "upperTrigram",
+      "lowerTrigram",
+      "line"
+    ],
+    "uncertaintyNote": "The hexagram number usually holds across the birth day; the line number can shift if the birth time is unknown.",
+    "sources": [
+      "Original wording drawn from the structure of hexagram 30 (fire over fire) and James Legge's public-domain translation (1882)."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "hexagram.31",
+    "kind": "hexagram",
+    "tradition": "i-ching",
+    "status": "reviewed",
+    "headline": "Hexagram 31, Xian",
+    "tension": "First the toes, then the calves, and last the jaw and tongue: the I Ching follows a feeling up the body in Hexagram 31. A lake rests on a mountain here, each open to the other. You may move your chair closer before you know you like someone. By the time it reaches your mouth, it can be mostly talk.",
+    "question": null,
+    "fact": "Hexagram {hexagramNumber} ({upperTrigram} over {lowerTrigram}, line {line}): three firm lines and three yielding lines paired as lake above mountain.",
+    "evidenceSlots": [
+      "hexagramNumber",
+      "upperTrigram",
+      "lowerTrigram",
+      "line"
+    ],
+    "uncertaintyNote": "The hexagram number usually holds across the birth day; the line number can shift if the birth time is unknown.",
+    "sources": [
+      "Original wording drawn from the structure of hexagram 31 (lake over mountain) and James Legge's public-domain translation (1882)."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "hexagram.32",
+    "kind": "hexagram",
+    "tradition": "i-ching",
+    "status": "reviewed",
+    "headline": "Hexagram 32, Heng",
+    "tension": "Thunder and wind keep turning up together in Hexagram 32, and the I Ching takes them as a sign of what lasts. One line warns against digging too deep too soon. You may do well with a thing you repeat, like Sunday calls or the same walk. It can also go stale, and you may be the last to notice.",
+    "question": null,
+    "fact": "Hexagram {hexagramNumber} ({upperTrigram} over {lowerTrigram}, line {line}): three firm lines and three yielding lines paired as thunder above wind.",
+    "evidenceSlots": [
+      "hexagramNumber",
+      "upperTrigram",
+      "lowerTrigram",
+      "line"
+    ],
+    "uncertaintyNote": "The hexagram number usually holds across the birth day; the line number can shift if the birth time is unknown.",
+    "sources": [
+      "Original wording drawn from the structure of hexagram 32 (thunder over wind) and James Legge's public-domain translation (1882)."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "hexagram.33",
+    "kind": "hexagram",
+    "tradition": "i-ching",
+    "status": "reviewed",
+    "headline": "Hexagram 33, Dun",
+    "tension": "Below the wide sky, a mountain stops, and the sky draws back from it. The I Ching reads Hexagram 33 as leaving in good time, without hard feelings. You may slip out of a party at ten, or out of an argument at the second sigh. Some people can read it as coldness, and you may miss the cake.",
+    "question": null,
+    "fact": "Hexagram {hexagramNumber} ({upperTrigram} over {lowerTrigram}, line {line}): four firm lines above two yielding lines rising at the base.",
+    "evidenceSlots": [
+      "hexagramNumber",
+      "upperTrigram",
+      "lowerTrigram",
+      "line"
+    ],
+    "uncertaintyNote": "The hexagram number usually holds across the birth day; the line number can shift if the birth time is unknown.",
+    "sources": [
+      "Original wording drawn from the structure of hexagram 33 (heaven over mountain) and James Legge's public-domain translation (1882)."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "hexagram.34",
+    "kind": "hexagram",
+    "tradition": "i-ching",
+    "status": "reviewed",
+    "headline": "Hexagram 34, Da Zhuang",
+    "tension": "A ram butts a fence and gets its horns stuck. The I Ching tells it in Hexagram 34, thunder up in the sky, as a warning to anyone with power to spare. You may push hard on a door that says pull. That energy can finish a long job, or leave you caught in a hedge, unable to back out.",
+    "question": null,
+    "fact": "Hexagram {hexagramNumber} ({upperTrigram} over {lowerTrigram}, line {line}): four firm lines pushing up beneath two yielding lines at the top.",
+    "evidenceSlots": [
+      "hexagramNumber",
+      "upperTrigram",
+      "lowerTrigram",
+      "line"
+    ],
+    "uncertaintyNote": "The hexagram number usually holds across the birth day; the line number can shift if the birth time is unknown.",
+    "sources": [
+      "Original wording drawn from the structure of hexagram 34 (thunder over heaven) and James Legge's public-domain translation (1882)."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "hexagram.35",
+    "kind": "hexagram",
+    "tradition": "i-ching",
+    "status": "reviewed",
+    "headline": "Hexagram 35, Jin",
+    "tension": "The sun comes up over the earth in Hexagram 35. In the I Ching a lord is given horses and is seen by the king three times in one day. You may have a spell when your work gets noticed and doors open. You may still want to creep along the wall, like the marmot in the fourth line.",
+    "question": null,
+    "fact": "Hexagram {hexagramNumber} ({upperTrigram} over {lowerTrigram}, line {line}): firm lines at the fourth and top places amid four yielding lines.",
+    "evidenceSlots": [
+      "hexagramNumber",
+      "upperTrigram",
+      "lowerTrigram",
+      "line"
+    ],
+    "uncertaintyNote": "The hexagram number usually holds across the birth day; the line number can shift if the birth time is unknown.",
+    "sources": [
+      "Original wording drawn from the structure of hexagram 35 (fire over earth) and James Legge's public-domain translation (1882)."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "hexagram.36",
+    "kind": "hexagram",
+    "tradition": "i-ching",
+    "status": "reviewed",
+    "headline": "Hexagram 36, Ming Yi",
+    "tension": "With the sun gone under the earth, the I Ching tells in Hexagram 36 of a prince who hid how much he knew. You may keep quiet in an office where good sense isn't wanted just now. It can be the safe course, and nodding along all day can wear on you. Someone close to you may guess.",
+    "question": null,
+    "fact": "Hexagram {hexagramNumber} ({upperTrigram} over {lowerTrigram}, line {line}): firm lines at the base and third place amid four yielding lines.",
+    "evidenceSlots": [
+      "hexagramNumber",
+      "upperTrigram",
+      "lowerTrigram",
+      "line"
+    ],
+    "uncertaintyNote": "The hexagram number usually holds across the birth day; the line number can shift if the birth time is unknown.",
+    "sources": [
+      "Original wording drawn from the structure of hexagram 36 (earth over fire) and James Legge's public-domain translation (1882)."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "hexagram.37",
+    "kind": "hexagram",
+    "tradition": "i-ching",
+    "status": "reviewed",
+    "headline": "Hexagram 37, Jia Ren",
+    "tension": "Wind comes out of the fire in Hexagram 37, as warmth spreads from a stove. The I Ching reads it as a household, where words need something behind them and each person has a part. You may be the one who knows when the bins go out. Too strict can bring sulks, and too easy can bring a mess.",
+    "question": null,
+    "fact": "Hexagram {hexagramNumber} ({upperTrigram} over {lowerTrigram}, line {line}): four firm lines paired with yielding lines at the second and fourth places.",
+    "evidenceSlots": [
+      "hexagramNumber",
+      "upperTrigram",
+      "lowerTrigram",
+      "line"
+    ],
+    "uncertaintyNote": "The hexagram number usually holds across the birth day; the line number can shift if the birth time is unknown.",
+    "sources": [
+      "Original wording drawn from the structure of hexagram 37 (wind over fire) and James Legge's public-domain translation (1882)."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "hexagram.38",
+    "kind": "hexagram",
+    "tradition": "i-ching",
+    "status": "reviewed",
+    "headline": "Hexagram 38, Kui",
+    "tension": "Fire climbs and the lake sinks, so the two in Hexagram 38 move apart. The I Ching says small things can still go well, and tells of a lost horse that comes home by itself. You may share a flat with someone who disagrees with you on nearly everything but soup. Some nights, soup may have to do.",
+    "question": null,
+    "fact": "Hexagram {hexagramNumber} ({upperTrigram} over {lowerTrigram}, line {line}): four firm lines paired with yielding lines at the third and fifth places.",
+    "evidenceSlots": [
+      "hexagramNumber",
+      "upperTrigram",
+      "lowerTrigram",
+      "line"
+    ],
+    "uncertaintyNote": "The hexagram number usually holds across the birth day; the line number can shift if the birth time is unknown.",
+    "sources": [
+      "Original wording drawn from the structure of hexagram 38 (fire over lake) and James Legge's public-domain translation (1882)."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "hexagram.39",
+    "kind": "hexagram",
+    "tradition": "i-ching",
+    "status": "reviewed",
+    "headline": "Hexagram 39, Jian",
+    "tension": "Water lies on a mountain, with no good way over. The I Ching's counsel in Hexagram 39 is to turn back, go by the easier side, and look for help. You may know it from a locked gate at the end of a long walk. Going home can feel like losing, even if you come back with a map.",
+    "question": null,
+    "fact": "Hexagram {hexagramNumber} ({upperTrigram} over {lowerTrigram}, line {line}): two firm lines set at the third and fifth places amid four yielding lines.",
+    "evidenceSlots": [
+      "hexagramNumber",
+      "upperTrigram",
+      "lowerTrigram",
+      "line"
+    ],
+    "uncertaintyNote": "The hexagram number usually holds across the birth day; the line number can shift if the birth time is unknown.",
+    "sources": [
+      "Original wording drawn from the structure of hexagram 39 (water over mountain) and James Legge's public-domain translation (1882)."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "hexagram.40",
+    "kind": "hexagram",
+    "tradition": "i-ching",
+    "status": "reviewed",
+    "headline": "Hexagram 40, Xie",
+    "tension": "Rain falls at last, and buds break open. In Hexagram 40, thunder over water, the I Ching tells of knots coming loose and old faults let off. You may get the test result, sleep ten hours, and forgive the neighbor. Small jobs left over from the hard time can still be waiting, just when you feel like doing nothing.",
+    "question": null,
+    "fact": "Hexagram {hexagramNumber} ({upperTrigram} over {lowerTrigram}, line {line}): two firm lines set at the second and fourth places amid four yielding lines.",
+    "evidenceSlots": [
+      "hexagramNumber",
+      "upperTrigram",
+      "lowerTrigram",
+      "line"
+    ],
+    "uncertaintyNote": "The hexagram number usually holds across the birth day; the line number can shift if the birth time is unknown.",
+    "sources": [
+      "Original wording drawn from the structure of hexagram 40 (thunder over water) and James Legge's public-domain translation (1882)."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "hexagram.41",
+    "kind": "hexagram",
+    "tradition": "i-ching",
+    "status": "reviewed",
+    "headline": "Hexagram 41, Sun",
+    "tension": "Two baskets of grain are enough for an offering, says the I Ching in Hexagram 41. A lake lies at the foot of a mountain, the low part giving to the high. You may cancel a few things and find you breathe easier. Less can also just be less, and you might miss the car or the second coffee.",
+    "question": null,
+    "fact": "Hexagram {hexagramNumber} ({upperTrigram} over {lowerTrigram}, line {line}): two firm lines at the base and one at the top framing three yielding lines in the middle.",
+    "evidenceSlots": [
+      "hexagramNumber",
+      "upperTrigram",
+      "lowerTrigram",
+      "line"
+    ],
+    "uncertaintyNote": "The hexagram number usually holds across the birth day; the line number can shift if the birth time is unknown.",
+    "sources": [
+      "Original wording drawn from the structure of hexagram 41 (mountain over lake) and James Legge's public-domain translation (1882)."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "hexagram.42",
+    "kind": "hexagram",
+    "tradition": "i-ching",
+    "status": "reviewed",
+    "headline": "Hexagram 42, Yi",
+    "tension": "In Hexagram 42 the upper part gives to the lower, and the I Ching calls it a good time to cross the great river. Wind and thunder feed each other here. You may get a raise, a hand, or a free week at the right moment. It can be gone while you are still deciding how to use it.",
+    "question": null,
+    "fact": "Hexagram {hexagramNumber} ({upperTrigram} over {lowerTrigram}, line {line}): one firm line at the base and two at the top framing three yielding lines in the middle.",
+    "evidenceSlots": [
+      "hexagramNumber",
+      "upperTrigram",
+      "lowerTrigram",
+      "line"
+    ],
+    "uncertaintyNote": "The hexagram number usually holds across the birth day; the line number can shift if the birth time is unknown.",
+    "sources": [
+      "Original wording drawn from the structure of hexagram 42 (wind over thunder) and James Legge's public-domain translation (1882)."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "hexagram.43",
+    "kind": "hexagram",
+    "tradition": "i-ching",
+    "status": "reviewed",
+    "headline": "Hexagram 43, Guai",
+    "tension": "Five firm lines push up, with one weak line on top. In Hexagram 43 the I Ching has the matter spoken out loud at court, without reaching for weapons. You may want to say the plain thing at last, to a lodger or a brother. You can feel afterwards like the walker in the third line, alone in the rain.",
+    "question": null,
+    "fact": "Hexagram {hexagramNumber} ({upperTrigram} over {lowerTrigram}, line {line}): five firm lines rising beneath one yielding line at the top.",
+    "evidenceSlots": [
+      "hexagramNumber",
+      "upperTrigram",
+      "lowerTrigram",
+      "line"
+    ],
+    "uncertaintyNote": "The hexagram number usually holds across the birth day; the line number can shift if the birth time is unknown.",
+    "sources": [
+      "Original wording drawn from the structure of hexagram 43 (lake over heaven) and James Legge's public-domain translation (1882)."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "hexagram.44",
+    "kind": "hexagram",
+    "tradition": "i-ching",
+    "status": "reviewed",
+    "headline": "Hexagram 44, Gou",
+    "tension": "Wind under the sky touches everything it meets. In Hexagram 44 one yielding line slips in below five firm ones, and the I Ching is wary of how fast it could grow. You may run into someone in an elevator and think of it all week. A small thing let in at the door can take up the whole house.",
+    "question": null,
+    "fact": "Hexagram {hexagramNumber} ({upperTrigram} over {lowerTrigram}, line {line}): one yielding line entering at the base under five firm lines.",
+    "evidenceSlots": [
+      "hexagramNumber",
+      "upperTrigram",
+      "lowerTrigram",
+      "line"
+    ],
+    "uncertaintyNote": "The hexagram number usually holds across the birth day; the line number can shift if the birth time is unknown.",
+    "sources": [
+      "Original wording drawn from the structure of hexagram 44 (heaven over wind) and James Legge's public-domain translation (1882)."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "hexagram.45",
+    "kind": "hexagram",
+    "tradition": "i-ching",
+    "status": "reviewed",
+    "headline": "Hexagram 45, Cui",
+    "tension": "A lake gathers above the ground in Hexagram 45, and the I Ching pictures a crowd at a temple. It says to keep the weapons in good repair, since crowds can turn. You may be the host, with nine coats on the bed and no more chairs. There can be tears, then laughter, then a lot of cups.",
+    "question": null,
+    "fact": "Hexagram {hexagramNumber} ({upperTrigram} over {lowerTrigram}, line {line}): two firm lines at the fourth and fifth places amid four yielding lines.",
+    "evidenceSlots": [
+      "hexagramNumber",
+      "upperTrigram",
+      "lowerTrigram",
+      "line"
+    ],
+    "uncertaintyNote": "The hexagram number usually holds across the birth day; the line number can shift if the birth time is unknown.",
+    "sources": [
+      "Original wording drawn from the structure of hexagram 45 (lake over earth) and James Legge's public-domain translation (1882)."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "hexagram.46",
+    "kind": "hexagram",
+    "tradition": "i-ching",
+    "status": "reviewed",
+    "headline": "Hexagram 46, Sheng",
+    "tension": "Wood grows up through the earth, a little each day. That is the I Ching's picture for Hexagram 46, where small things heap up until they are high. You may climb by steps too small to mention, one page or one shift at a time. On any given day you can look for progress and see none.",
+    "question": null,
+    "fact": "Hexagram {hexagramNumber} ({upperTrigram} over {lowerTrigram}, line {line}): two firm lines in the second and third places amid four yielding lines.",
+    "evidenceSlots": [
+      "hexagramNumber",
+      "upperTrigram",
+      "lowerTrigram",
+      "line"
+    ],
+    "uncertaintyNote": "The hexagram number usually holds across the birth day; the line number can shift if the birth time is unknown.",
+    "sources": [
+      "Original wording drawn from the structure of hexagram 46 (earth over wind) and James Legge's public-domain translation (1882)."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "hexagram.47",
+    "kind": "hexagram",
+    "tradition": "i-ching",
+    "status": "reviewed",
+    "headline": "Hexagram 47, Kun",
+    "tension": "The water has run out of the lake in Hexagram 47. The I Ching says that words are not believed at such a time, and it sits someone down on a tree stump. You may explain yourself well and still get a hard look, or count coins before payday. Good humor can help, and be hard to find.",
+    "question": null,
+    "fact": "Hexagram {hexagramNumber} ({upperTrigram} over {lowerTrigram}, line {line}): firm lines at the second, fourth, and fifth places paired with three yielding lines.",
+    "evidenceSlots": [
+      "hexagramNumber",
+      "upperTrigram",
+      "lowerTrigram",
+      "line"
+    ],
+    "uncertaintyNote": "The hexagram number usually holds across the birth day; the line number can shift if the birth time is unknown.",
+    "sources": [
+      "Original wording drawn from the structure of hexagram 47 (lake over water) and James Legge's public-domain translation (1882)."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "hexagram.48",
+    "kind": "hexagram",
+    "tradition": "i-ching",
+    "status": "reviewed",
+    "headline": "Hexagram 48, Jing",
+    "tension": "Towns move, and the well stays where it is. The I Ching says so in Hexagram 48, then tells of a bucket that breaks before the rope quite reaches the water. You may have good things to give that people forget to come and ask for. Keeping the water clean is quiet work, and you can wonder who it's for.",
+    "question": null,
+    "fact": "Hexagram {hexagramNumber} ({upperTrigram} over {lowerTrigram}, line {line}): firm lines at the second, third, and fifth places paired with three yielding lines.",
+    "evidenceSlots": [
+      "hexagramNumber",
+      "upperTrigram",
+      "lowerTrigram",
+      "line"
+    ],
+    "uncertaintyNote": "The hexagram number usually holds across the birth day; the line number can shift if the birth time is unknown.",
+    "sources": [
+      "Original wording drawn from the structure of hexagram 48 (water over wind) and James Legge's public-domain translation (1882)."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "hexagram.49",
+    "kind": "hexagram",
+    "tradition": "i-ching",
+    "status": "reviewed",
+    "headline": "Hexagram 49, Ge",
+    "tension": "Nobody quite believes in the change until the day it is done. The I Ching says so in Hexagram 49, where fire and lake each try to put the other out. You may talk a plan over three times before you give notice or cut your hair. People can miss the old you for a while, and so can you.",
+    "question": null,
+    "fact": "Hexagram {hexagramNumber} ({upperTrigram} over {lowerTrigram}, line {line}): four firm lines paired with yielding lines at the second and top places.",
+    "evidenceSlots": [
+      "hexagramNumber",
+      "upperTrigram",
+      "lowerTrigram",
+      "line"
+    ],
+    "uncertaintyNote": "The hexagram number usually holds across the birth day; the line number can shift if the birth time is unknown.",
+    "sources": [
+      "Original wording drawn from the structure of hexagram 49 (lake over fire) and James Legge's public-domain translation (1882)."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "hexagram.50",
+    "kind": "hexagram",
+    "tradition": "i-ching",
+    "status": "reviewed",
+    "headline": "Hexagram 50, Ding",
+    "tension": "First the pot is tipped over to get the old bits out. Hexagram 50 in the I Ching is a three-legged cooking pot, with wood below and fire above. You may be good at making a meal, or a team, out of odd things. If a leg gives way, dinner can end up on the floor.",
+    "question": null,
+    "fact": "Hexagram {hexagramNumber} ({upperTrigram} over {lowerTrigram}, line {line}): four firm lines paired with yielding lines at the base and fifth place.",
+    "evidenceSlots": [
+      "hexagramNumber",
+      "upperTrigram",
+      "lowerTrigram",
+      "line"
+    ],
+    "uncertaintyNote": "The hexagram number usually holds across the birth day; the line number can shift if the birth time is unknown.",
+    "sources": [
+      "Original wording drawn from the structure of hexagram 50 (fire over wind) and James Legge's public-domain translation (1882)."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "hexagram.51",
+    "kind": "hexagram",
+    "tradition": "i-ching",
+    "status": "reviewed",
+    "headline": "Hexagram 51, Zhen",
+    "tension": "Thunder rolls twice in Hexagram 51. The I Ching has it scare people for miles around, while one person at the altar doesn't spill the wine. You may jump at a late-night call, then laugh about it by lunch. In the scare you may drop things, and hunt all day for keys that show up a week later.",
+    "question": null,
+    "fact": "Hexagram {hexagramNumber} ({upperTrigram} over {lowerTrigram}, line {line}): thunder doubled, with one firm line at the base of each half beneath two yielding lines.",
+    "evidenceSlots": [
+      "hexagramNumber",
+      "upperTrigram",
+      "lowerTrigram",
+      "line"
+    ],
+    "uncertaintyNote": "The hexagram number usually holds across the birth day; the line number can shift if the birth time is unknown.",
+    "sources": [
+      "Original wording drawn from the structure of hexagram 51 (thunder over thunder) and James Legge's public-domain translation (1882)."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "hexagram.52",
+    "kind": "hexagram",
+    "tradition": "i-ching",
+    "status": "reviewed",
+    "headline": "Hexagram 52, Gen",
+    "tension": "Back still, mind still: the I Ching describes someone so settled in Hexagram 52 that they cross their own yard and see nobody. It is mountain over mountain. You may stop work at five and really stop. Others can find it hard to tell rest from sulking, and a still back may have a busy head on top of it.",
+    "question": null,
+    "fact": "Hexagram {hexagramNumber} ({upperTrigram} over {lowerTrigram}, line {line}): mountain doubled, with one firm line crowning each half above two yielding lines.",
+    "evidenceSlots": [
+      "hexagramNumber",
+      "upperTrigram",
+      "lowerTrigram",
+      "line"
+    ],
+    "uncertaintyNote": "The hexagram number usually holds across the birth day; the line number can shift if the birth time is unknown.",
+    "sources": [
+      "Original wording drawn from the structure of hexagram 52 (mountain over mountain) and James Legge's public-domain translation (1882)."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "hexagram.53",
+    "kind": "hexagram",
+    "tradition": "i-ching",
+    "status": "reviewed",
+    "headline": "Hexagram 53, Jian",
+    "tension": "Wild geese move in from the water by stages: the shore, the rocks, a tree, the high ground. The I Ching tells Hexagram 53 that way, with a tree growing slowly on a mountain. You may court someone, or learn a language, at that speed. Friends who started later can seem to pass you on the way.",
+    "question": null,
+    "fact": "Hexagram {hexagramNumber} ({upperTrigram} over {lowerTrigram}, line {line}): firm lines at the third, fifth, and top places paired with three yielding lines.",
+    "evidenceSlots": [
+      "hexagramNumber",
+      "upperTrigram",
+      "lowerTrigram",
+      "line"
+    ],
+    "uncertaintyNote": "The hexagram number usually holds across the birth day; the line number can shift if the birth time is unknown.",
+    "sources": [
+      "Original wording drawn from the structure of hexagram 53 (wind over mountain) and James Legge's public-domain translation (1882)."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "hexagram.54",
+    "kind": "hexagram",
+    "tradition": "i-ching",
+    "status": "reviewed",
+    "headline": "Hexagram 54, Gui Mei",
+    "tension": "A younger sister goes to her wedding as the second wife. That is the I Ching's story for Hexagram 54, about taking a place with little say in it. You may be the temp, the newest in-law, or the last to join the team. Your work can be good, and it can smart to be asked only about the coffee.",
+    "question": null,
+    "fact": "Hexagram {hexagramNumber} ({upperTrigram} over {lowerTrigram}, line {line}): firm lines at the first, second, and fourth places paired with three yielding lines.",
+    "evidenceSlots": [
+      "hexagramNumber",
+      "upperTrigram",
+      "lowerTrigram",
+      "line"
+    ],
+    "uncertaintyNote": "The hexagram number usually holds across the birth day; the line number can shift if the birth time is unknown.",
+    "sources": [
+      "Original wording drawn from the structure of hexagram 54 (thunder over lake) and James Legge's public-domain translation (1882)."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "hexagram.55",
+    "kind": "hexagram",
+    "tradition": "i-ching",
+    "status": "reviewed",
+    "headline": "Hexagram 55, Feng",
+    "tension": "At noon the sun is full, and from noon it starts to go down. The I Ching says of Hexagram 55 that there is no need to be anxious about it. You may have a week with the house full and the work going well. In the middle of it, you can catch yourself counting the days left.",
+    "question": null,
+    "fact": "Hexagram {hexagramNumber} ({upperTrigram} over {lowerTrigram}, line {line}): firm lines at the base, third, and fourth places paired with three yielding lines.",
+    "evidenceSlots": [
+      "hexagramNumber",
+      "upperTrigram",
+      "lowerTrigram",
+      "line"
+    ],
+    "uncertaintyNote": "The hexagram number usually holds across the birth day; the line number can shift if the birth time is unknown.",
+    "sources": [
+      "Original wording drawn from the structure of hexagram 55 (thunder over fire) and James Legge's public-domain translation (1882)."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "hexagram.56",
+    "kind": "hexagram",
+    "tradition": "i-ching",
+    "status": "reviewed",
+    "headline": "Hexagram 56, Lu",
+    "tension": "Fire on a mountain burns in one place and moves on. The I Ching reads Hexagram 56 as a traveler, safe with a modest manner and honest ways. You may feel at ease in rooms that aren't yours. One line has the inn burn down, and home can seem a long way off on a wet Tuesday.",
+    "question": null,
+    "fact": "Hexagram {hexagramNumber} ({upperTrigram} over {lowerTrigram}, line {line}): firm lines at the third, fourth, and top places paired with three yielding lines.",
+    "evidenceSlots": [
+      "hexagramNumber",
+      "upperTrigram",
+      "lowerTrigram",
+      "line"
+    ],
+    "uncertaintyNote": "The hexagram number usually holds across the birth day; the line number can shift if the birth time is unknown.",
+    "sources": [
+      "Original wording drawn from the structure of hexagram 56 (fire over mountain) and James Legge's public-domain translation (1882)."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "hexagram.57",
+    "kind": "hexagram",
+    "tradition": "i-ching",
+    "status": "reviewed",
+    "headline": "Hexagram 57, Xun",
+    "tension": "Wind follows wind in Hexagram 57, and gets in at every crack. The I Ching links it with soft, repeated effort that reaches even under the bed. You may get your way by asking nicely for the fourth time. It can take weeks, and you might bend so often that people stop knowing what you want.",
+    "question": null,
+    "fact": "Hexagram {hexagramNumber} ({upperTrigram} over {lowerTrigram}, line {line}): wind doubled, with one yielding line beneath two firm lines in each half.",
+    "evidenceSlots": [
+      "hexagramNumber",
+      "upperTrigram",
+      "lowerTrigram",
+      "line"
+    ],
+    "uncertaintyNote": "The hexagram number usually holds across the birth day; the line number can shift if the birth time is unknown.",
+    "sources": [
+      "Original wording drawn from the structure of hexagram 57 (wind over wind) and James Legge's public-domain translation (1882)."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "hexagram.58",
+    "kind": "hexagram",
+    "tradition": "i-ching",
+    "status": "reviewed",
+    "headline": "Hexagram 58, Dui",
+    "tension": "Two lakes joined together keep each other full. The I Ching sees friends in that, talking and learning side by side, and gives it to Hexagram 58. You may think best out loud, with a cup in your hand and someone to answer back. The pleasant thing can be easier to say than the useful one.",
+    "question": null,
+    "fact": "Hexagram {hexagramNumber} ({upperTrigram} over {lowerTrigram}, line {line}): lake doubled, with one yielding line crowning two firm lines in each half.",
+    "evidenceSlots": [
+      "hexagramNumber",
+      "upperTrigram",
+      "lowerTrigram",
+      "line"
+    ],
+    "uncertaintyNote": "The hexagram number usually holds across the birth day; the line number can shift if the birth time is unknown.",
+    "sources": [
+      "Original wording drawn from the structure of hexagram 58 (lake over lake) and James Legge's public-domain translation (1882)."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "hexagram.59",
+    "kind": "hexagram",
+    "tradition": "i-ching",
+    "status": "reviewed",
+    "headline": "Hexagram 59, Huan",
+    "tension": "Wind blows across water, and what was stuck begins to drift. The I Ching reads Hexagram 59 as a scattering: of cliques, of fears, of whatever has set hard. You may open a window, or a topic, and feel the room change. Things you wanted to keep together can drift off too, like your plans for the day.",
+    "question": null,
+    "fact": "Hexagram {hexagramNumber} ({upperTrigram} over {lowerTrigram}, line {line}): firm lines at the second, fifth, and top places paired with three yielding lines.",
+    "evidenceSlots": [
+      "hexagramNumber",
+      "upperTrigram",
+      "lowerTrigram",
+      "line"
+    ],
+    "uncertaintyNote": "The hexagram number usually holds across the birth day; the line number can shift if the birth time is unknown.",
+    "sources": [
+      "Original wording drawn from the structure of hexagram 59 (wind over water) and James Legge's public-domain translation (1882)."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "hexagram.60",
+    "kind": "hexagram",
+    "tradition": "i-ching",
+    "status": "reviewed",
+    "headline": "Hexagram 60, Jie",
+    "tension": "Bamboo has joints, and the year has seasons. The I Ching takes Hexagram 60 from that kind of measure, and adds that bitter rules don't last. You may do well with a budget that still lets you buy a cake. If you set it too tight, you can be at the cookie jar by Thursday.",
+    "question": null,
+    "fact": "Hexagram {hexagramNumber} ({upperTrigram} over {lowerTrigram}, line {line}): firm lines at the base, second, and fifth places paired with three yielding lines.",
+    "evidenceSlots": [
+      "hexagramNumber",
+      "upperTrigram",
+      "lowerTrigram",
+      "line"
+    ],
+    "uncertaintyNote": "The hexagram number usually holds across the birth day; the line number can shift if the birth time is unknown.",
+    "sources": [
+      "Original wording drawn from the structure of hexagram 60 (water over lake) and James Legge's public-domain translation (1882)."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "hexagram.61",
+    "kind": "hexagram",
+    "tradition": "i-ching",
+    "status": "reviewed",
+    "headline": "Hexagram 61, Zhong Fu",
+    "tension": "A crane calls from where it can't be seen, and its young answer. The I Ching puts that in Hexagram 61, wind over a lake, and speaks of good faith that reaches even pigs and fish. You may find that a plain word from you carries further than a speech. It can also reach people you hoped to keep out.",
+    "question": null,
+    "fact": "Hexagram {hexagramNumber} ({upperTrigram} over {lowerTrigram}, line {line}): two yielding lines centered between two pairs of firm lines.",
+    "evidenceSlots": [
+      "hexagramNumber",
+      "upperTrigram",
+      "lowerTrigram",
+      "line"
+    ],
+    "uncertaintyNote": "The hexagram number usually holds across the birth day; the line number can shift if the birth time is unknown.",
+    "sources": [
+      "Original wording drawn from the structure of hexagram 61 (wind over lake) and James Legge's public-domain translation (1882)."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "hexagram.62",
+    "kind": "hexagram",
+    "tradition": "i-ching",
+    "status": "reviewed",
+    "headline": "Hexagram 62, Xiao Guo",
+    "tension": "A bird in flight leaves its call behind, and does better to come down than go up. That is Hexagram 62 in the I Ching, a time for small things. You may get the bills paid, the buttons sewn, and the big dream put off again. Extra care can serve you well, and a week of it may feel narrow.",
+    "question": null,
+    "fact": "Hexagram {hexagramNumber} ({upperTrigram} over {lowerTrigram}, line {line}): two firm lines centered at the third and fourth places inside four yielding lines.",
+    "evidenceSlots": [
+      "hexagramNumber",
+      "upperTrigram",
+      "lowerTrigram",
+      "line"
+    ],
+    "uncertaintyNote": "The hexagram number usually holds across the birth day; the line number can shift if the birth time is unknown.",
+    "sources": [
+      "Original wording drawn from the structure of hexagram 62 (thunder over mountain) and James Legge's public-domain translation (1882)."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "hexagram.63",
+    "kind": "hexagram",
+    "tradition": "i-ching",
+    "status": "reviewed",
+    "headline": "Hexagram 63, Ji Ji",
+    "tension": "Everything is in its place, and that is the trouble. In Hexagram 63 each line sits where the I Ching says it belongs, and the text warns of good beginnings that end in disorder. You may finish the kitchen and find a drip the next day. It can be hard to enjoy a thing while checking it for leaks.",
+    "question": null,
+    "fact": "Hexagram {hexagramNumber} ({upperTrigram} over {lowerTrigram}, line {line}): firm and yielding lines alternating evenly from bottom to top.",
+    "evidenceSlots": [
+      "hexagramNumber",
+      "upperTrigram",
+      "lowerTrigram",
+      "line"
+    ],
+    "uncertaintyNote": "The hexagram number usually holds across the birth day; the line number can shift if the birth time is unknown.",
+    "sources": [
+      "Original wording drawn from the structure of hexagram 63 (water over fire) and James Legge's public-domain translation (1882)."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "hexagram.64",
+    "kind": "hexagram",
+    "tradition": "i-ching",
+    "status": "reviewed",
+    "headline": "Hexagram 64, Wei Ji",
+    "tension": "Nearly over the river, a young fox gets its tail wet. The I Ching ends there, with Hexagram 64, fire over water and nothing yet in its place. You may have done nine tenths of the tax return and lost the one receipt. The last bit can take as long as the rest, with another river after it.",
+    "question": null,
+    "fact": "Hexagram {hexagramNumber} ({upperTrigram} over {lowerTrigram}, line {line}): yielding and firm lines alternating from bottom to top.",
+    "evidenceSlots": [
+      "hexagramNumber",
+      "upperTrigram",
+      "lowerTrigram",
+      "line"
+    ],
+    "uncertaintyNote": "The hexagram number usually holds across the birth day; the line number can shift if the birth time is unknown.",
+    "sources": [
+      "Original wording drawn from the structure of hexagram 64 (fire over water) and James Legge's public-domain translation (1882)."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  }
+]

@@ -1,0 +1,690 @@
+[
+  {
+    "id": "transit.jupiter.conjunction.sun",
+    "kind": "transit",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "Jupiter conjunct natal Sun",
+    "tension": "About once in twelve years, Jupiter passes over your birth Sun. Western astrology ties the visit to confidence and wider plans. You may feel like saying yes, and people may say yes back. What you take on can grow faster than your calendar does.",
+    "question": null,
+    "fact": "{transitBody} is crossing your birth {natalPoint} ({orbDeg}° from exact, {direction}).",
+    "evidenceSlots": [
+      "transitBody",
+      "natalPoint",
+      "orbDeg",
+      "direction",
+      "startDate",
+      "endDate",
+      "peakDates"
+    ],
+    "uncertaintyNote": "Without a birth time, your birth Sun can sit up to half a degree either way, which can move these dates by several days, since Jupiter moves slowly.",
+    "sources": [
+      "Original wording written for natal. Draws on standard Western astrological transit practice; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "transit.jupiter.hard.sun",
+    "kind": "transit",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "Jupiter square or opposite natal Sun",
+    "tension": "Confidence can run a little ahead of the facts. In Western astrology, Jupiter square or opposite your Sun goes with big aims and loose limits. You may offer help, money, or time before checking what you have left. The enthusiasm can be real even when the math is off.",
+    "question": null,
+    "fact": "{transitBody} is {angle}° from your birth {natalPoint} ({orbDeg}° from exact, {direction}).",
+    "evidenceSlots": [
+      "transitBody",
+      "angle",
+      "natalPoint",
+      "orbDeg",
+      "direction",
+      "startDate",
+      "endDate",
+      "peakDates"
+    ],
+    "uncertaintyNote": "Without a birth time, your birth Sun can sit up to half a degree either way, which can move these dates by several days, since Jupiter moves slowly.",
+    "sources": [
+      "Original wording written for natal. Draws on standard Western astrological transit practice; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "transit.jupiter.soft.sun",
+    "kind": "transit",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "Jupiter trine or sextile natal Sun",
+    "tension": "Things may feel easier for no clear reason. This is a friendly angle in Western astrology, with Jupiter trine or sextile your Sun, and it is linked with study, travel, and asking for things. You may be in a generous mood. With nothing pushing you, a nice chance can also drift past.",
+    "question": null,
+    "fact": "{transitBody} is {angle}° from your birth {natalPoint} ({orbDeg}° from exact, {direction}).",
+    "evidenceSlots": [
+      "transitBody",
+      "angle",
+      "natalPoint",
+      "orbDeg",
+      "direction",
+      "startDate",
+      "endDate",
+      "peakDates"
+    ],
+    "uncertaintyNote": "Without a birth time, your birth Sun can sit up to half a degree either way, which can move these dates by several days, since Jupiter moves slowly.",
+    "sources": [
+      "Original wording written for natal. Draws on standard Western astrological transit practice; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "transit.jupiter.conjunction.moon",
+    "kind": "transit",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "Jupiter conjunct natal Moon",
+    "tension": "Picture a fuller table. Western astrology reads Jupiter on your Moon as warmth at home and feelings that take up more room. You may want guests, bigger meals, or a bigger place. Moods can swell too, and a small kindness may move you more than you expect.",
+    "question": null,
+    "fact": "{transitBody} is crossing your birth {natalPoint} ({orbDeg}° from exact, {direction}).",
+    "evidenceSlots": [
+      "transitBody",
+      "natalPoint",
+      "orbDeg",
+      "direction",
+      "startDate",
+      "endDate",
+      "peakDates"
+    ],
+    "uncertaintyNote": "Your birth Moon moves about half a degree an hour, so this chapter needs a birth time. With an approximate time, it shows only when its dates hold to within two weeks.",
+    "sources": [
+      "Original wording written for natal. Draws on standard Western astrological transit practice; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "transit.jupiter.hard.moon",
+    "kind": "transit",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "Jupiter square or opposite natal Moon",
+    "tension": "Comfort can be hard to turn down when Jupiter is square or opposite your Moon. Feelings run large under it, Western astrology says. You may promise family more than you can do, or keep hosting and spending after it stops being fun. An early night can start to look like a treat.",
+    "question": null,
+    "fact": "{transitBody} is {angle}° from your birth {natalPoint} ({orbDeg}° from exact, {direction}).",
+    "evidenceSlots": [
+      "transitBody",
+      "angle",
+      "natalPoint",
+      "orbDeg",
+      "direction",
+      "startDate",
+      "endDate",
+      "peakDates"
+    ],
+    "uncertaintyNote": "Your birth Moon moves about half a degree an hour, so this chapter needs a birth time. With an approximate time, it shows only when its dates hold to within two weeks.",
+    "sources": [
+      "Original wording written for natal. Draws on standard Western astrological transit practice; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "transit.jupiter.soft.moon",
+    "kind": "transit",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "Jupiter trine or sextile natal Moon",
+    "tension": "You may find it easier to be kind, to yourself as well. Western astrology connects this easy angle from Jupiter to your Moon with goodwill at home. An old grudge can seem smaller than it did. You might be so comfortable that the harder talk waits for another day.",
+    "question": null,
+    "fact": "{transitBody} is {angle}° from your birth {natalPoint} ({orbDeg}° from exact, {direction}).",
+    "evidenceSlots": [
+      "transitBody",
+      "angle",
+      "natalPoint",
+      "orbDeg",
+      "direction",
+      "startDate",
+      "endDate",
+      "peakDates"
+    ],
+    "uncertaintyNote": "Your birth Moon moves about half a degree an hour, so this chapter needs a birth time. With an approximate time, it shows only when its dates hold to within two weeks.",
+    "sources": [
+      "Original wording written for natal. Draws on standard Western astrological transit practice; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "transit.jupiter.conjunction.mercury",
+    "kind": "transit",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "Jupiter conjunct natal Mercury",
+    "tension": "Your mind may want more of everything, from books to maps to other people's opinions. In Western astrology, Jupiter meeting your Mercury is a time for learning and talk. You might sign up for a course, or say the big idea out loud. Small details can slip past while you look at the whole.",
+    "question": null,
+    "fact": "{transitBody} is crossing your birth {natalPoint} ({orbDeg}° from exact, {direction}).",
+    "evidenceSlots": [
+      "transitBody",
+      "natalPoint",
+      "orbDeg",
+      "direction",
+      "startDate",
+      "endDate",
+      "peakDates"
+    ],
+    "uncertaintyNote": "Without a birth time, your birth Mercury can sit up to about a degree either way, which can move these dates by a week or two.",
+    "sources": [
+      "Original wording written for natal. Draws on standard Western astrological transit practice; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "transit.jupiter.hard.mercury",
+    "kind": "transit",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "Jupiter square or opposite natal Mercury",
+    "tension": "Saying a bit too much is an easy slip with Jupiter square or opposite your Mercury. Western astrology connects it with big ideas and skipped details. You may be sure of a thing you only half read. A second look at the date or the price can save you some embarrassment.",
+    "question": null,
+    "fact": "{transitBody} is {angle}° from your birth {natalPoint} ({orbDeg}° from exact, {direction}).",
+    "evidenceSlots": [
+      "transitBody",
+      "angle",
+      "natalPoint",
+      "orbDeg",
+      "direction",
+      "startDate",
+      "endDate",
+      "peakDates"
+    ],
+    "uncertaintyNote": "Without a birth time, your birth Mercury can sit up to about a degree either way, which can move these dates by a week or two.",
+    "sources": [
+      "Original wording written for natal. Draws on standard Western astrological transit practice; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "transit.jupiter.soft.mercury",
+    "kind": "transit",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "Jupiter trine or sextile natal Mercury",
+    "tension": "The right words may turn up for something you have wanted to say for months. Western astrology reads Jupiter trine or sextile your Mercury as good for study, writing, and making a case. Talk can flow. With so much to chat about, finishing the page may take you longer.",
+    "question": null,
+    "fact": "{transitBody} is {angle}° from your birth {natalPoint} ({orbDeg}° from exact, {direction}).",
+    "evidenceSlots": [
+      "transitBody",
+      "angle",
+      "natalPoint",
+      "orbDeg",
+      "direction",
+      "startDate",
+      "endDate",
+      "peakDates"
+    ],
+    "uncertaintyNote": "Without a birth time, your birth Mercury can sit up to about a degree either way, which can move these dates by a week or two.",
+    "sources": [
+      "Original wording written for natal. Draws on standard Western astrological transit practice; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "transit.jupiter.conjunction.venus",
+    "kind": "transit",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "Jupiter conjunct natal Venus",
+    "tension": "Jupiter and Venus are the two kindly planets of Western astrology, and here one crosses the other in your chart. You may be drawn to parties, pretty things, and new people. Affection can be easier to give and to take. Your taste may run richer than your budget for a while.",
+    "question": null,
+    "fact": "{transitBody} is crossing your birth {natalPoint} ({orbDeg}° from exact, {direction}).",
+    "evidenceSlots": [
+      "transitBody",
+      "natalPoint",
+      "orbDeg",
+      "direction",
+      "startDate",
+      "endDate",
+      "peakDates"
+    ],
+    "uncertaintyNote": "Without a birth time, your birth Venus can sit up to half a degree or so either way, which can move these dates by about a week.",
+    "sources": [
+      "Original wording written for natal. Draws on standard Western astrological transit practice; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "transit.jupiter.hard.venus",
+    "kind": "transit",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "Jupiter square or opposite natal Venus",
+    "tension": "One more round, one more coat, one more date. Western astrology reads Jupiter square or opposite your Venus as pleasure without much of a brake. You may charm people and overspend on the same evening. It can be great fun, and you might want a quiet week after it.",
+    "question": null,
+    "fact": "{transitBody} is {angle}° from your birth {natalPoint} ({orbDeg}° from exact, {direction}).",
+    "evidenceSlots": [
+      "transitBody",
+      "angle",
+      "natalPoint",
+      "orbDeg",
+      "direction",
+      "startDate",
+      "endDate",
+      "peakDates"
+    ],
+    "uncertaintyNote": "Without a birth time, your birth Venus can sit up to half a degree or so either way, which can move these dates by about a week.",
+    "sources": [
+      "Original wording written for natal. Draws on standard Western astrological transit practice; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "transit.jupiter.soft.venus",
+    "kind": "transit",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "Jupiter trine or sextile natal Venus",
+    "tension": "Being liked may take less work than usual. Jupiter in an easy angle to your Venus goes with affection, art, and small luxuries in Western astrology. You may enjoy people more, and they may enjoy you. Hard subjects can get put off, since nobody wants to spoil a pleasant evening.",
+    "question": null,
+    "fact": "{transitBody} is {angle}° from your birth {natalPoint} ({orbDeg}° from exact, {direction}).",
+    "evidenceSlots": [
+      "transitBody",
+      "angle",
+      "natalPoint",
+      "orbDeg",
+      "direction",
+      "startDate",
+      "endDate",
+      "peakDates"
+    ],
+    "uncertaintyNote": "Without a birth time, your birth Venus can sit up to half a degree or so either way, which can move these dates by about a week.",
+    "sources": [
+      "Original wording written for natal. Draws on standard Western astrological transit practice; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "transit.jupiter.conjunction.mars",
+    "kind": "transit",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "Jupiter conjunct natal Mars",
+    "tension": "You may wake up ready to start three things. Western astrology reads Jupiter on your Mars as extra drive and a taste for risk. A race, a pitch, or a house project can suit the mood. Tiredness may arrive late, after you have already promised the next one.",
+    "question": null,
+    "fact": "{transitBody} is crossing your birth {natalPoint} ({orbDeg}° from exact, {direction}).",
+    "evidenceSlots": [
+      "transitBody",
+      "natalPoint",
+      "orbDeg",
+      "direction",
+      "startDate",
+      "endDate",
+      "peakDates"
+    ],
+    "uncertaintyNote": "Without a birth time, your birth Mars can sit a little under half a degree either way, which can move these dates by a few days.",
+    "sources": [
+      "Original wording written for natal. Draws on standard Western astrological transit practice; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "transit.jupiter.hard.mars",
+    "kind": "transit",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "Jupiter square or opposite natal Mars",
+    "tension": "Energy can spill over the edges here. Western astrology links Jupiter square or opposite your Mars with haste and bold moves. You may push a point too far, or take on a job that needed two people. The same heat can get a stuck project moving.",
+    "question": null,
+    "fact": "{transitBody} is {angle}° from your birth {natalPoint} ({orbDeg}° from exact, {direction}).",
+    "evidenceSlots": [
+      "transitBody",
+      "angle",
+      "natalPoint",
+      "orbDeg",
+      "direction",
+      "startDate",
+      "endDate",
+      "peakDates"
+    ],
+    "uncertaintyNote": "Without a birth time, your birth Mars can sit a little under half a degree either way, which can move these dates by a few days.",
+    "sources": [
+      "Original wording written for natal. Draws on standard Western astrological transit practice; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "transit.jupiter.soft.mars",
+    "kind": "transit",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "Jupiter trine or sextile natal Mars",
+    "tension": "Doing things may take less of a fight. In Western astrology, Jupiter trine or sextile your Mars is a good angle for action. You might ask, build, or compete, and feel relaxed about how it turns out. When it all goes smoothly, a day off can be easy to forget.",
+    "question": null,
+    "fact": "{transitBody} is {angle}° from your birth {natalPoint} ({orbDeg}° from exact, {direction}).",
+    "evidenceSlots": [
+      "transitBody",
+      "angle",
+      "natalPoint",
+      "orbDeg",
+      "direction",
+      "startDate",
+      "endDate",
+      "peakDates"
+    ],
+    "uncertaintyNote": "Without a birth time, your birth Mars can sit a little under half a degree either way, which can move these dates by a few days.",
+    "sources": [
+      "Original wording written for natal. Draws on standard Western astrological transit practice; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "transit.jupiter.conjunction.saturn",
+    "kind": "transit",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "Jupiter conjunct natal Saturn",
+    "tension": "A long job may get some help. Western astrology reads Jupiter crossing your Saturn as more room in a place where you have felt limits. You may be offered support, or see a way around an old block. It can add to your duties too, since growth often brings paperwork.",
+    "question": null,
+    "fact": "{transitBody} is crossing your birth {natalPoint} ({orbDeg}° from exact, {direction}).",
+    "evidenceSlots": [
+      "transitBody",
+      "natalPoint",
+      "orbDeg",
+      "direction",
+      "startDate",
+      "endDate",
+      "peakDates"
+    ],
+    "uncertaintyNote": "Birth time barely moves your birth Saturn, well under a tenth of a degree, so these dates usually hold to within a day or so.",
+    "sources": [
+      "Original wording written for natal. Draws on standard Western astrological transit practice; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "transit.jupiter.hard.saturn",
+    "kind": "transit",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "Jupiter square or opposite natal Saturn",
+    "tension": "Part of you may want to leap while another part reads the contract. Growth pulls against caution in the Western astrology view of Jupiter square or opposite your Saturn. You may change your mind about one plan twice in a week. Both sides can have a point.",
+    "question": null,
+    "fact": "{transitBody} is {angle}° from your birth {natalPoint} ({orbDeg}° from exact, {direction}).",
+    "evidenceSlots": [
+      "transitBody",
+      "angle",
+      "natalPoint",
+      "orbDeg",
+      "direction",
+      "startDate",
+      "endDate",
+      "peakDates"
+    ],
+    "uncertaintyNote": "Birth time barely moves your birth Saturn, well under a tenth of a degree, so these dates usually hold to within a day or so.",
+    "sources": [
+      "Original wording written for natal. Draws on standard Western astrological transit practice; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "transit.jupiter.soft.saturn",
+    "kind": "transit",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "Jupiter trine or sextile natal Saturn",
+    "tension": "Hope and good sense can work side by side for a while. Western astrology reads Jupiter trine or sextile your Saturn as steady growth. You may find a plan that is bigger than last year's and still fits your life. It tends to be undramatic, so you might forget to mark what went well.",
+    "question": null,
+    "fact": "{transitBody} is {angle}° from your birth {natalPoint} ({orbDeg}° from exact, {direction}).",
+    "evidenceSlots": [
+      "transitBody",
+      "angle",
+      "natalPoint",
+      "orbDeg",
+      "direction",
+      "startDate",
+      "endDate",
+      "peakDates"
+    ],
+    "uncertaintyNote": "Birth time barely moves your birth Saturn, well under a tenth of a degree, so these dates usually hold to within a day or so.",
+    "sources": [
+      "Original wording written for natal. Draws on standard Western astrological transit practice; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "transit.jupiter.conjunction.ascendant",
+    "kind": "transit",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "Jupiter conjunct natal Ascendant",
+    "tension": "You may walk into a room a little more boldly. The Ascendant is how you meet people, and Western astrology reads Jupiter crossing yours as openness and fresh starts. Strangers can seem friendlier, or you may just notice them more. Saying yes to everyone can fill a month very fast.",
+    "question": null,
+    "fact": "{transitBody} is crossing your birth {natalPoint} ({orbDeg}° from exact, {direction}).",
+    "evidenceSlots": [
+      "transitBody",
+      "natalPoint",
+      "orbDeg",
+      "direction",
+      "startDate",
+      "endDate",
+      "peakDates"
+    ],
+    "uncertaintyNote": "Your rising degree moves about a degree every four minutes, so this chapter needs a birth time. With an approximate time, it shows only if the rising sign narrows to one or two and the dates stay within two weeks.",
+    "sources": [
+      "Original wording written for natal. Draws on standard Western astrological transit practice; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "transit.jupiter.hard.ascendant",
+    "kind": "transit",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "Jupiter square or opposite natal Ascendant",
+    "tension": "Other people may seem larger than life for a while. Western astrology describes Jupiter square or opposite your Ascendant as growth that comes through others, with some excess. A partner or friend can open a door for you. You may also join their plan and lose track of your own.",
+    "question": null,
+    "fact": "{transitBody} is {angle}° from your birth {natalPoint} ({orbDeg}° from exact, {direction}).",
+    "evidenceSlots": [
+      "transitBody",
+      "angle",
+      "natalPoint",
+      "orbDeg",
+      "direction",
+      "startDate",
+      "endDate",
+      "peakDates"
+    ],
+    "uncertaintyNote": "Your rising degree moves about a degree every four minutes, so this chapter needs a birth time. With an approximate time, it shows only if the rising sign narrows to one or two and the dates stay within two weeks.",
+    "sources": [
+      "Original wording written for natal. Draws on standard Western astrological transit practice; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "transit.jupiter.soft.ascendant",
+    "kind": "transit",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "Jupiter trine or sextile natal Ascendant",
+    "tension": "Meeting people can feel light and simple. Western astrology ties this easy angle from Jupiter to your Ascendant with good humor. You may laugh more and worry less about how you come across. A trip or a class can suit you, if you get around to booking it.",
+    "question": null,
+    "fact": "{transitBody} is {angle}° from your birth {natalPoint} ({orbDeg}° from exact, {direction}).",
+    "evidenceSlots": [
+      "transitBody",
+      "angle",
+      "natalPoint",
+      "orbDeg",
+      "direction",
+      "startDate",
+      "endDate",
+      "peakDates"
+    ],
+    "uncertaintyNote": "Your rising degree moves about a degree every four minutes, so this chapter needs a birth time. With an approximate time, it shows only if the rising sign narrows to one or two and the dates stay within two weeks.",
+    "sources": [
+      "Original wording written for natal. Draws on standard Western astrological transit practice; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "transit.jupiter.conjunction.midheaven",
+    "kind": "transit",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "Jupiter conjunct natal Midheaven",
+    "tension": "More people than usual may see your work. Western astrology ties the Midheaven to career and standing, and reads Jupiter there as a wider stage. A bigger role can be flattering. It may also come with longer days than the offer mentioned.",
+    "question": null,
+    "fact": "{transitBody} is crossing your birth {natalPoint} ({orbDeg}° from exact, {direction}).",
+    "evidenceSlots": [
+      "transitBody",
+      "natalPoint",
+      "orbDeg",
+      "direction",
+      "startDate",
+      "endDate",
+      "peakDates"
+    ],
+    "uncertaintyNote": "Your Midheaven moves about a degree every four minutes, so this chapter needs a birth time. With an approximate time, it shows only if its sign narrows to one or two and the dates stay within two weeks.",
+    "sources": [
+      "Original wording written for natal. Draws on standard Western astrological transit practice; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "transit.jupiter.hard.midheaven",
+    "kind": "transit",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "Jupiter square or opposite natal Midheaven",
+    "tension": "Ambition and home life can both want more at once. In Western astrology, Jupiter square or opposite your Midheaven is growth that may need some trimming. You might aim high at work and come home with nothing left to say. A good offer can still be the wrong size for you.",
+    "question": null,
+    "fact": "{transitBody} is {angle}° from your birth {natalPoint} ({orbDeg}° from exact, {direction}).",
+    "evidenceSlots": [
+      "transitBody",
+      "angle",
+      "natalPoint",
+      "orbDeg",
+      "direction",
+      "startDate",
+      "endDate",
+      "peakDates"
+    ],
+    "uncertaintyNote": "Your Midheaven moves about a degree every four minutes, so this chapter needs a birth time. With an approximate time, it shows only if its sign narrows to one or two and the dates stay within two weeks.",
+    "sources": [
+      "Original wording written for natal. Draws on standard Western astrological transit practice; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  },
+  {
+    "id": "transit.jupiter.soft.midheaven",
+    "kind": "transit",
+    "tradition": "western",
+    "status": "reviewed",
+    "headline": "Jupiter trine or sextile natal Midheaven",
+    "tension": "Asking at work may go better than you feared. Western astrology links Jupiter trine or sextile your Midheaven with goodwill around your job and your name. Someone may speak well of you when you are out of the room. A yes can come with more work, which is easy to miss when everyone is being nice.",
+    "question": null,
+    "fact": "{transitBody} is {angle}° from your birth {natalPoint} ({orbDeg}° from exact, {direction}).",
+    "evidenceSlots": [
+      "transitBody",
+      "angle",
+      "natalPoint",
+      "orbDeg",
+      "direction",
+      "startDate",
+      "endDate",
+      "peakDates"
+    ],
+    "uncertaintyNote": "Your Midheaven moves about a degree every four minutes, so this chapter needs a birth time. With an approximate time, it shows only if its sign narrows to one or two and the dates stay within two weeks.",
+    "sources": [
+      "Original wording written for natal. Draws on standard Western astrological transit practice; no source text copied."
+    ],
+    "license": "CC-BY-4.0",
+    "author": "Claude, for Unforced Development",
+    "reviewedBy": "Independent review by a second Claude agent, for Unforced Development",
+    "version": 2,
+    "updatedAt": "2026-12-21"
+  }
+]

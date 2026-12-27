@@ -1,0 +1,72 @@
+/* Home hub: continue, switch, or start a new chart. */
+
+.entry-layout.is-home {
+  gap: var(--s4);
+}
+
+.home-continue {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  grid-template-areas:
+    "kicker go"
+    "name go"
+    "meta go";
+  align-items: center;
+  column-gap: var(--s3);
+  padding: var(--s3) var(--s4);
+  border: 1px solid var(--control-border);
+  border-left: 4px solid var(--ochre-strong);
+  border-radius: var(--r);
+  background: var(--plate);
+  color: var(--ink);
+  text-decoration: none;
+  transition: background var(--motion), border-color var(--motion);
+}
+.home-continue:hover {
+  background: var(--ochre-wash);
+  text-decoration: none;
+}
+.home-continue:focus-visible {
+  outline: 2px solid var(--ochre-ring);
+  outline-offset: 2px;
+}
+.home-continue .kicker { grid-area: kicker; }
+.home-continue .tabular { grid-area: meta; }
+.home-continue-name {
+  grid-area: name;
+  font-family: var(--font-read);
+  font-size: 22px;
+  font-weight: 600;
+  line-height: 1.2;
+}
+.home-continue-go {
+  grid-area: go;
+  font-size: 22px;
+  font-weight: 600;
+  color: var(--ochre-text);
+}
+
+.home-new-title {
+  font-family: var(--font-read);
+  font-size: 20px;
+  font-weight: 600;
+  margin-bottom: calc(-1 * var(--s2));
+}
+
+.home-links {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--s1) var(--s2);
+  color: var(--ink-2);
+}
+.home-links a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 32px;
+}
+@media (max-width: 640px) {
+  .home-links a {
+    min-height: 44px;
+  }
+}
