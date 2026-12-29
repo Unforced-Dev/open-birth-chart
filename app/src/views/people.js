@@ -11,7 +11,7 @@ import { limits } from '@natal/contract';
 import { el, appendChildren, clear, downloadTextFile, formatBirthTimeBadge, formatIsoDateShort, formatUtcOffset, showToast } from '../lib/dom.js';
 import { titleCase } from '../lib/human.js';
 import { searchPlaces } from '../lib/places.js';
-import { parsePeopleImport, annotateImportDuplicates, serializePeopleBackup } from '../lib/people-import.js';
+import { parsePeopleImport, parsePeopleHandoff, annotateImportDuplicates, serializePeopleBackup } from '../lib/people-import.js';
 import {
   classifyPlaceHits,
   candidateLabel,
@@ -37,7 +37,7 @@ import {
   SAMPLE_CHARTS
 } from '../lib/store.js';
 import { signInHref } from '../components/sign-in-form.js';
-import { navigate } from '../lib/router.js';
+import { hashParam, navigate } from '../lib/router.js';
 import { openBirthDrawer } from './entry.js';
 
 const RELATIONSHIP_LABELS = Object.freeze({
@@ -112,7 +112,8 @@ function placeChoiceSelect({ field, candidates, chosen = null, label, onPick }) 
   return select;
 }
 
-function openImportPeopleModal(onImported) {
+/** `handoff`: the people a `/people#import=…` link carries; shown for review in place of the paste and file fields. */
+function openImportPeopleModal(onImported, handoff = null) {
   let parsedRows = [];
   let resolving = false;
 
@@ -120,7 +121,7 @@ function openImportPeopleModal(onImported) {
     className: 'modal-backdrop',
     role: 'dialog',
     'aria-modal': 'true',
-    'aria-label': 'Import people from CSV or JSON',
+    'aria-label': handoff ? 'Bring your people' : 'Import people from CSV or JSON',
     dataset: { modal: 'import-people' }
   });
   const panel = el('div', { className: 'modal-panel modal-panel-wide' });
@@ -391,18 +392,19 @@ function openImportPeopleModal(onImported) {
     updateFromText();
   });
 
+  if (handoff) parsedRows = annotateImportDuplicates(parsePeopleHandoff(handoff), getLivePeople());
   renderPreview();
 
   panel.append(
     el('div', { className: 'sheet-head' },
       el('div', {},
-        el('div', { className: 'kicker' }, 'Migrate or Bulk Add'),
-        el('h2', { className: 'sheet-title' }, 'Import people (CSV or JSON)')
+        el('div', { className: 'kicker' }, handoff ? 'From Open Human Design' : 'Migrate or Bulk Add'),
+        el('h2', { className: 'sheet-title' }, handoff ? 'Bring your people' : 'Import people (CSV or JSON)')
       ),
       closeBtn
     ),
     el('div', { className: 'sheet-body stack-3' },
-      el('p', { className: 'small muted' },
+      ...(handoff ? [el('p', { className: 'small muted' }, 'These people came with your link. Nothing is saved until you import them.')] : [el('p', { className: 'small muted' },
         'Paste rows like Name, YYYY-MM-DD, HH:MM, City (or upload a .csv / .json file). Cities resolve automatically via Open-Meteo / offline index.'
       ),
       el('div', { className: 'field' },
@@ -412,7 +414,7 @@ function openImportPeopleModal(onImported) {
       el('div', { className: 'field' },
         el('span', { className: 'field-label' }, 'Or choose a file'),
         fileInput
-      ),
+      )]),
       previewHost,
       importNote,
       el('div', { className: 'row-between' },
@@ -813,10 +815,12 @@ export function renderPeopleView(container) {
     drawSaved();
   });
 
-  // `/people?import=1` (the Home hub's "Import CSV/JSON" link) opens the import modal once;
-  // the URL goes back to /people first, so a reload or re-render doesn't reopen it.
-  if (new URLSearchParams(window.location.search).get('import') === '1') {
+  // `/people?import=1` (the Home hub's "Import CSV/JSON" link) opens the import modal once, and so does
+  // `/people#import=…` with the people a link from openhumandesign.com carries. The URL goes back to
+  // /people first, so a reload or re-render doesn't reopen it and no birth details stay in the address.
+  const handoff = hashParam(window.location.hash, 'import');
+  if (handoff || new URLSearchParams(window.location.search).get('import') === '1') {
     history.replaceState(history.state, '', '/people');
-    openImportPeopleModal(() => renderPeopleView(container));
+    openImportPeopleModal(() => renderPeopleView(container), handoff);
   }
 }

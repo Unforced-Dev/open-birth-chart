@@ -282,6 +282,23 @@ export function parsePeopleImport(rawText) {
   return { format: 'csv', rows };
 }
 
+/**
+ * Rows from a `/people#import=…` link (openhumandesign.com's "Bring your people"). Anyone can write such a
+ * link, so it brings birth details only: never AI access, Me, a relationship, or notes an AI would read.
+ */
+export function parsePeopleHandoff(json) {
+  let people = null;
+  try { people = JSON.parse(json)?.people; } catch { /* cut off on the way */ }
+  if (!Array.isArray(people) || !people.length) {
+    return [{ ok: false, rowNumber: 1, error: 'This link is incomplete. Go back and try again, or use the file instead.' }];
+  }
+  return people.map(normalizeJsonRow).map((row) => {
+    if (!row.ok) return row;
+    const { name, date, time, place, lat, lon, iana, utcOffset } = row.person;
+    return { ...row, person: { name, date, time, place, lat, lon, iana, utcOffset } };
+  });
+}
+
 /** Normalized `name + date` key used to detect duplicate people on import. */
 export function duplicateKey(person) {
   const normName = String(person?.name || '').trim().toLowerCase().replace(/\s+/g, ' ');
