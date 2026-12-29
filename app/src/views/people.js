@@ -11,7 +11,7 @@ import { limits } from '@natal/contract';
 import { el, appendChildren, clear, downloadTextFile, formatBirthTimeBadge, formatIsoDateShort, formatUtcOffset, showToast } from '../lib/dom.js';
 import { titleCase } from '../lib/human.js';
 import { searchPlaces } from '../lib/places.js';
-import { parsePeopleImport, parsePeopleHandoff, annotateImportDuplicates, serializePeopleBackup } from '../lib/people-import.js';
+import { parsePeopleImport, parsePeopleHandoff, annotateImportDuplicates, duplicateKey, serializePeopleBackup } from '../lib/people-import.js';
 import {
   classifyPlaceHits,
   candidateLabel,
@@ -158,8 +158,9 @@ function openImportPeopleModal(onImported, handoff = null) {
     disabled: true,
     dataset: { action: 'import-confirm' },
     onClick: async () => {
+      markDuplicates();
       const valid = parsedRows.filter((r) => r.ok && r.include !== false);
-      if (!valid.length) return;
+      if (!valid.length) { renderPreview(); return; }
       if (valid.some((r) => r.placeStatus === 'pending') && !resolving) {
         await resolveAllPlaces();
         // Some places match more than one town: let the person choose before anything is saved.
@@ -174,6 +175,7 @@ function openImportPeopleModal(onImported, handoff = null) {
       let skipped = 0;
       let unchosen = 0;
       let skippedDups = 0;
+      unsubscribe(); // the people saved below are not duplicates of themselves
       // A self/me row becomes Me only when there is no Me yet, and only the first such row.
       let meTaken = getLivePeople().some((p) => p.isSelf);
       for (const r of parsedRows) {
@@ -305,6 +307,7 @@ function openImportPeopleModal(onImported, handoff = null) {
                     dataset: { action: 'import-toggle-row' },
                     onChange: (e) => {
                       row.include = e.target.checked;
+                      row.chosenByHand = true;
                       renderPreview();
                     }
                   }),
@@ -344,7 +347,8 @@ function openImportPeopleModal(onImported, handoff = null) {
             })
           )
         )
-      )
+      ),
+      ...(parsedRows.length > 50 ? [el('p', { className: 'small muted' }, `And ${parsedRows.length - 50} more, not shown.`)] : [])
     );
   }
 
@@ -378,8 +382,25 @@ function openImportPeopleModal(onImported, handoff = null) {
     renderPreview();
   }
 
+  /** Against who is saved right now: an account can finish loading while the preview is open. Ticks made by hand stay. */
+  function markDuplicates() {
+    const fresh = annotateImportDuplicates(
+      parsedRows.map((r) => ({ ...r, include: r.chosenByHand ? r.include : undefined })), getLivePeople()
+    );
+    fresh.forEach((r, i) => Object.assign(parsedRows[i], r));
+  }
+  let lastPeople = '';
+  const unsubscribe = subscribe(() => {
+    const now = getLivePeople().map(duplicateKey).join();
+    if (now === lastPeople) return;
+    lastPeople = now;
+    markDuplicates();
+    renderPreview();
+  });
+
   function updateFromText() {
-    parsedRows = annotateImportDuplicates(parsePeopleImport(textarea.value).rows, getLivePeople());
+    parsedRows = parsePeopleImport(textarea.value).rows;
+    markDuplicates();
     renderPreview();
   }
 
@@ -392,7 +413,8 @@ function openImportPeopleModal(onImported, handoff = null) {
     updateFromText();
   });
 
-  if (handoff) parsedRows = annotateImportDuplicates(parsePeopleHandoff(handoff), getLivePeople());
+  if (handoff) parsedRows = parsePeopleHandoff(handoff);
+  markDuplicates();
   renderPreview();
 
   panel.append(
@@ -430,6 +452,7 @@ function openImportPeopleModal(onImported, handoff = null) {
   backdrop.append(panel);
   function onKey(e) { if (e.key === 'Escape') close(); }
   function close() {
+    unsubscribe();
     document.removeEventListener('keydown', onKey);
     backdrop.remove();
   }
